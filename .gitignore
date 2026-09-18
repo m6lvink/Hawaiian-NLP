@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Downloaded and built data
+data/raw/
+data/build/
+*.db
+
+.DS_Store
