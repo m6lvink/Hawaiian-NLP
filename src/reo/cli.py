@@ -2,12 +2,15 @@ from pathlib import Path
 
 import typer
 
+from reo.eval import candidatesFor, hitRank, readCases, summarize
 from reo.generate.affix import affix
 from reo.generate.base import Candidate
 from reo.generate.blend import blend
+from reo.generate.blend import compound as juxtapose
 from reo.generate.compound import buildRecipes, compoundsForConcept, loadRecipes
+from reo.generate.extend import extend
 from reo.generate.loan import fromPronunciation, fromSpelling, loadCmudict
-from reo.generate.polynesian import reflex
+from reo.generate.polynesian import CORRESPONDENCES, reflex
 from reo.generate.rank import rank
 from reo.generate.redup import reduplicate
 from reo.lexicon import store
@@ -20,6 +23,7 @@ from reo.search.glosses import headwordsForGloss
 
 app = typer.Typer(no_args_is_help=True, add_completion=False)
 
+# paths assume the source tree layout (uv run); not valid for an installed wheel
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DB = ROOT / "data" / "build" / "reo.db"
 KAIKKI = ROOT / "data" / "raw" / "kaikki-hawaiian.jsonl"
@@ -27,11 +31,21 @@ FREQLIST = ROOT / "data" / "raw" / "hawaiian-corpus-master" / "data" / "freqlist
 WORCOMAL = ROOT / "data" / "raw" / "worcomal-old" / "new-all.tsv"
 RECIPES = ROOT / "data" / "build" / "recipes.json"
 CMUDICT = ROOT / "data" / "raw" / "cmudict.dict"
+EVAL_CASES = ROOT / "data" / "eval" / "committee-examples.csv"
+
+
+def _open(db: Path):
+    try:
+        return store.connect(db, mustExist=True)
+    except FileNotFoundError as err:
+        raise typer.BadParameter(str(err)) from err
 
 
 @app.command()
 def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIST) -> None:
-    db.parent.mkdir(parents=True, exist_ok=True)
+    for path in (kaikki, freqlist):
+        if not path.exists():
+            raise typer.BadParameter(f"missing input {path}; see README setup")
     if db.exists():
         db.unlink()
     conn = store.connect(db)
@@ -47,7 +61,7 @@ def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIS
 
 @app.command()
 def exists(word: str, db: Path = DEFAULT_DB) -> None:
-    conn = store.connect(db)
+    conn = _open(db)
     report = lookup(conn, word)
     typer.echo(f"query: {report.query}  (traditional: {report.queryTs})")
     typer.echo(f"corpus count: {report.corpusCount}")
@@ -62,19 +76,11 @@ def exists(word: str, db: Path = DEFAULT_DB) -> None:
 
 @app.command()
 def gloss(query: str, db: Path = DEFAULT_DB, limit: int = 20) -> None:
-    conn = store.connect(db)
-    _section(f"gloss search: {query}", store.searchGloss(conn, query, limit))
-
-
-def _section(title: str, entries: list[Entry]) -> None:
-    if not entries:
-        return
-    typer.echo(f"\n[{title}]")
-    for e in entries:
-        cls = f" {e.posClass}" if e.posClass else ""
-        typer.echo(f"  {e.headword}  ({e.pos}{cls}; {e.source})")
-        for s in e.senses[:3]:
-            typer.echo(f"      - {s.gloss}")
+    conn = _open(db)
+    hits = store.searchGloss(conn, query, limit)
+    _section(f"gloss search: {query}", hits)
+    if not hits:
+        typer.echo("no entries match")
 
 
 @app.command()
@@ -87,33 +93,76 @@ def generate(
     db: Path = DEFAULT_DB,
     limit: int = 30,
 ) -> None:
-    conn = store.connect(db)
+    if not (concept or seed or pair or cognate or loan):
+        typer.echo("give a concept and/or --seed, --pair, --cognate, --loan; see --help")
+        raise typer.Exit(code=2)
+    conn = _open(db)
     cands: list[Candidate] = []
-    if concept and RECIPES.exists():
-        recipes = loadRecipes(RECIPES)
-        cands += compoundsForConcept(concept, recipes, lambda g: headwordsForGloss(conn, g))
-        for e in store.searchGloss(conn, f'"{concept}"', limit=5):
-            cands.append(
-                Candidate(e.headword, 8, [e.headword], f"existing entry: {e.senses[0].gloss}")
-            )
+    existing: list[Candidate] = []
+    if concept:
+        if RECIPES.exists():
+            recipes = loadRecipes(RECIPES)
+            cands += compoundsForConcept(concept, recipes, lambda g: headwordsForGloss(conn, g))
+        existing = extend(conn, concept)
     for s in seed:
         cands += reduplicate(s) + affix(s)
     for p in pair:
-        a, b = [x.strip() for x in p.split(",", 1)]
-        cands += blend(a, b)
-        from reo.generate.blend import compound as juxtapose
-
-        cands += juxtapose(a, b)
+        a, b = _split(p, ",", "--pair expects two words separated by a comma, e.g. lāhui,hulu")
+        cands += blend(a, b) + juxtapose(a, b)
     for c in cognate:
-        lang, word = c.split(":", 1)
+        lang, word = _split(c, ":", "--cognate expects lang:word, e.g. mi:tangata")
+        if lang not in CORRESPONDENCES:
+            raise typer.BadParameter(f"unknown language {lang}; use {' '.join(CORRESPONDENCES)}")
         cands += reflex(word, lang)
     words = loan or ([concept] if concept and " " not in concept else [])
     cmu = loadCmudict(CMUDICT) if words and CMUDICT.exists() else {}
     for w in words:
         cands += fromSpelling(w) + fromPronunciation(w, cmu)
+    if existing:
+        typer.echo("[already in the lexicon]")
+        for c in existing:
+            typer.echo(f"      {c.form:<20} {c.rationale}")
+        typer.echo("")
     ranked = rank(cands, conn)[:limit]
     for c in ranked:
         flag = "" if c.scores.get("novel", 1) else "  [exists]"
         typer.echo(f"{c.scores['total']:.2f}  G{c.guideline:<2} {c.form:<20} {c.rationale}{flag}")
     if not ranked:
         typer.echo("no candidates")
+
+
+@app.command()
+def eval(cases: Path = EVAL_CASES, db: Path = DEFAULT_DB) -> None:
+    # hit@k of the committee's own words against the generators
+    conn = _open(db)
+    recipes = loadRecipes(RECIPES) if RECIPES.exists() else {}
+    cmu = loadCmudict(CMUDICT) if CMUDICT.exists() else {}
+    results = []
+    for case in readCases(cases):
+        ranked = candidatesFor(case, conn, recipes, cmu)
+        r = hitRank(case["expected"], ranked)
+        results.append((int(case["guideline"]), r))
+        typer.echo(f"G{case['guideline']:<2} {case['expected']:<16} rank {r if r else '-'}")
+    for g, stats in summarize(results).items():
+        typer.echo(
+            f"G{g}: n={stats['n']:.0f}  "
+            + "  ".join(f"{k}={v:.2f}" for k, v in stats.items() if k != "n")
+        )
+
+
+def _split(value: str, sep: str, message: str) -> tuple[str, str]:
+    parts = [x.strip() for x in value.split(sep, 1)]
+    if len(parts) != 2 or not all(parts):
+        raise typer.BadParameter(message)
+    return parts[0], parts[1]
+
+
+def _section(title: str, entries: list[Entry]) -> None:
+    if not entries:
+        return
+    typer.echo(f"\n[{title}]")
+    for e in entries:
+        cls = f" {e.posClass}" if e.posClass else ""
+        typer.echo(f"  {e.headword}  ({e.pos}{cls}; {e.source})")
+        for s in e.senses[:3]:
+            typer.echo(f"      - {s.gloss}")

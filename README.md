@@ -11,9 +11,11 @@ Every output is a discussion aid for the committee, never a final word.
 
 ## What it does
 
-- Normalizes Hawaiian orthography (ʻokina variants, kahakō) and converts between
-  modern and traditional spelling.
-- Syllabifies words and checks them against Hawaiian phonotactics.
+- Normalizes Hawaiian orthography (ʻokina variants, kahakō) and strips modern spelling
+  to traditional spelling. Restoring diacritics (traditional to modern) is a separate,
+  already published model and is not duplicated here.
+- Syllabifies words and checks them against Hawaiian phonotactics. The check uses the
+  modern 13-letter alphabet; Niʻihau `t` and `s` are accepted only with `allowNiihau=True`.
 - Builds a single searchable lexicon from open sources (Wiktionary, HawCorpus frequency
   data) with room for further dictionaries.
 - Answers "does this already exist?" with exact, diacritic-insensitive, near-miss, and
@@ -29,6 +31,8 @@ Every output is a discussion aid for the committee, never a final word.
   - G10 Hawaiianized loanwords from spelling and from pronunciation (oxygen to ʻokikene)
 - Ranks candidates by guideline preference, length, novelty, and recipe support, and
   flags forms that already exist.
+- Scores the generators against the committee's own published coinages
+  (`data/eval/committee-examples.csv`) with hit@k per guideline.
 
 ## Setup
 
@@ -59,6 +63,7 @@ uv run reo exists hoomaemae          # diacritic-insensitive lookup with base-fo
 uv run reo gloss pollution           # English concept search over existing entries
 uv run reo generate satellite        # compounding recipes + loanword forms, ranked
 uv run reo generate --seed ulia --pair "lāhui,hulu" --cognate mi:tangata --loan nylon
+uv run reo eval                      # hit@k of committee words per guideline
 ```
 
 The notebooks in `notebooks/` walk through the lexicon and each generator with the
@@ -72,9 +77,11 @@ src/reo/
   lexicon/                 schema, ingesters, SQLite store
   search/                  exists lookup, gloss matching
   generate/                one module per guideline, plus rank.py
-  cli.py                   reo build | exists | gloss | generate
+  eval.py                  hit@k against committee coinages
+  cli.py                   reo build | exists | gloss | generate | eval
 tests/                     pytest, one file per module
 notebooks/                 walkthroughs
+data/eval/                 committee example cases
 docs/data-sources.md       rights log for every data source
 ```
 
