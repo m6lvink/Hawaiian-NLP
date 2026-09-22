@@ -4,10 +4,11 @@ from dataclasses import dataclass, field
 from reo.lexicon import store
 from reo.lexicon.schema import Entry
 from reo.ortho import normalize, stripDiacritics
-from reo.phon import syllabify
+from reo.phon import moraCount, syllabify
 
-PREFIXES = ["hoʻo", "hoʻ", "hō", "kālai"]
+PREFIXES = ["hoʻo", "kālai"]
 SUFFIXES = ["ʻia", "hia", "ana", "na"]
+MIN_STEM_MORAS = 2
 
 
 @dataclass
@@ -25,16 +26,16 @@ class ExistsReport:
         return bool(self.exact or self.sameSpellingTs)
 
 
-def lookup(conn: sqlite3.Connection, word: str) -> ExistsReport:
+def lookup(conn: sqlite3.Connection, word: str, nearMiss: bool = True) -> ExistsReport:
     query = normalize(word, lower=True)
     queryTs = stripDiacritics(query)
     report = ExistsReport(query=query, queryTs=queryTs)
     report.exact = store.findByHeadword(conn, query)
-    exactIds = {id(e) for e in report.exact}
     report.sameSpellingTs = [
-        e for e in store.findByTs(conn, queryTs) if e.headword != query and id(e) not in exactIds
+        e for e in store.findByTs(conn, queryTs) if e.headword.lower() != query
     ]
-    report.nearMiss = _nearMisses(conn, queryTs)
+    if nearMiss:
+        report.nearMiss = _nearMisses(conn, queryTs)
     for stem in candidateStems(query):
         hits = store.findByTs(conn, stripDiacritics(stem))
         if hits:
@@ -53,7 +54,14 @@ def candidateStems(word: str) -> list[str]:
         if word.endswith(s) and len(word) > len(s) + 1:
             stems.append(word[: -len(s)])
     stems.extend(reduplicationStems(word))
-    return list(dict.fromkeys(stems))
+    return [s for s in dict.fromkeys(stems) if _usableStem(s)]
+
+
+def _usableStem(stem: str) -> bool:
+    try:
+        return moraCount(stem) >= MIN_STEM_MORAS
+    except ValueError:
+        return False
 
 
 MIN_NEAR_MISS_LEN = 4
@@ -92,4 +100,6 @@ def reduplicationStems(word: str) -> list[str]:
     for k in range(len(syl) // 2, 0, -1):
         if syl[-k:] == syl[-2 * k : -k]:
             stems.append("".join(syl[:-k]))
+    if len(syl) >= 3 and syl[0] == syl[1]:
+        stems.append("".join(syl[1:]))
     return stems

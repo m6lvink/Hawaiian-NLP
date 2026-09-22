@@ -1,4 +1,5 @@
 import json
+import re
 import sqlite3
 from pathlib import Path
 
@@ -8,6 +9,7 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS entries (
     id INTEGER PRIMARY KEY,
     headword TEXT NOT NULL,
+    headwordKey TEXT NOT NULL,
     headwordTs TEXT NOT NULL,
     syllables TEXT NOT NULL,
     pos TEXT NOT NULL,
@@ -18,7 +20,7 @@ CREATE TABLE IF NOT EXISTS entries (
     derivation TEXT,
     tags TEXT NOT NULL
 );
-CREATE INDEX IF NOT EXISTS idx_entries_headword ON entries(headword);
+CREATE INDEX IF NOT EXISTS idx_entries_headwordKey ON entries(headwordKey);
 CREATE INDEX IF NOT EXISTS idx_entries_headwordTs ON entries(headwordTs);
 CREATE TABLE IF NOT EXISTS senses (
     id INTEGER PRIMARY KEY,
@@ -38,7 +40,21 @@ CREATE INDEX IF NOT EXISTS idx_freq_wordTs ON freq(wordTs);
 """
 
 
-def connect(dbPath: Path | str) -> sqlite3.Connection:
+_ftsToken = re.compile(r"[^\w\sʻāēīōūĀĒĪŌŪ]", re.UNICODE)
+
+
+def ftsQuery(text: str) -> str:
+    # user text --> safe FTS5 query: each token quoted, punctuation dropped
+    tokens = _ftsToken.sub(" ", text).split()
+    return " ".join('"' + t.replace('"', '""') + '"' for t in tokens)
+
+
+def connect(dbPath: Path | str, mustExist: bool = False) -> sqlite3.Connection:
+    path = Path(dbPath)
+    if mustExist and not path.exists():
+        raise FileNotFoundError(f"lexicon database not found: {path} (run `reo build` first)")
+    if str(dbPath) != ":memory:":
+        path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(dbPath)
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
@@ -48,10 +64,11 @@ def connect(dbPath: Path | str) -> sqlite3.Connection:
 def insertEntries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
     for e in entries:
         cur = conn.execute(
-            "INSERT INTO entries (headword, headwordTs, syllables, pos, posClass, source, year,"
-            " etymology, derivation, tags) VALUES (?,?,?,?,?,?,?,?,?,?)",
+            "INSERT INTO entries (headword, headwordKey, headwordTs, syllables, pos, posClass,"
+            " source, year, etymology, derivation, tags) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
             (
                 e.headword,
+                e.headword.lower(),
                 e.headwordTs,
                 json.dumps(e.syllables, ensure_ascii=False),
                 e.pos,
@@ -107,7 +124,10 @@ def _rowToEntry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
 
 
 def findByHeadword(conn: sqlite3.Connection, headword: str) -> list[Entry]:
-    rows = conn.execute("SELECT * FROM entries WHERE headword = ?", (headword,)).fetchall()
+    # case-insensitive so proper nouns (iʻoa) match a lowercased query
+    rows = conn.execute(
+        "SELECT * FROM entries WHERE headwordKey = ?", (headword.lower(),)
+    ).fetchall()
     return [_rowToEntry(conn, r) for r in rows]
 
 
@@ -121,10 +141,13 @@ def allHeadwordsTs(conn: sqlite3.Connection) -> list[str]:
 
 
 def searchGloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[Entry]:
+    match = ftsQuery(query)
+    if not match:
+        return []
     rows = conn.execute(
         "SELECT e.* FROM glossFts g JOIN entries e ON e.id = g.entryId"
         " WHERE glossFts MATCH ? ORDER BY rank LIMIT ?",
-        (query, limit),
+        (match, limit),
     ).fetchall()
     seen: set[int] = set()
     out: list[Entry] = []

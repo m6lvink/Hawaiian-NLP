@@ -1,6 +1,8 @@
 from reo.ortho import OKINA, normalize
 
 CONSONANTS = frozenset("hklmnpw" + OKINA)
+# t and s appear in Niʻihau speech and some Māmaka Kaiao loans (tanika); off by default
+EXTENDED_CONSONANTS = CONSONANTS | frozenset("ts")
 SHORT_VOWELS = frozenset("aeiou")
 LONG_VOWELS = frozenset("āēīōū")
 VOWELS = SHORT_VOWELS | LONG_VOWELS
@@ -22,20 +24,21 @@ def _tokens(text: str) -> list[str]:
     return [t for t in word.split(" ") if t]
 
 
-def isValidHawaiian(text: str) -> bool:
+def isValidHawaiian(text: str, allowNiihau: bool = False) -> bool:
     tokens = _tokens(text)
     if not tokens:
         return False
-    return all(_isValidWord(t) for t in tokens)
+    consonants = EXTENDED_CONSONANTS if allowNiihau else CONSONANTS
+    return all(_isValidWord(t, consonants) for t in tokens)
 
 
-def _isValidWord(word: str) -> bool:
-    if any(ch not in ALPHABET for ch in word):
+def _isValidWord(word: str, consonants: frozenset[str] = CONSONANTS) -> bool:
+    if any(ch not in consonants | VOWELS for ch in word):
         return False
-    if word[-1] in CONSONANTS:
+    if word[-1] in consonants:
         return False
     for a, b in zip(word, word[1:], strict=False):
-        if a in CONSONANTS and b in CONSONANTS:
+        if a in consonants and b in consonants:
             return False
     return True
 
@@ -51,6 +54,7 @@ def syllabify(text: str) -> list[str]:
 
 
 def _syllabifyWord(word: str) -> list[str]:
+    # greedy: a diphthong is always merged (kau-a), even across a morpheme seam (ho-ʻoi-a)
     syllables: list[str] = []
     i = 0
     while i < len(word):

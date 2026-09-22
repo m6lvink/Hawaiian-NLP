@@ -83,3 +83,14 @@ def test_edit_distance():
     assert editDistance("hale", "hala") == 1
     assert editDistance("hale", "hale") == 0
     assert editDistance("kai", "kaikai") == 3
+
+
+def test_stems_are_valid_and_not_from_pseudo_prefixes():
+    from reo.search.exists import reduplicationStems
+
+    assert candidateStems("ʻohana") == ["ʻoha"]
+    assert candidateStems("hoʻokipa") == ["kipa"]
+    assert candidateStems("hōkū") == []
+    assert candidateStems("hana") == []
+    assert "hoki" in reduplicationStems("hohoki")
+    assert "lani" in reduplicationStems("lalani")
