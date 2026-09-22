@@ -7,70 +7,13 @@ from pathlib import Path
 
 from reo.generate.base import Candidate, dedupe
 
-STOPWORDS = {
-    "a",
-    "an",
-    "the",
-    "of",
-    "to",
-    "in",
-    "on",
-    "for",
-    "and",
-    "or",
-    "be",
-    "is",
-    "one",
-    "who",
-    "he",
-    "she",
-    "it",
-    "they",
-    "we",
-    "you",
-    "i",
-    "me",
-    "him",
-    "her",
-    "his",
-    "its",
-    "their",
-    "our",
-    "my",
-    "your",
-    "this",
-    "that",
-    "these",
-    "those",
-    "not",
-    "no",
-    "yes",
-    "at",
-    "by",
-    "with",
-    "from",
-    "as",
-    "so",
-    "if",
-    "than",
-    "then",
-    "there",
-    "here",
-    "what",
-    "which",
-    "up",
-    "down",
-    "out",
-    "off",
-    "singulative",
-    "plural",
-    "diminutive",
-    "augmentative",
-    "suffix",
-    "prefix",
-    "der",
-    "ur",
-}
+STOPWORDS = set(
+    """a an the of to in on for and or be is one who he she it they we you i me him her his
+    its their our my your this that these those not no yes at by with from as so if than then
+    there here what which up down out off singulative plural diminutive augmentative suffix
+    prefix der ur are was were been have has had do does did unergative myself yourself
+    himself herself itself ourselves yourselves themselves oneself self""".split()
+)
 MIN_GLOSS_LEN = 3
 MIN_LANGS = 2
 TOP_COMPONENTS = 6
@@ -132,11 +75,12 @@ def compoundsForConcept(
     top: int = TOP_COMPONENTS,
 ) -> list[Candidate]:
     # G6: cross-lingual compounding recipe --> Hawaiian components --> both orders
-    recipe = recipes.get(concept.lower())
+    concept = concept.strip().lower()
+    recipe = recipes.get(concept)
     if not recipe:
         return []
-    lefts = list(recipe["left"].items())[:top]
-    rights = list(recipe["right"].items())[:top]
+    lefts = [(g, n) for g, n in recipe["left"].items() if not _selfReference(g, concept)][:top]
+    rights = [(g, n) for g, n in recipe["right"].items() if not _selfReference(g, concept)][:top]
     out: list[Candidate] = []
     for lGloss, lCount in lefts:
         for rGloss, rCount in rights:
@@ -150,7 +94,10 @@ def compoundsForConcept(
                         f"{a} ({lGloss}) + {b} ({rGloss})"
                     )
                     out.append(Candidate(a + b, 6, [a, b], why, {"support": support}))
-                    out.append(
-                        Candidate(b + a, 6, [b, a], why + " (reversed)", {"support": support})
-                    )
+                    out.append(Candidate(b + a, 6, [b, a], why, {"support": support}))
     return dedupe([c for c in out if c.valid])
+
+
+def _selfReference(gloss: str, concept: str) -> bool:
+    # recipe glosses that restate the concept (from drop-left decompositions) are useless
+    return gloss == concept or gloss in concept.split() or (len(gloss) > 3 and gloss in concept)

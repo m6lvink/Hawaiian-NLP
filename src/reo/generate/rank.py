@@ -14,7 +14,7 @@ def rank(candidates: list[Candidate], conn: sqlite3.Connection | None = None) ->
         c.scores["length"] = 1 / (1 + max(0, c.syllableCount - IDEAL_SYLLABLES))
         c.scores["novel"] = 1.0
         if conn is not None:
-            report = lookup(conn, c.form)
+            report = lookup(conn, c.form, nearMiss=False)
             c.scores["novel"] = 0.0 if report.found else 1.0
             c.scores["corpus"] = float(report.corpusCount)
         support = c.scores.get("support", 0.0)

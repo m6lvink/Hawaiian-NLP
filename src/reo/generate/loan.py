@@ -1,3 +1,4 @@
+from itertools import islice, product
 from pathlib import Path
 
 from reo.generate.base import Candidate, dedupe
@@ -96,14 +97,16 @@ def loadCmudict(path: Path) -> dict[str, list[list[str]]]:
 def fromPronunciation(word: str, cmudict: dict[str, list[list[str]]]) -> list[Candidate]:
     out: list[Candidate] = []
     for arpa in cmudict.get(word.lower(), []):
-        for segs in _expandVariants(arpa)[:MAX_PER_STRATEGY]:
+        for segs in islice(_expandVariants(arpa), MAX_PER_STRATEGY):
             for form in _finishAll(segs):
                 out.append(Candidate(form, 10, [word], f"from pronunciation /{' '.join(arpa)}/"))
     return dedupe([c for c in out if c.valid])
 
 
 def fromSpelling(word: str) -> list[Candidate]:
-    s = word.lower()
+    s = "".join(ch for ch in word.lower() if ch.isalpha())
+    if not s:
+        return []
     segs: list[str] = []
     i = 0
     while i < len(s):
@@ -125,16 +128,16 @@ def fromSpelling(word: str) -> list[Candidate]:
     return dedupe([c for c in out if c.valid])
 
 
-def _expandVariants(arpa: list[str]) -> list[list[str]]:
-    seqs: list[list[str]] = [[]]
-    for p in arpa:
-        options = (
-            [ARPA_VOWELS[p]] + ARPA_VOWEL_VARIANTS.get(p, [])
-            if p in ARPA_VOWELS
-            else [ARPA_CONSONANTS.get(p, "")]
-        )
-        seqs = [s + [o] for s in seqs for o in options]
-    return seqs
+def _expandVariants(arpa: list[str]):
+    # lazy cartesian product so MAX_PER_STRATEGY caps the work, not just the output
+    options = [
+        [ARPA_VOWELS[p]] + ARPA_VOWEL_VARIANTS.get(p, [])
+        if p in ARPA_VOWELS
+        else [ARPA_CONSONANTS.get(p, "")]
+        for p in arpa
+    ]
+    for combo in product(*options):
+        yield list(combo)
 
 
 def _finishAll(segs: list[str]) -> list[str]:

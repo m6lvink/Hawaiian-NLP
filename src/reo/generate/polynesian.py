@@ -4,6 +4,7 @@ from reo.ortho import OKINA, normalize
 # ordered digraph-first correspondences into Hawaiian; a list value means ambiguous reflex
 CORRESPONDENCES: dict[str, dict[str, str | list[str]]] = {
     "ppn": {
+        "q": "",
         "ng": "n",
         "ŋ": "n",
         "t": "k",
@@ -33,6 +34,8 @@ LANG_NAMES = {
 
 def reflex(word: str, lang: str) -> list[Candidate]:
     # G9: regular Hawaiian reflex of a cognate; ambiguous segments fan out into variants
+    if lang not in CORRESPONDENCES:
+        raise ValueError(f"unknown language code {lang}; use one of {', '.join(CORRESPONDENCES)}")
     rules = CORRESPONDENCES[lang]
     source = normalize(word, lower=True).lstrip("*")
     forms = [""]

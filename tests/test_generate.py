@@ -82,3 +82,24 @@ def test_loan_from_pronunciation():
     assert "nailona" in out and "naelona" in out
     assert "ʻokikana" in forms(fromPronunciation("oxygen", cmu))
     assert all(c.valid for c in fromPronunciation("hospital", cmu))
+
+
+def test_ppn_glottal_q_is_lost():
+    assert "aa" in forms(reflex("*qaqa", "ppn"))
+    assert "akua" in forms(reflex("*qatua", "ppn"))
+
+
+def test_reflex_unknown_language():
+    with pytest.raises(ValueError):
+        reflex("tangata", "xx")
+
+
+def test_loan_from_spelling_ignores_non_letters():
+    assert fromSpelling("") == []
+    assert forms(fromSpelling("x-ray")) == forms(fromSpelling("xray"))
+    assert fromSpelling("o'clock")
+
+
+def test_blend_degenerate_inputs():
+    assert blend("ka", "ka") == [] or all(c.valid for c in blend("ka", "ka"))
+    assert all(c.valid for c in blend("hale", "hale"))
