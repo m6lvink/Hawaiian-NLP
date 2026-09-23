@@ -1,7 +1,7 @@
 import csv
 import json
 import math
-from collections import Counter, defaultdict
+from collections import defaultdict
 from collections.abc import Callable
 from pathlib import Path
 
@@ -16,32 +16,39 @@ STOPWORDS = set(
 )
 MIN_GLOSS_LEN = 3
 MIN_LANGS = 2
-TOP_COMPONENTS = 6
+TOP_PAIRS = 12
+MAX_PER_SIDE = 6
 
 
 def buildRecipes(tsvPath: Path, outPath: Path, minLangs: int = MIN_LANGS) -> int:
     # worcomal new-all.tsv: concept, lang, word, left, leftGlosses, right, rightGlosses, method
-    left: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
-    right: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+    # support = number of languages in which the SAME (left, right) gloss pair is attested
+    pairs: dict[str, dict[tuple[str, str], set[str]]] = defaultdict(lambda: defaultdict(set))
     langs: dict[str, set[str]] = defaultdict(set)
     with open(tsvPath, encoding="utf-8", newline="") as f:
         for row in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             if len(row) < 8:
                 continue
             concept, lang = row[0].lower(), row[1]
-            for gloss in _glosses(row[4]):
-                left[concept][gloss].add(lang)
-            for gloss in _glosses(row[6]):
-                right[concept][gloss].add(lang)
+            lefts = _glosses(row[4])[:MAX_PER_SIDE]
+            rights = _glosses(row[6])[:MAX_PER_SIDE]
+            for lg in lefts:
+                for rg in rights:
+                    if (
+                        lg != rg
+                        and not _selfReference(lg, concept)
+                        and not _selfReference(rg, concept)
+                    ):
+                        pairs[concept][(lg, rg)].add(lang)
             langs[concept].add(lang)
     recipes = {}
     for concept, ls in langs.items():
-        if len(ls) < minLangs:
+        if len(ls) < minLangs or not pairs[concept]:
             continue
+        top = sorted(pairs[concept].items(), key=lambda kv: -len(kv[1]))[:TOP_PAIRS]
         recipes[concept] = {
             "langs": len(ls),
-            "left": _topCounts(left[concept]),
-            "right": _topCounts(right[concept]),
+            "pairs": [[lg, rg, len(ls2)] for (lg, rg), ls2 in top],
         }
     outPath.parent.mkdir(parents=True, exist_ok=True)
     with open(outPath, "w", encoding="utf-8") as f:
@@ -58,9 +65,10 @@ def _glosses(field: str) -> list[str]:
     return out
 
 
-def _topCounts(glossLangs: dict[str, set[str]]) -> dict[str, int]:
-    counts = Counter({g: len(ls) for g, ls in glossLangs.items()})
-    return dict(counts.most_common(TOP_COMPONENTS * 2))
+def _selfReference(gloss: str, concept: str) -> bool:
+    # a gloss identical to the whole concept restates it (drop-left artifacts); parts of a
+    # multiword concept ("ice" in "ice cream") are legitimate components and are kept
+    return gloss == concept
 
 
 def loadRecipes(path: Path) -> dict:
@@ -72,32 +80,40 @@ def compoundsForConcept(
     concept: str,
     recipes: dict,
     hawaiianFor: Callable[[str], list[str]],
-    top: int = TOP_COMPONENTS,
+    top: int = TOP_PAIRS,
 ) -> list[Candidate]:
-    # G6: cross-lingual compounding recipe --> Hawaiian components --> both orders
+    # G6: attested cross-lingual (left, right) gloss pairs --> Hawaiian components --> both orders
     concept = concept.strip().lower()
     recipe = recipes.get(concept)
     if not recipe:
         return []
-    lefts = [(g, n) for g, n in recipe["left"].items() if not _selfReference(g, concept)][:top]
-    rights = [(g, n) for g, n in recipe["right"].items() if not _selfReference(g, concept)][:top]
     out: list[Candidate] = []
-    for lGloss, lCount in lefts:
-        for rGloss, rCount in rights:
-            if lGloss == rGloss:
-                continue
-            support = math.sqrt(lCount * rCount)
-            for a in hawaiianFor(lGloss):
-                for b in hawaiianFor(rGloss):
-                    why = (
-                        f"{lGloss}+{rGloss} in {lCount}x{rCount} languages: "
-                        f"{a} ({lGloss}) + {b} ({rGloss})"
+    for lGloss, rGloss, nLangs in recipe["pairs"][:top]:
+        support = float(nLangs)
+        for a in hawaiianFor(lGloss):
+            for b in hawaiianFor(rGloss):
+                why = f"{lGloss}+{rGloss} attested together in {nLangs} languages"
+                out.append(
+                    Candidate(
+                        a + b,
+                        6,
+                        [a, b],
+                        f"{why}: {a} ({lGloss}) + {b} ({rGloss})",
+                        {"support": support},
                     )
-                    out.append(Candidate(a + b, 6, [a, b], why, {"support": support}))
-                    out.append(Candidate(b + a, 6, [b, a], why, {"support": support}))
+                )
+                out.append(
+                    Candidate(
+                        b + a,
+                        6,
+                        [b, a],
+                        f"{why}: {b} ({rGloss}) + {a} ({lGloss})",
+                        {"support": support},
+                    )
+                )
     return dedupe([c for c in out if c.valid])
 
 
-def _selfReference(gloss: str, concept: str) -> bool:
-    # recipe glosses that restate the concept (from drop-left decompositions) are useless
-    return gloss == concept or gloss in concept.split() or (len(gloss) > 3 and gloss in concept)
+def recipeSupport(recipes: dict, concept: str) -> float:
+    r = recipes.get(concept.strip().lower())
+    return math.sqrt(sum(p[2] for p in r["pairs"])) if r else 0.0

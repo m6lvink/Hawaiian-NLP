@@ -84,9 +84,10 @@ def test_loan_from_pronunciation():
     assert all(c.valid for c in fromPronunciation("hospital", cmu))
 
 
-def test_ppn_glottal_q_is_lost():
-    assert "aa" in forms(reflex("*qaqa", "ppn"))
+def test_ppn_glottal_is_lost_and_vowels_contract():
     assert "akua" in forms(reflex("*qatua", "ppn"))
+    assert "akua" in forms(reflex("*ʻatua", "ppn"))
+    assert "kāne" in forms(reflex("*taqane", "ppn"))
 
 
 def test_reflex_unknown_language():
@@ -101,5 +102,57 @@ def test_loan_from_spelling_ignores_non_letters():
 
 
 def test_blend_degenerate_inputs():
-    assert blend("ka", "ka") == [] or all(c.valid for c in blend("ka", "ka"))
-    assert all(c.valid for c in blend("hale", "hale"))
+    same = blend("hale", "hale")
+    assert same and all(c.valid for c in same)
+    assert blend("ka", "ka") == []
+
+
+def test_reflex_rationale_distinguishes_unchanged_from_borrowed():
+    pounamu = {c.form: c for c in reflex("pounamu", "mi")}["pounamu"]
+    assert "unchanged" in pounamu.rationale
+    kupu = {c.form: c for c in reflex("kupu", "mi")}
+    assert "borrowed unchanged" in kupu["kupu"].rationale
+    assert "reflex" in kupu["ʻupu"].rationale
+
+
+def test_tongan_h_and_rarotongan_okina_are_ambiguous():
+    assert {"hina", "ina"} <= set(forms(reflex("hina", "to")))
+    assert "wahine" in forms(reflex("vaʻine", "rar"))
+
+
+def test_reflex_ambiguity_is_capped():
+    assert len(reflex("taʻataʻataʻataʻataʻa", "ty")) <= 17
+
+
+def test_blend_respects_syllable_bounds_after_elision():
+    assert "kai" not in forms(blend("ka", "ai"))
+    for c in blend("hoʻomākaukau", "holoholona"):
+        assert 2 <= c.syllableCount <= 4
+
+
+def test_causative_allomorphy():
+    assert "hoʻāla" in forms(affix("ala"))
+    assert "hoʻēmi" in forms(affix("emi"))
+    assert "hōʻike" in forms(affix("ʻike"))
+    assert "hoʻā" in forms(affix("ʻā"))
+    assert "hoʻoʻike" not in forms(affix("ʻike"))
+    assert "hoʻopaʻapūhia" in forms(affix("paʻapū"))
+
+
+def test_passive_is_a_separate_particle():
+    out = forms(affix("ʻike"))
+    assert "ʻike ʻia" in out and "ʻikeʻia" not in out
+
+
+def test_reduplication_handles_prefix_and_cv():
+    out = forms(reduplicate("hoʻomākaukau"))
+    assert "hoʻomākaukaukaukau" not in out and all("hoʻohoʻo" not in f for f in out)
+    assert "papau" in forms(reduplicate("pau"))
+
+
+def test_loan_alternatives_and_stress(tmp_path):
+    assert "hipa" in forms(fromSpelling("ship")) or "kipa" in forms(fromSpelling("ship"))
+    assert "kepa" in forms(fromSpelling("chef")) or "kewa" in forms(fromSpelling("chef"))
+    cmu = {"rabbit": [["R", "AE1", "B", "AH0", "T"]], "ship": [["SH", "IH1", "P"]]}
+    assert "lāpaki" in forms(fromPronunciation("rabbit", cmu))
+    assert "hipa" in forms(fromPronunciation("ship", cmu))

@@ -13,6 +13,10 @@ ROWS = [
     ["hospital", "nl", "ziekenhuis", "zieken", "sick", "huis", "house,home", "concat"],
     ["hospital", "hu", "korhaz", "kor", "disease", "haz", "house", "concat"],
     ["hospital", "de", "krankenhaus", "kranken", "sick", "haus", "house,her", "concat"],
+    ["hospital", "fi", "x", "x", "sick", "y", "nice", "concat"],
+    ["hospital", "xx", "hospitalx", "hospital", "hospital", "x", "house", "drop left"],
+    ["ice cream", "de", "eiscreme", "eis", "ice", "creme", "cream", "concat"],
+    ["ice cream", "nl", "ijsroom", "ijs", "ice", "room", "cream", "concat"],
     ["lonely", "xx", "onlyword", "only", "one", "word", "he", "concat"],
 ]
 
@@ -48,16 +52,22 @@ def recipes(tmp_path):
     tsv = tmp_path / "all.tsv"
     tsv.write_text("\n".join("\t".join(r) for r in ROWS), encoding="utf-8")
     out = tmp_path / "recipes.json"
-    assert buildRecipes(tsv, out, minLangs=2) == 1
+    assert buildRecipes(tsv, out, minLangs=2) == 2
     return loadRecipes(out)
 
 
-def test_recipe_counts_languages_and_drops_stopwords(recipes):
-    r = recipes["hospital"]
-    assert r["langs"] == 4
-    assert r["left"]["sick"] == 3 and r["left"]["disease"] == 1
-    assert r["right"]["house"] == 4
-    assert "her" not in r["right"]
+def test_recipe_support_is_joint_not_marginal(recipes):
+    pairs = {(lg, rg): n for lg, rg, n in recipes["hospital"]["pairs"]}
+    assert pairs[("sick", "house")] == 3  # no, nl, de: attested together
+    assert pairs[("disease", "house")] == 1
+    assert ("sick", "nice") in pairs and pairs[("sick", "nice")] == 1  # only fi
+    assert ("sick", "her") not in pairs  # stopword
+    assert ("hospital", "house") not in pairs  # self reference
+
+
+def test_multiword_concept_keeps_its_own_parts(recipes):
+    pairs = {(lg, rg) for lg, rg, _ in recipes["ice cream"]["pairs"]}
+    assert ("ice", "cream") in pairs
 
 
 def test_headwords_for_gloss_matches_whole_gloss(conn):
@@ -69,10 +79,19 @@ def test_headwords_for_gloss_matches_whole_gloss(conn):
 
 def test_compounds_for_concept(conn, recipes):
     cands = compoundsForConcept("hospital", recipes, lambda g: headwordsForGloss(conn, g))
-    forms = [c.form for c in cands]
-    assert "halemaʻi" in forms and "maʻihale" in forms
+    byForm = {c.form: c for c in cands}
+    assert "halemaʻi" in byForm and "maʻihale" in byForm
+    assert byForm["halemaʻi"].scores["support"] == 3
     assert all(c.guideline == 6 for c in cands)
+    assert compoundsForConcept(" Hospital ", recipes, lambda g: []) == []
     assert compoundsForConcept("unknown", recipes, lambda g: []) == []
+
+
+def test_rank_is_pure_and_deterministic(conn):
+    c = Candidate("halemaʻi", 6, ["hale", "maʻi"], "x", {"support": 10})
+    first = rank([c])[0].scores["total"]
+    assert rank([c])[0].scores["total"] == first
+    assert c.scores == {"support": 10}
 
 
 def test_rank_penalizes_existing_and_long_forms(conn):
@@ -81,10 +100,11 @@ def test_rank_penalizes_existing_and_long_forms(conn):
         Candidate("maʻihale", 6, ["maʻi", "hale"], "novel"),
         Candidate("holoholonameakanu", 6, [], "long"),
         Candidate("strap", 6, [], "invalid"),
+        Candidate("a", 3, [], "one mora"),
     ]
     ranked = rank(cands, conn)
     forms = [c.form for c in ranked]
     assert forms[0] == "maʻihale" and forms[-1] == "halemaʻi"
     assert forms.index("maʻihale") < forms.index("holoholonameakanu")
-    assert ranked[0].scores["novel"] == 1.0 and ranked[-1].scores["novel"] == 0.0
-    assert "strap" not in forms
+    assert ranked[0].scores["novel"] == 1.0 and ranked[-1].scores["exists"] == 1.0
+    assert "strap" not in forms and "a" not in forms
