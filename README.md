@@ -7,7 +7,8 @@ The committee coins new Hawaiian words and publishes them in Māmaka Kaiao. Two 
 that work are slow by hand: checking whether a word or concept already exists across
 every dictionary, and producing a first set of candidate forms to discuss. This package
 does both, following the committee's own published guidelines for creating new words.
-Every output is a discussion aid for the committee, never a final word.
+Every output is a discussion aid for the committee, never a final word. Generated forms
+are heuristic transformations, not attested derivations, until a speaker has judged them.
 
 ## What it does
 
@@ -16,8 +17,10 @@ Every output is a discussion aid for the committee, never a final word.
   already published model and is not duplicated here.
 - Syllabifies words and checks them against Hawaiian phonotactics. The check uses the
   modern 13-letter alphabet; Niʻihau `t` and `s` are accepted only with `allowNiihau=True`.
-- Builds a single searchable lexicon from open sources (Wiktionary, HawCorpus frequency
-  data) with room for further dictionaries.
+- Builds a single searchable lexicon from the indexed open sources (the English Wiktionary
+  extract for Hawaiian, HawCorpus frequency data) with room for further dictionaries. A
+  miss means "not found in the indexed sources", not "does not exist": Pukui-Elbert and
+  Māmaka Kaiao are not indexed until an export is obtained.
 - Answers "does this already exist?" with exact, diacritic-insensitive, near-miss, and
   base-form (affix and reduplication) lookups, plus corpus counts and English gloss search.
 - Generates candidate words by guideline:
@@ -26,13 +29,19 @@ Every output is a discussion aid for the committee, never a final word.
   - G6 compounding, using cross-lingual compounding recipes from Wu and Yarowsky 2018
     (how 329 languages build a word for the same concept)
   - G7 blends with shortening (lāhui + hulu to lāhulu)
-  - G9 regular Hawaiian reflexes of Māori, Tahitian, Samoan, Tongan, Rarotongan and
-    Proto-Polynesian words (tangata to kanaka)
+  - G8 meaning extension: existing entries whose glosses already cover the concept
+  - G9 rule-based Hawaiian reflex candidates of Māori, Tahitian, Samoan, Tongan,
+    Rarotongan and Proto-Polynesian words (tangata to kanaka). These are surface sound
+    correspondences with ambiguity fan-out, not a cognate-set reconstruction; irregular
+    cognates (Māori whenua vs Hawaiian honua) are missed
   - G10 Hawaiianized loanwords from spelling and from pronunciation (oxygen to ʻokikene)
 - Ranks candidates by guideline preference, length, novelty, and recipe support, and
   flags forms that already exist.
 - Scores the generators against the committee's own published coinages
-  (`data/eval/committee-examples.csv`) with hit@k per guideline.
+  (`data/eval/committee-examples.csv`) with hit@k per guideline. This is a development
+  set: the same examples informed the rules, so it measures mechanism coverage, not
+  held-out accuracy. A blinded, committee-rated set is planned once dictionary access
+  is arranged.
 
 ## Setup
 

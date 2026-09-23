@@ -46,16 +46,21 @@ def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIS
     for path in (kaikki, freqlist):
         if not path.exists():
             raise typer.BadParameter(f"missing input {path}; see README setup")
-    if db.exists():
-        db.unlink()
-    conn = store.connect(db)
+    # build into sibling temp files and swap in only after everything succeeded
+    tmpDb, tmpRecipes = db.with_suffix(".tmp"), RECIPES.with_suffix(".tmp")
+    for t in (tmpDb, tmpRecipes):
+        t.unlink(missing_ok=True)
+    conn = store.connect(tmpDb)
     entries = loadKaikki(kaikki)
     store.insertEntries(conn, entries)
     freq = loadFreqList(freqlist)
     store.insertFreq(conn, freq, HAWCORPUS)
+    conn.close()
+    n = buildRecipes(WORCOMAL, tmpRecipes) if WORCOMAL.exists() else 0
+    tmpDb.replace(db)
     typer.echo(f"{len(entries)} entries, {len(freq)} frequency rows -> {db}")
-    if WORCOMAL.exists():
-        n = buildRecipes(WORCOMAL, RECIPES)
+    if n:
+        tmpRecipes.replace(RECIPES)
         typer.echo(f"{n} compounding recipes -> {RECIPES}")
 
 
@@ -64,7 +69,10 @@ def exists(word: str, db: Path = DEFAULT_DB) -> None:
     conn = _open(db)
     report = lookup(conn, word)
     typer.echo(f"query: {report.query}  (traditional: {report.queryTs})")
-    typer.echo(f"corpus count: {report.corpusCount}")
+    typer.echo(
+        f"corpus count: {report.corpusExact} exact spelling,"
+        f" {report.corpusCount} across all spellings of '{report.queryTs}'"
+    )
     _section("exact", report.exact)
     _section("same traditional spelling", report.sameSpellingTs)
     _section("near miss (1 edit)", report.nearMiss)
@@ -75,7 +83,7 @@ def exists(word: str, db: Path = DEFAULT_DB) -> None:
 
 
 @app.command()
-def gloss(query: str, db: Path = DEFAULT_DB, limit: int = 20) -> None:
+def gloss(query: str, db: Path = DEFAULT_DB, limit: int = typer.Option(20, min=1)) -> None:
     conn = _open(db)
     hits = store.searchGloss(conn, query, limit)
     _section(f"gloss search: {query}", hits)
@@ -91,12 +99,14 @@ def generate(
     cognate: list[str] = typer.Option([], help="lang:word, e.g. mi:tangata (mi ty sm to rar ppn)"),
     loan: list[str] = typer.Option([], help="English word to Hawaiianize"),
     db: Path = DEFAULT_DB,
-    limit: int = 30,
+    limit: int = typer.Option(30, min=1),
 ) -> None:
     if not (concept or seed or pair or cognate or loan):
         typer.echo("give a concept and/or --seed, --pair, --cognate, --loan; see --help")
         raise typer.Exit(code=2)
     conn = _open(db)
+    if concept and not RECIPES.exists():
+        typer.echo("note: no compounding recipes built (worcomal data missing); G6 skipped")
     cands: list[Candidate] = []
     existing: list[Candidate] = []
     if concept:
@@ -135,8 +145,11 @@ def generate(
 def eval(cases: Path = EVAL_CASES, db: Path = DEFAULT_DB) -> None:
     # hit@k of the committee's own words against the generators
     conn = _open(db)
-    recipes = loadRecipes(RECIPES) if RECIPES.exists() else {}
-    cmu = loadCmudict(CMUDICT) if CMUDICT.exists() else {}
+    for asset in (RECIPES, CMUDICT):
+        if not asset.exists():
+            raise typer.BadParameter(f"eval needs {asset}; see README setup")
+    recipes = loadRecipes(RECIPES)
+    cmu = loadCmudict(CMUDICT)
     results = []
     for case in readCases(cases):
         ranked = candidatesFor(case, conn, recipes, cmu)
@@ -151,7 +164,7 @@ def eval(cases: Path = EVAL_CASES, db: Path = DEFAULT_DB) -> None:
 
 
 def _split(value: str, sep: str, message: str) -> tuple[str, str]:
-    parts = [x.strip() for x in value.split(sep, 1)]
+    parts = [x.strip() for x in value.split(sep)]
     if len(parts) != 2 or not all(parts):
         raise typer.BadParameter(message)
     return parts[0], parts[1]

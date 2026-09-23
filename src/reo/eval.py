@@ -15,6 +15,8 @@ from reo.ortho import normalize
 from reo.search.glosses import headwordsForGloss
 
 KS = (1, 5, 20)
+# this is a development set: the committee's published examples also appear in rules and
+# tests, so hit@k here measures coverage of the mechanisms, not held-out accuracy
 
 
 def readCases(path: Path) -> list[dict]:
@@ -38,7 +40,8 @@ def candidatesFor(
     elif g == 7 and len(inputs) == 2:
         cands = blend(inputs[0], inputs[1])
     elif g == 9:
-        cands = [c for i in inputs for c in reflex(i.split(":", 1)[1], i.split(":", 1)[0])]
+        pairs = [i.split(":", 1) for i in inputs if ":" in i]
+        cands = [c for lang, word in pairs for c in reflex(word, lang)]
     elif g == 10:
         cands = fromSpelling(case["concept"]) + fromPronunciation(case["concept"], cmu)
     return rank(cands, conn)
