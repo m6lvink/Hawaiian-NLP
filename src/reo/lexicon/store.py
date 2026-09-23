@@ -18,7 +18,9 @@ CREATE TABLE IF NOT EXISTS entries (
     year INTEGER,
     etymology TEXT,
     derivation TEXT,
-    tags TEXT NOT NULL
+    tags TEXT NOT NULL,
+    stratum TEXT NOT NULL DEFAULT 'native',
+    sourceId TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_entries_headwordKey ON entries(headwordKey);
 CREATE INDEX IF NOT EXISTS idx_entries_headwordTs ON entries(headwordTs);
@@ -50,9 +52,16 @@ def ftsQuery(text: str) -> str:
 
 
 def connect(dbPath: Path | str, mustExist: bool = False) -> sqlite3.Connection:
+    # mustExist opens read-only and requires a populated lexicon (an empty file is rejected)
     path = Path(dbPath)
-    if mustExist and not path.exists():
-        raise FileNotFoundError(f"lexicon database not found: {path} (run `reo build` first)")
+    if mustExist:
+        if not path.exists() or not _hasEntries(path):
+            raise FileNotFoundError(
+                f"lexicon database not found or empty: {path} (run `reo build` first)"
+            )
+        conn = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+        conn.row_factory = sqlite3.Row
+        return conn
     if str(dbPath) != ":memory:":
         path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(dbPath)
@@ -65,7 +74,8 @@ def insertEntries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
     for e in entries:
         cur = conn.execute(
             "INSERT INTO entries (headword, headwordKey, headwordTs, syllables, pos, posClass,"
-            " source, year, etymology, derivation, tags) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            " source, year, etymology, derivation, tags, stratum, sourceId)"
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (
                 e.headword,
                 e.headword.lower(),
@@ -78,6 +88,8 @@ def insertEntries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
                 e.etymology,
                 e.derivation,
                 json.dumps(e.tags, ensure_ascii=False),
+                e.stratum,
+                e.sourceId,
             ),
         )
         entryId = cur.lastrowid
@@ -103,6 +115,19 @@ def insertFreq(conn: sqlite3.Connection, rows: list[tuple[str, str, int]], sourc
     conn.commit()
 
 
+def _hasEntries(path: Path) -> bool:
+    try:
+        probe = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
+        row = probe.execute(
+            "SELECT count(*) FROM sqlite_master WHERE type='table' AND name='entries'"
+        ).fetchone()
+        ok = bool(row[0]) and probe.execute("SELECT count(*) FROM entries").fetchone()[0] > 0
+        probe.close()
+        return ok
+    except sqlite3.DatabaseError:
+        return False
+
+
 def _rowToEntry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
     senses = [
         Sense(gloss=s["gloss"], tags=json.loads(s["tags"]), examples=json.loads(s["examples"]))
@@ -120,6 +145,8 @@ def _rowToEntry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
         etymology=row["etymology"],
         derivation=row["derivation"],
         tags=json.loads(row["tags"]),
+        stratum=row["stratum"],
+        sourceId=row["sourceId"],
     )
 
 
@@ -144,20 +171,22 @@ def searchGloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[E
     match = ftsQuery(query)
     if not match:
         return []
+    # limit counts distinct entries, ranked by their best-matching sense
     rows = conn.execute(
-        "SELECT e.* FROM glossFts g JOIN entries e ON e.id = g.entryId"
-        " WHERE glossFts MATCH ? ORDER BY rank LIMIT ?",
+        "SELECT e.* FROM (SELECT entryId, min(rank) AS best FROM glossFts"
+        " WHERE glossFts MATCH ? GROUP BY entryId ORDER BY best LIMIT ?) g"
+        " JOIN entries e ON e.id = g.entryId ORDER BY g.best",
         (match, limit),
     ).fetchall()
-    seen: set[int] = set()
-    out: list[Entry] = []
-    for r in rows:
-        if r["id"] not in seen:
-            seen.add(r["id"])
-            out.append(_rowToEntry(conn, r))
-    return out
+    return [_rowToEntry(conn, r) for r in rows]
 
 
 def frequency(conn: sqlite3.Connection, wordTs: str) -> int:
+    # sum over every modern spelling that shares this traditional spelling
     row = conn.execute("SELECT SUM(count) FROM freq WHERE wordTs = ?", (wordTs,)).fetchone()
+    return int(row[0] or 0)
+
+
+def frequencyExact(conn: sqlite3.Connection, word: str) -> int:
+    row = conn.execute("SELECT SUM(count) FROM freq WHERE word = ?", (word,)).fetchone()
     return int(row[0] or 0)

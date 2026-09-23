@@ -19,7 +19,8 @@ class ExistsReport:
     sameSpellingTs: list[Entry] = field(default_factory=list)
     nearMiss: list[Entry] = field(default_factory=list)
     stems: dict[str, list[Entry]] = field(default_factory=dict)
-    corpusCount: int = 0
+    corpusCount: int = 0  # all spellings sharing the traditional form
+    corpusExact: int = 0  # this exact modern spelling
 
     @property
     def found(self) -> bool:
@@ -41,6 +42,7 @@ def lookup(conn: sqlite3.Connection, word: str, nearMiss: bool = True) -> Exists
         if hits:
             report.stems[stem] = hits
     report.corpusCount = store.frequency(conn, queryTs)
+    report.corpusExact = store.frequencyExact(conn, query)
     return report
 
 

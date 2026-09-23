@@ -11,6 +11,8 @@ IOA = "iʻoa"  # proper noun
 class Sense(BaseModel):
     gloss: str
     tags: list[str] = Field(default_factory=list)
+    stratum: str = "native"  # native | extended (Niʻihau t/s) | other (fails phonotactics)
+    sourceId: str | None = None
     examples: list[str] = Field(default_factory=list)
 
 
@@ -26,3 +28,5 @@ class Entry(BaseModel):
     etymology: str | None = None
     derivation: str | None = None
     tags: list[str] = Field(default_factory=list)
+    stratum: str = "native"  # native | extended (Niʻihau t/s) | other (fails phonotactics)
+    sourceId: str | None = None

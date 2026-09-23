@@ -5,7 +5,7 @@ from pathlib import Path
 
 from reo.lexicon.schema import AANO, HAMANI, HEHELE, IOA, KIKINO, Entry, Sense
 from reo.ortho import normalize, stripDiacritics
-from reo.phon import syllabify
+from reo.phon import isValidHawaiian, syllabify
 
 SOURCE = "wiktionary"
 SKIP_POS = {"character"}
@@ -36,7 +36,17 @@ def toEntry(record: dict) -> Entry | None:
         source=SOURCE,
         etymology=record.get("etymology_text"),
         tags=sorted({t for s in senses for t in s.tags}),
+        stratum=_stratum(headword),
+        sourceId=next((s.get("id") for s in record.get("senses", []) if s.get("id")), None),
     )
+
+
+def _stratum(headword: str) -> str:
+    if isValidHawaiian(headword):
+        return "native"
+    if isValidHawaiian(headword, allowNiihau=True):
+        return "extended"
+    return "other"
 
 
 def _toSense(sense: dict) -> Sense:
