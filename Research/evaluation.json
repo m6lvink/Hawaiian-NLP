@@ -1,0 +1,1814 @@
+{
+  "inputs": [
+    {
+      "entryId": "w2w2-21051",
+      "english": "Volcano, volcanic fire"
+    },
+    {
+      "entryId": "w2w2-46600",
+      "english": "Nerve"
+    },
+    {
+      "entryId": "w2w2-185327",
+      "english": "Sensory nerve"
+    },
+    {
+      "entryId": "w2w2-124049",
+      "english": "Traditional knowledge-based learning"
+    },
+    {
+      "entryId": "w2w2-124050",
+      "english": "Language-based learning"
+    },
+    {
+      "entryId": "w2w2-124048",
+      "english": "Performance-based learning, kinesthetic-based learning"
+    },
+    {
+      "entryId": "w2w2-28410",
+      "english": "Railway, railroad track"
+    },
+    {
+      "entryId": "w2w2-108020",
+      "english": "Marine railway"
+    },
+    {
+      "entryId": "w2w2-21379",
+      "english": "Seismograph"
+    },
+    {
+      "entryId": "w2w2-22395",
+      "english": "Equatorial current, in oceanography"
+    },
+    {
+      "entryId": "w2w2-129395",
+      "english": "Allosome,   a sex chromosome"
+    },
+    {
+      "entryId": "w2w2-185378",
+      "english": "Visible light"
+    },
+    {
+      "entryId": "w2w2-115117",
+      "english": "Greatest decrease, in math"
+    },
+    {
+      "entryId": "w2w2-112280",
+      "english": "Deceleration"
+    },
+    {
+      "entryId": "w2w2-191257",
+      "english": "General fund appropriation"
+    },
+    {
+      "entryId": "w2w2-124078",
+      "english": "Eolithic, in anthropology"
+    },
+    {
+      "entryId": "w2w2-115425",
+      "english": "Said by some Hawaiians to be a native variety of pineapple; plant spreading vinelike; leaves with thorny edges; fruit plain green when unripe, yellow when ripe, small, fragrant, good-tasting; pieces of the skin were used for hat leis"
+    },
+    {
+      "entryId": "w2w2-121352",
+      "english": "Athletic club, fitness center"
+    },
+    {
+      "entryId": "w2w2-115459",
+      "english": "Teahouse, teashop"
+    },
+    {
+      "entryId": "w2w2-115474",
+      "english": "Tomb, sepulcher  , grave; undertaking parlor"
+    },
+    {
+      "entryId": "w2w2-124107",
+      "english": "Medium rare, as meat"
+    },
+    {
+      "entryId": "w2w2-116808",
+      "english": "Heiau where first fruits were offered to insure further growth"
+    },
+    {
+      "entryId": "w2w2-124133",
+      "english": "Coefficient,   a number placed in front of a chemical symbol or formula in order to balance the chemical equation"
+    },
+    {
+      "entryId": "w2w2-80500",
+      "english": "Cross section, in math"
+    },
+    {
+      "entryId": "w2w2-47954",
+      "english": "Texture"
+    },
+    {
+      "entryId": "w2w2-113512",
+      "english": "A kind of fish; Cleaner wrasse"
+    },
+    {
+      "entryId": "w2w2-24476",
+      "english": "Italic"
+    },
+    {
+      "entryId": "w2w2-69059",
+      "english": "To modernize a written document using modern spelling and punctuation standards"
+    },
+    {
+      "entryId": "w2w2-23906",
+      "english": "To unencrypt, as a code or computer data"
+    },
+    {
+      "entryId": "w2w2-79865",
+      "english": "To undo, in math"
+    },
+    {
+      "entryId": "w2w2-100650",
+      "english": "To attend the calls of nature"
+    },
+    {
+      "entryId": "w2w2-115146",
+      "english": "Bubble chamber, in chemistry"
+    },
+    {
+      "entryId": "w2w2-185413",
+      "english": "Estrogen"
+    },
+    {
+      "entryId": "w2w2-13341",
+      "english": "Initial"
+    },
+    {
+      "entryId": "w2w2-88490",
+      "english": "Union, as of states or countries into one political entity"
+    },
+    {
+      "entryId": "w2w2-81503",
+      "english": "Corresponding angle, of a triangle"
+    },
+    {
+      "entryId": "w2w2-117218",
+      "english": "Beard hanging from the breast of mature turkey males"
+    },
+    {
+      "entryId": "w2w2-109369",
+      "english": "Feast on the first birthday of a child, or to celebrate any anniversary"
+    },
+    {
+      "entryId": "w2w2-28809",
+      "english": "Erosion; to erode; eroded"
+    },
+    {
+      "entryId": "w2w2-128580",
+      "english": "Proactive,   acting in advance to deal with a problem"
+    },
+    {
+      "entryId": "w2w2-129560",
+      "english": "Hack,   to gain unauthorized access to data in a computer system"
+    },
+    {
+      "entryId": "w2w2-18960",
+      "english": "Hula step danced with bended knees; the chanting for this dance is usually bombastic and emphatic; to dance thus; Allegro"
+    },
+    {
+      "entryId": "w2w2-112229",
+      "english": "Big, yellowish onion"
+    },
+    {
+      "entryId": "w2w2-185348",
+      "english": "Brown dwarf, in astronomy"
+    },
+    {
+      "entryId": "w2w2-33331",
+      "english": "Associative property, in math"
+    },
+    {
+      "entryId": "w2w2-105787",
+      "english": "Base, as of a triangle, in math"
+    },
+    {
+      "entryId": "w2w2-185335",
+      "english": "Absorption spectrum"
+    },
+    {
+      "entryId": "w2w2-125736",
+      "english": "Signal baton, as used by a marching bandleader"
+    },
+    {
+      "entryId": "w2w2-96979",
+      "english": "Hamburger, ground round steak"
+    },
+    {
+      "entryId": "w2w2-68916",
+      "english": "Introduction, as in a book"
+    },
+    {
+      "entryId": "w2w2-130279",
+      "english": "Metaphor"
+    },
+    {
+      "entryId": "w2w2-125904",
+      "english": "Endocrine system, in biology"
+    },
+    {
+      "entryId": "w2w2-112018",
+      "english": "Bald locust"
+    },
+    {
+      "entryId": "w2w2-116118",
+      "english": "Daphnia"
+    },
+    {
+      "entryId": "w2w2-109479",
+      "english": "Moustache"
+    },
+    {
+      "entryId": "w2w2-117258",
+      "english": "Probably the introduced carp"
+    },
+    {
+      "entryId": "w2w2-129818",
+      "english": "Oceanodromous fish,   fish that live in salt water"
+    },
+    {
+      "entryId": "w2w2-115168",
+      "english": "Charge, as electric"
+    },
+    {
+      "entryId": "w2w2-129533",
+      "english": "Fossil fuel or other nonrenewable energy"
+    },
+    {
+      "entryId": "w2w2-124341",
+      "english": "Caret  , a mark used to show where something is to be inserted, in proofreading"
+    },
+    {
+      "entryId": "w2w2-124344",
+      "english": "A line drawn diagonally through a capital letter to indicate that the letter is not to be capitalized, in proofreading"
+    },
+    {
+      "entryId": "w2w2-124350",
+      "english": "A curved line written over a word or letter and then under the adjoining word or letter to indicate that the order of the words or letters should be reversed, in proofreading"
+    },
+    {
+      "entryId": "w2w2-18054",
+      "english": "Deputy or regent in the days of the monarchy"
+    },
+    {
+      "entryId": "w2w2-185023",
+      "english": "Pituitary gland"
+    },
+    {
+      "entryId": "w2w2-47870",
+      "english": "A priest who induced spirits to possess a patient so that he might then drive the spirits out, thus curing the patient"
+    },
+    {
+      "entryId": "w2w2-130045",
+      "english": "Golf cart"
+    },
+    {
+      "entryId": "w2w2-94329",
+      "english": "Scarf"
+    },
+    {
+      "entryId": "w2w2-66943",
+      "english": "Background, as in a photo, movie, or video scene, or on a computer screen"
+    },
+    {
+      "entryId": "w2w2-121744",
+      "english": "Corpus Christi procession"
+    },
+    {
+      "entryId": "w2w2-115540",
+      "english": "/  Stride; to stride"
+    },
+    {
+      "entryId": "w2w2-59138",
+      "english": "Straits"
+    },
+    {
+      "entryId": "w2w2-130129",
+      "english": "Mouthwash"
+    },
+    {
+      "entryId": "w2w2-129485",
+      "english": "Assistant director"
+    },
+    {
+      "entryId": "w2w2-129979",
+      "english": "In printing; Duo tone color"
+    },
+    {
+      "entryId": "w2w2-130032",
+      "english": "Exercise science"
+    },
+    {
+      "entryId": "w2w2-130033",
+      "english": "Kinesiology,   the study of human body movements, performance, and function"
+    },
+    {
+      "entryId": "w2w2-130124",
+      "english": "Such as those used in hotels as room keys; Key card"
+    },
+    {
+      "entryId": "w2w2-91332",
+      "english": "Openwork shoes, sandals"
+    },
+    {
+      "entryId": "w2w2-117521",
+      "english": "Penal code"
+    },
+    {
+      "entryId": "w2w2-66236",
+      "english": "nvs; Aged person; aged, so old that one walks with a cane"
+    },
+    {
+      "entryId": "w2w2-64025",
+      "english": "Padded quilt, comforter"
+    },
+    {
+      "entryId": "w2w2-55949",
+      "english": "Producer,   an organism that can make its own food, such as green plants"
+    },
+    {
+      "entryId": "w2w2-129353",
+      "english": "A variety of sweet potato; This is one of the most richly detailed of Hawaiian legends; Name of a species of fish"
+    },
+    {
+      "entryId": "w2w2-129565",
+      "english": "Admissions office"
+    },
+    {
+      "entryId": "w2w2-124745",
+      "english": "/  Station-to-station call; to make such a call"
+    },
+    {
+      "entryId": "w2w2-56331",
+      "english": "Zebrina, a kind of flower"
+    },
+    {
+      "entryId": "w2w2-48802",
+      "english": "Governor; governorship"
+    },
+    {
+      "entryId": "w2w2-110540",
+      "english": "A sweet potato; A taro"
+    },
+    {
+      "entryId": "w2w2-114800",
+      "english": "Scarecrow"
+    },
+    {
+      "entryId": "w2w2-113591",
+      "english": "Reference point, in math; reference object, as in science"
+    },
+    {
+      "entryId": "w2w2-91306",
+      "english": "Network server, as for a computer network"
+    },
+    {
+      "entryId": "w2w2-130142",
+      "english": "Methodology,   the rationale or philosophy behind the methods, practices, procedures and rules used by those who work in the same field"
+    },
+    {
+      "entryId": "w2w2-37432",
+      "english": "Blind pass, no-look pass, in basketball; to throw such a pass"
+    },
+    {
+      "entryId": "w2w2-88064",
+      "english": "A variety of koa"
+    },
+    {
+      "entryId": "w2w2-104392",
+      "english": "Primary election"
+    },
+    {
+      "entryId": "w2w2-5906",
+      "english": "s; A duck; specifically, a muscovy duck; 2"
+    },
+    {
+      "entryId": "w2w2-122275",
+      "english": "Kind of cloth with white on its edges; Whorish"
+    },
+    {
+      "entryId": "w2w2-130220",
+      "english": "Positive polarity"
+    },
+    {
+      "entryId": "w2w2-54675",
+      "english": "Verdant countryside"
+    },
+    {
+      "entryId": "w2w2-129572",
+      "english": "As in financial records; Adjusting journal entry"
+    },
+    {
+      "entryId": "w2w2-129573",
+      "english": "As in financial records; Journal entry"
+    },
+    {
+      "entryId": "w2w2-24006",
+      "english": "nvs; Fact, a true statement; sincerity; true; Fleshy, fat"
+    },
+    {
+      "entryId": "w2w2-10373",
+      "english": "Temporary, for the time being, ad hoc, transient, makeshift, occasional, provisional, special, acting; free and independent, not bound to a chief in opinion or course"
+    },
+    {
+      "entryId": "w2w2-70476",
+      "english": "Oilskin coat"
+    },
+    {
+      "entryId": "w2w2-129695",
+      "english": "Bagasse"
+    },
+    {
+      "entryId": "w2w2-90436",
+      "english": "Toadstool, mushroom; A name for unidentified wild grasses growing where horses are pastured"
+    },
+    {
+      "entryId": "w2w2-40033",
+      "english": "Region just above the horizon where sea and sky meet"
+    },
+    {
+      "entryId": "w2w2-14455",
+      "english": "Primary school, kindergarten"
+    },
+    {
+      "entryId": "w2w2-78425",
+      "english": "Insecure, destitute"
+    },
+    {
+      "entryId": "w2w2-122284",
+      "english": "Icicle"
+    },
+    {
+      "entryId": "w2w2-124891",
+      "english": "Base, in exponential notation, in math"
+    },
+    {
+      "entryId": "w2w2-118165",
+      "english": "Sandbank; sandstone, used for maika stones"
+    },
+    {
+      "entryId": "w2w2-57943",
+      "english": "Bus stop"
+    },
+    {
+      "entryId": "w2w2-64440",
+      "english": "Unicorn, rhinoceros"
+    },
+    {
+      "entryId": "w2w2-109355",
+      "english": "Drug, as opium"
+    },
+    {
+      "entryId": "w2w2-118282",
+      "english": "Billiard cue"
+    },
+    {
+      "entryId": "w2w2-43319",
+      "english": "End line, on a basketball court"
+    },
+    {
+      "entryId": "w2w2-116249",
+      "english": "Hairline, as in a computer program"
+    },
+    {
+      "entryId": "w2w2-88194",
+      "english": "Shin, shank"
+    },
+    {
+      "entryId": "w2w2-11522",
+      "english": "Amplitude,   the greatest distance the particles in a wave rise or fall from their rest position, in science"
+    },
+    {
+      "entryId": "w2w2-85211",
+      "english": "Merry, jolly, humorous, laughprovoking, funny, playful, witty"
+    },
+    {
+      "entryId": "w2w2-90304",
+      "english": "To study both sides of a question; to act impartially"
+    },
+    {
+      "entryId": "w2w2-118315",
+      "english": "A species of cowry"
+    },
+    {
+      "entryId": "w2w2-85306",
+      "english": "Earth-clinging rainbow"
+    },
+    {
+      "entryId": "w2w2-114621",
+      "english": "To leap or plunge into water feet first"
+    },
+    {
+      "entryId": "w2w2-119303",
+      "english": "Limpet, umbrella shell"
+    },
+    {
+      "entryId": "w2w2-58158",
+      "english": "Hands of a clock"
+    },
+    {
+      "entryId": "w2w2-118504",
+      "english": "Roller"
+    },
+    {
+      "entryId": "w2w2-118522",
+      "english": "Pajamas"
+    },
+    {
+      "entryId": "w2w2-129728",
+      "english": "Echolocation by animals, not pertaining to echolocation done by a machine; Biosonar"
+    },
+    {
+      "entryId": "w2w2-55064",
+      "english": "Bathroom"
+    },
+    {
+      "entryId": "w2w2-72856",
+      "english": "Agroforestry"
+    },
+    {
+      "entryId": "w2w2-124381",
+      "english": "Lymphoma"
+    },
+    {
+      "entryId": "w2w2-82955",
+      "english": "Chronic or recurring disease or sickness"
+    },
+    {
+      "entryId": "w2w2-130073",
+      "english": "Herpes"
+    },
+    {
+      "entryId": "w2w2-5420",
+      "english": "A Hawaiian variety of banana, growing in uplands and lowlands; It has a green trunk, large leaves; The fruit is long, waxy-yellow, and has yellow flesh, edible raw or cooked"
+    },
+    {
+      "entryId": "w2w2-2344",
+      "english": "A senile pigmentation caused by sunburn of the eye, as found among Hawaiians; person with such an eye"
+    },
+    {
+      "entryId": "w2w2-92799",
+      "english": "nvs; Bold, unafraid, fierce"
+    },
+    {
+      "entryId": "w2w2-92800",
+      "english": "Landmark for a fishing ground"
+    },
+    {
+      "entryId": "w2w2-129547",
+      "english": "As in class standing; Freshman"
+    },
+    {
+      "entryId": "w2w2-2080",
+      "english": "Commoner, populace, people in general; citizen, subject"
+    },
+    {
+      "entryId": "w2w2-107681",
+      "english": "Patrolling night police"
+    },
+    {
+      "entryId": "w2w2-125141",
+      "english": "Masseter muscle,   the muscle that closes the jaw"
+    },
+    {
+      "entryId": "w2w2-2387",
+      "english": "Dotted swiss cloth"
+    },
+    {
+      "entryId": "w2w2-69676",
+      "english": "nvs; Person blind in one eye, one-eyed; blind in one eye; blind"
+    },
+    {
+      "entryId": "w2w2-130199",
+      "english": "Raised-bed planter"
+    },
+    {
+      "entryId": "w2w2-115205",
+      "english": "Ricebird  , introduced from the Malay Peninsula in about 1865"
+    },
+    {
+      "entryId": "w2w2-102331",
+      "english": "Chant for admittance to an old-time hula school"
+    },
+    {
+      "entryId": "w2w2-184931",
+      "english": "Puffball, a kind of mushroom"
+    },
+    {
+      "entryId": "w2w2-112298",
+      "english": "Recorder"
+    },
+    {
+      "entryId": "w2w2-43288",
+      "english": "Cassette recorder/player"
+    },
+    {
+      "entryId": "w2w2-118843",
+      "english": "Congressional record"
+    },
+    {
+      "entryId": "w2w2-14271",
+      "english": "Steamship"
+    },
+    {
+      "entryId": "w2w2-129926",
+      "english": "Cloud forest"
+    },
+    {
+      "entryId": "w2w2-116303",
+      "english": "A fly, perhaps the hover fly"
+    },
+    {
+      "entryId": "w2w2-53893",
+      "english": "Honey bee"
+    },
+    {
+      "entryId": "w2w2-116307",
+      "english": "Worker bee"
+    },
+    {
+      "entryId": "w2w2-15744",
+      "english": "nvs; Lacking, destitute, deprived, needy, wanting, deficient, without; to need"
+    },
+    {
+      "entryId": "w2w2-112359",
+      "english": "The long, narrow, hot chili pepper"
+    },
+    {
+      "entryId": "w2w2-42357",
+      "english": "idiom, Because, whereas  , thereby; in informal correspondence, introducer of paragraphs with little meaning"
+    },
+    {
+      "entryId": "w2w2-115063",
+      "english": "Stool without a back"
+    },
+    {
+      "entryId": "w2w2-115080",
+      "english": "Mutualism"
+    },
+    {
+      "entryId": "w2w2-122296",
+      "english": "High level land; Plateau"
+    },
+    {
+      "entryId": "w2w2-109720",
+      "english": "Illegal alien; to arrive as an illegal alien"
+    },
+    {
+      "entryId": "w2w2-125239",
+      "english": "Island arc"
+    },
+    {
+      "entryId": "w2w2-125240",
+      "english": "Staircase landing"
+    },
+    {
+      "entryId": "w2w2-84454",
+      "english": "Dagger"
+    },
+    {
+      "entryId": "w2w2-122007",
+      "english": "Dialog box, in a computer program"
+    },
+    {
+      "entryId": "w2w2-115093",
+      "english": "Planter, as for growing plants"
+    },
+    {
+      "entryId": "w2w2-122016",
+      "english": "Camcorder, video camera"
+    },
+    {
+      "entryId": "w2w2-129723",
+      "english": "Of a bed; Box spring"
+    },
+    {
+      "entryId": "w2w2-62121",
+      "english": "Action-reaction pair,   two forces having equal strength but opposite directions, in science"
+    },
+    {
+      "entryId": "w2w2-24880",
+      "english": "Limestone, coral beds, as found on the leeward sides of the islands"
+    },
+    {
+      "entryId": "w2w2-119466",
+      "english": "Snuff"
+    },
+    {
+      "entryId": "w2w2-29291",
+      "english": "Marijuana, “pot”, “grass”"
+    },
+    {
+      "entryId": "w2w2-105501",
+      "english": "A form of gonorrhea"
+    },
+    {
+      "entryId": "w2w2-66436",
+      "english": "Toast"
+    },
+    {
+      "entryId": "w2w2-70815",
+      "english": "Indulgence"
+    },
+    {
+      "entryId": "w2w2-51361",
+      "english": "Deed, patent"
+    },
+    {
+      "entryId": "w2w2-70866",
+      "english": "Constitutional initiative,   a process by which one can propose an amendment by gathering signatures on a petition"
+    },
+    {
+      "entryId": "w2w2-111672",
+      "english": "Mat of light pandanus leaves, with meshes about; 6 to 1.1 cm wide"
+    },
+    {
+      "entryId": "w2w2-110929",
+      "english": "Brace or bar, in punctuation"
+    },
+    {
+      "entryId": "w2w2-119579",
+      "english": "Indefinite pronoun"
+    },
+    {
+      "entryId": "w2w2-125420",
+      "english": "Plywood"
+    },
+    {
+      "entryId": "w2w2-129049",
+      "english": "Gazetteer,   a geographical index or dictionary listing place names and their location on a particular map"
+    },
+    {
+      "entryId": "w2w2-125405",
+      "english": "Honor roll, as in elementary through high school"
+    },
+    {
+      "entryId": "w2w2-119642",
+      "english": "A species of crab, probably Simocarcinus simplex"
+    },
+    {
+      "entryId": "w2w2-54808",
+      "english": "Hat made by plaiting a long strip, as of coconut or bamboo, which was then sewn into a hat"
+    },
+    {
+      "entryId": "w2w2-51842",
+      "english": "Accent unit or measure, in linguistics"
+    },
+    {
+      "entryId": "w2w2-3118",
+      "english": "Bedsprings"
+    },
+    {
+      "entryId": "w2w2-277",
+      "english": "Dependent clause, in grammar"
+    },
+    {
+      "entryId": "w2w2-125475",
+      "english": "As in Nintendo games; Turbo button"
+    },
+    {
+      "entryId": "w2w2-112138",
+      "english": "Camphor"
+    },
+    {
+      "entryId": "w2w2-94414",
+      "english": "Canned corned beef"
+    },
+    {
+      "entryId": "w2w2-125544",
+      "english": "Long Duration Exposure Facility  , a kind of experimentation satellite placed in orbit by a space shuttle"
+    },
+    {
+      "entryId": "w2w2-111450",
+      "english": "Firmament"
+    },
+    {
+      "entryId": "w2w2-120061",
+      "english": "Gray-haired"
+    },
+    {
+      "entryId": "w2w2-78597",
+      "english": "To carry on the virtues, arts, and skills of the family"
+    },
+    {
+      "entryId": "w2w2-42004",
+      "english": "Both the flower and plant; Lavender"
+    },
+    {
+      "entryId": "w2w2-125572",
+      "english": "School supplies"
+    },
+    {
+      "entryId": "w2w2-120167",
+      "english": "Water gun, squirt gun"
+    },
+    {
+      "entryId": "w2w2-130213",
+      "english": "Precision rifle"
+    },
+    {
+      "entryId": "w2w2-53974",
+      "english": "A tropical American herb  , 30 to 60 cm high, with few or no branches, with long, narrow, lobed leaves, and starlike flowers with 7.5 cm long tube; The plant is related to the lobelias; It is poisonous, especially to stock"
+    },
+    {
+      "entryId": "w2w2-54013",
+      "english": "Single flowering"
+    },
+    {
+      "entryId": "w2w2-53935",
+      "english": "Boar"
+    },
+    {
+      "entryId": "w2w2-105508",
+      "english": "Timbre, in music"
+    },
+    {
+      "entryId": "w2w2-120111",
+      "english": "Comb or crest of a bird, as of a chicken"
+    },
+    {
+      "entryId": "w2w2-65147",
+      "english": "A variety of eel  , highly relished"
+    },
+    {
+      "entryId": "w2w2-46828",
+      "english": "Virgin, virginity; Kidneys; Figuratively, affections, emotions"
+    },
+    {
+      "entryId": "w2w2-115088",
+      "english": "Socket"
+    },
+    {
+      "entryId": "w2w2-125606",
+      "english": "Teacher's guide, manual"
+    },
+    {
+      "entryId": "w2w2-125610",
+      "english": "Humorous book, in literature"
+    },
+    {
+      "entryId": "w2w2-125615",
+      "english": "Building thinking skills book"
+    },
+    {
+      "entryId": "w2w2-125617",
+      "english": "Journal, diary"
+    },
+    {
+      "entryId": "w2w2-3757",
+      "english": "Reference or resource book, as an encyclopedia"
+    },
+    {
+      "entryId": "w2w2-185013",
+      "english": "WAN,   wide area network, as in computer networking"
+    },
+    {
+      "entryId": "w2w2-77301",
+      "english": "Mist, spray, steam"
+    },
+    {
+      "entryId": "w2w2-77995",
+      "english": "Screen, as for windows"
+    },
+    {
+      "entryId": "w2w2-115956",
+      "english": "Voice of authority, person in authority; One who digresses from subject to subject; to digress"
+    },
+    {
+      "entryId": "w2w2-120547",
+      "english": "Widow"
+    },
+    {
+      "entryId": "w2w2-108819",
+      "english": "Cataract,   steep rapids in a large river"
+    },
+    {
+      "entryId": "w2w2-125664",
+      "english": "File cabinet"
+    },
+    {
+      "entryId": "w2w2-129648",
+      "english": "In real estate; Assessment of market value, assessed value"
+    },
+    {
+      "entryId": "w2w2-46566",
+      "english": "A fish"
+    },
+    {
+      "entryId": "w2w2-125690",
+      "english": "Gauze"
+    },
+    {
+      "entryId": "w2w2-113579",
+      "english": "Rounded vowel, in linguistics"
+    }
+  ],
+  "labels": [
+    {
+      "entryId": "w2w2-21051",
+      "hawaiian": "ahi ʻai honua"
+    },
+    {
+      "entryId": "w2w2-46600",
+      "hawaiian": "aʻalolo"
+    },
+    {
+      "entryId": "w2w2-185327",
+      "hawaiian": "aʻalolo lonoa"
+    },
+    {
+      "entryId": "w2w2-124049",
+      "hawaiian": "aʻo kahua ʻike kuʻuna"
+    },
+    {
+      "entryId": "w2w2-124050",
+      "hawaiian": "aʻo kahua ʻōlelo"
+    },
+    {
+      "entryId": "w2w2-124048",
+      "hawaiian": "aʻo kahua lawena"
+    },
+    {
+      "entryId": "w2w2-28410",
+      "hawaiian": "alahao"
+    },
+    {
+      "entryId": "w2w2-108020",
+      "hawaiian": "alahukimoku"
+    },
+    {
+      "entryId": "w2w2-21379",
+      "hawaiian": "ana ʻōlaʻi"
+    },
+    {
+      "entryId": "w2w2-22395",
+      "hawaiian": "au kāʻei pōʻai waena honua"
+    },
+    {
+      "entryId": "w2w2-129395",
+      "hawaiian": "awe ōewe hoʻokumu maʻi"
+    },
+    {
+      "entryId": "w2w2-185378",
+      "hawaiian": "ehuwewe kūmaka"
+    },
+    {
+      "entryId": "w2w2-115117",
+      "hawaiian": "emi haʻahaʻa loa"
+    },
+    {
+      "entryId": "w2w2-112280",
+      "hawaiian": "emi māmā holo"
+    },
+    {
+      "entryId": "w2w2-191257",
+      "hawaiian": "haʻawina kālā kūmau"
+    },
+    {
+      "entryId": "w2w2-124078",
+      "hawaiian": "haku kūlohelohe"
+    },
+    {
+      "entryId": "w2w2-115425",
+      "hawaiian": "hala kea"
+    },
+    {
+      "entryId": "w2w2-121352",
+      "hawaiian": "hale hoʻoikaika kino"
+    },
+    {
+      "entryId": "w2w2-115459",
+      "hawaiian": "hale inu kī"
+    },
+    {
+      "entryId": "w2w2-115474",
+      "hawaiian": "hale kupapaʻu"
+    },
+    {
+      "entryId": "w2w2-124107",
+      "hawaiian": "hapa moʻa"
+    },
+    {
+      "entryId": "w2w2-116808",
+      "hawaiian": "heiau hoʻoulu ʻai"
+    },
+    {
+      "entryId": "w2w2-124133",
+      "hawaiian": "helu hoʻonui kemikala"
+    },
+    {
+      "entryId": "w2w2-80500",
+      "hawaiian": "hiʻona kaha"
+    },
+    {
+      "entryId": "w2w2-47954",
+      "hawaiian": "hiʻonapāʻili"
+    },
+    {
+      "entryId": "w2w2-113512",
+      "hawaiian": "hīnālea nāʻuke"
+    },
+    {
+      "entryId": "w2w2-24476",
+      "hawaiian": "hiō"
+    },
+    {
+      "entryId": "w2w2-69059",
+      "hawaiian": "hōʻano hou"
+    },
+    {
+      "entryId": "w2w2-23906",
+      "hawaiian": "hoʻokala pāʻālua"
+    },
+    {
+      "entryId": "w2w2-79865",
+      "hawaiian": "hoʻomakala"
+    },
+    {
+      "entryId": "w2w2-100650",
+      "hawaiian": "hoʻopau pilikia"
+    },
+    {
+      "entryId": "w2w2-115146",
+      "hawaiian": "hōkelo huʻa"
+    },
+    {
+      "entryId": "w2w2-185413",
+      "hawaiian": "hōmona hoʻowahine"
+    },
+    {
+      "entryId": "w2w2-13341",
+      "hawaiian": "hua inoa"
+    },
+    {
+      "entryId": "w2w2-88490",
+      "hawaiian": "hui ʻāina"
+    },
+    {
+      "entryId": "w2w2-81503",
+      "hawaiian": "huina launa"
+    },
+    {
+      "entryId": "w2w2-117218",
+      "hawaiian": "hulupuaʻa"
+    },
+    {
+      "entryId": "w2w2-109369",
+      "hawaiian": "ʻahaʻaina piha makahiki"
+    },
+    {
+      "entryId": "w2w2-28809",
+      "hawaiian": "ʻaʻaiawā"
+    },
+    {
+      "entryId": "w2w2-128580",
+      "hawaiian": "ʻaʻako ʻē"
+    },
+    {
+      "entryId": "w2w2-129560",
+      "hawaiian": "ʻaʻe malū"
+    },
+    {
+      "entryId": "w2w2-18960",
+      "hawaiian": "ʻai haʻa"
+    },
+    {
+      "entryId": "w2w2-112229",
+      "hawaiian": "ʻakaʻakai kulapepeiao"
+    },
+    {
+      "entryId": "w2w2-185348",
+      "hawaiian": "ʻaluʻaluhōkū"
+    },
+    {
+      "entryId": "w2w2-33331",
+      "hawaiian": "ʻanopili hoʻolike"
+    },
+    {
+      "entryId": "w2w2-105787",
+      "hawaiian": "ʻaoʻao kau"
+    },
+    {
+      "entryId": "w2w2-185335",
+      "hawaiian": "ʻauina kala omohia"
+    },
+    {
+      "entryId": "w2w2-125736",
+      "hawaiian": "ʻaukaʻi pāna"
+    },
+    {
+      "entryId": "w2w2-96979",
+      "hawaiian": "ʻiʻo pipi i wili ʻia"
+    },
+    {
+      "entryId": "w2w2-68916",
+      "hawaiian": "ʻōlelo hoʻākāka"
+    },
+    {
+      "entryId": "w2w2-130279",
+      "hawaiian": "ʻōlelo hoʻohālike"
+    },
+    {
+      "entryId": "w2w2-125904",
+      "hawaiian": "ʻōnaehana hōmona"
+    },
+    {
+      "entryId": "w2w2-112018",
+      "hawaiian": "ʻūhini wāwae hā"
+    },
+    {
+      "entryId": "w2w2-116118",
+      "hawaiian": "ʻuku wai"
+    },
+    {
+      "entryId": "w2w2-109479",
+      "hawaiian": "ʻumiʻumi lehelehe"
+    },
+    {
+      "entryId": "w2w2-117258",
+      "hawaiian": "iʻa ʻulaʻula uli"
+    },
+    {
+      "entryId": "w2w2-129818",
+      "hawaiian": "iʻa kai"
+    },
+    {
+      "entryId": "w2w2-115168",
+      "hawaiian": "ikehu uila"
+    },
+    {
+      "entryId": "w2w2-129533",
+      "hawaiian": "ikehuāpau"
+    },
+    {
+      "entryId": "w2w2-124341",
+      "hawaiian": "kaha hoʻokomo"
+    },
+    {
+      "entryId": "w2w2-124344",
+      "hawaiian": "kaha hoʻonaʻinaʻi"
+    },
+    {
+      "entryId": "w2w2-124350",
+      "hawaiian": "kaha kuapo"
+    },
+    {
+      "entryId": "w2w2-18054",
+      "hawaiian": "kahu aupuni"
+    },
+    {
+      "entryId": "w2w2-185023",
+      "hawaiian": "kahu lōkuʻu"
+    },
+    {
+      "entryId": "w2w2-47870",
+      "hawaiian": "kahuna makani"
+    },
+    {
+      "entryId": "w2w2-130045",
+      "hawaiian": "kaʻa kolepa"
+    },
+    {
+      "entryId": "w2w2-94329",
+      "hawaiian": "kāʻei ʻāʻī"
+    },
+    {
+      "entryId": "w2w2-66943",
+      "hawaiian": "kāʻei kua"
+    },
+    {
+      "entryId": "w2w2-121744",
+      "hawaiian": "kaʻi malihini"
+    },
+    {
+      "entryId": "w2w2-115540",
+      "hawaiian": "kaʻi wāwae"
+    },
+    {
+      "entryId": "w2w2-59138",
+      "hawaiian": "kaikōwā"
+    },
+    {
+      "entryId": "w2w2-130129",
+      "hawaiian": "kaka waha"
+    },
+    {
+      "entryId": "w2w2-129485",
+      "hawaiian": "kākoʻo luna hoʻokele"
+    },
+    {
+      "entryId": "w2w2-129979",
+      "hawaiian": "kala lua"
+    },
+    {
+      "entryId": "w2w2-130032",
+      "hawaiian": "kālai hoʻoikaika kino"
+    },
+    {
+      "entryId": "w2w2-130033",
+      "hawaiian": "kālai ʻonina"
+    },
+    {
+      "entryId": "w2w2-130124",
+      "hawaiian": "kāleka kī"
+    },
+    {
+      "entryId": "w2w2-91332",
+      "hawaiian": "kāmaʻa hakahaka"
+    },
+    {
+      "entryId": "w2w2-117521",
+      "hawaiian": "kānāwai hoʻopaʻi kalaima"
+    },
+    {
+      "entryId": "w2w2-66236",
+      "hawaiian": "kanikoʻo"
+    },
+    {
+      "entryId": "w2w2-64025",
+      "hawaiian": "kapa pulu"
+    },
+    {
+      "entryId": "w2w2-55949",
+      "hawaiian": "kāpuka ʻai"
+    },
+    {
+      "entryId": "w2w2-129353",
+      "hawaiian": "kawelo"
+    },
+    {
+      "entryId": "w2w2-129565",
+      "hawaiian": "keʻena ʻae komo"
+    },
+    {
+      "entryId": "w2w2-124745",
+      "hawaiian": "kelepona kahua"
+    },
+    {
+      "entryId": "w2w2-56331",
+      "hawaiian": "kepela"
+    },
+    {
+      "entryId": "w2w2-48802",
+      "hawaiian": "kiaʻāina"
+    },
+    {
+      "entryId": "w2w2-110540",
+      "hawaiian": "kihi lau nui"
+    },
+    {
+      "entryId": "w2w2-114800",
+      "hawaiian": "kiʻi hoʻomakaʻu manu"
+    },
+    {
+      "entryId": "w2w2-113591",
+      "hawaiian": "kiko kuhia"
+    },
+    {
+      "entryId": "w2w2-91306",
+      "hawaiian": "kikowaena pūnaewele"
+    },
+    {
+      "entryId": "w2w2-130142",
+      "hawaiian": "kilo kiʻina noiʻi"
+    },
+    {
+      "entryId": "w2w2-37432",
+      "hawaiian": "kīloi hoʻopalai"
+    },
+    {
+      "entryId": "w2w2-88064",
+      "hawaiian": "koa lau nui"
+    },
+    {
+      "entryId": "w2w2-104392",
+      "hawaiian": "koho wae moho"
+    },
+    {
+      "entryId": "w2w2-5906",
+      "hawaiian": "koloa"
+    },
+    {
+      "entryId": "w2w2-122275",
+      "hawaiian": "kūakalikea"
+    },
+    {
+      "entryId": "w2w2-130220",
+      "hawaiian": "kuana ʻāne"
+    },
+    {
+      "entryId": "w2w2-54675",
+      "hawaiian": "kuauli"
+    },
+    {
+      "entryId": "w2w2-129572",
+      "hawaiian": "kuhia hoʻololi moʻokālā"
+    },
+    {
+      "entryId": "w2w2-129573",
+      "hawaiian": "kuhia hoʻoneʻe kālā"
+    },
+    {
+      "entryId": "w2w2-24006",
+      "hawaiian": "kūʻiʻo"
+    },
+    {
+      "entryId": "w2w2-10373",
+      "hawaiian": "kūikawā"
+    },
+    {
+      "entryId": "w2w2-70476",
+      "hawaiian": "kuka waniki"
+    },
+    {
+      "entryId": "w2w2-129695",
+      "hawaiian": "kūkae kō"
+    },
+    {
+      "entryId": "w2w2-90436",
+      "hawaiian": "kūkaelio"
+    },
+    {
+      "entryId": "w2w2-40033",
+      "hawaiian": "kūkuluokalani"
+    },
+    {
+      "entryId": "w2w2-14455",
+      "hawaiian": "kula kamaliʻi"
+    },
+    {
+      "entryId": "w2w2-78425",
+      "hawaiian": "kuleleiwi"
+    },
+    {
+      "entryId": "w2w2-122284",
+      "hawaiian": "kulu hau paʻa"
+    },
+    {
+      "entryId": "w2w2-124891",
+      "hawaiian": "kumu pāhoʻonui"
+    },
+    {
+      "entryId": "w2w2-118165",
+      "hawaiian": "kumuone"
+    },
+    {
+      "entryId": "w2w2-57943",
+      "hawaiian": "kūna kaʻa ʻōhua"
+    },
+    {
+      "entryId": "w2w2-64440",
+      "hawaiian": "laehaokela"
+    },
+    {
+      "entryId": "w2w2-109355",
+      "hawaiian": "lāʻau hoʻonoenoe"
+    },
+    {
+      "entryId": "w2w2-118282",
+      "hawaiian": "lāʻau pahupahu"
+    },
+    {
+      "entryId": "w2w2-43319",
+      "hawaiian": "laina hīnaʻi"
+    },
+    {
+      "entryId": "w2w2-116249",
+      "hawaiian": "laina lahilahi"
+    },
+    {
+      "entryId": "w2w2-88194",
+      "hawaiian": "lapawāwae"
+    },
+    {
+      "entryId": "w2w2-11522",
+      "hawaiian": "laulā hawewe"
+    },
+    {
+      "entryId": "w2w2-85211",
+      "hawaiian": "laupaʻapaʻani"
+    },
+    {
+      "entryId": "w2w2-90304",
+      "hawaiian": "lawelua"
+    },
+    {
+      "entryId": "w2w2-118315",
+      "hawaiian": "leho kōlea"
+    },
+    {
+      "entryId": "w2w2-85306",
+      "hawaiian": "lehopulu"
+    },
+    {
+      "entryId": "w2w2-114621",
+      "hawaiian": "lele ʻōʻō"
+    },
+    {
+      "entryId": "w2w2-119303",
+      "hawaiian": "lʻopihi kapuaʻi lio"
+    },
+    {
+      "entryId": "w2w2-58158",
+      "hawaiian": "lima kuhikuhi"
+    },
+    {
+      "entryId": "w2w2-118504",
+      "hawaiian": "lola hoʻopalaha"
+    },
+    {
+      "entryId": "w2w2-118522",
+      "hawaiian": "lole wāwae moe pō"
+    },
+    {
+      "entryId": "w2w2-129728",
+      "hawaiian": "lonoa ana pīnaʻi"
+    },
+    {
+      "entryId": "w2w2-55064",
+      "hawaiian": "lumi ʻauʻau"
+    },
+    {
+      "entryId": "w2w2-72856",
+      "hawaiian": "mahi ululāʻau"
+    },
+    {
+      "entryId": "w2w2-124381",
+      "hawaiian": "maʻi ʻaʻai ʻanapuʻu"
+    },
+    {
+      "entryId": "w2w2-82955",
+      "hawaiian": "maʻi kau"
+    },
+    {
+      "entryId": "w2w2-130073",
+      "hawaiian": "maʻi mūkole"
+    },
+    {
+      "entryId": "w2w2-5420",
+      "hawaiian": "maiʻa maoli"
+    },
+    {
+      "entryId": "w2w2-2344",
+      "hawaiian": "maka ila"
+    },
+    {
+      "entryId": "w2w2-92799",
+      "hawaiian": "maka koa"
+    },
+    {
+      "entryId": "w2w2-92800",
+      "hawaiian": "maka koʻa"
+    },
+    {
+      "entryId": "w2w2-129547",
+      "hawaiian": "makahiki mua"
+    },
+    {
+      "entryId": "w2w2-2080",
+      "hawaiian": "makaʻāinana"
+    },
+    {
+      "entryId": "w2w2-107681",
+      "hawaiian": "mākaʻi hoʻomalu pō"
+    },
+    {
+      "entryId": "w2w2-125141",
+      "hawaiian": "mākala ʻūpā"
+    },
+    {
+      "entryId": "w2w2-2387",
+      "hawaiian": "makalena puʻu"
+    },
+    {
+      "entryId": "w2w2-69676",
+      "hawaiian": "makapaʻa"
+    },
+    {
+      "entryId": "w2w2-130199",
+      "hawaiian": "māla hoʻopuʻepuʻe"
+    },
+    {
+      "entryId": "w2w2-115205",
+      "hawaiian": "manuʻailaiki"
+    },
+    {
+      "entryId": "w2w2-102331",
+      "hawaiian": "mele kāhea"
+    },
+    {
+      "entryId": "w2w2-184931",
+      "hawaiian": "melehune pōpōehu"
+    },
+    {
+      "entryId": "w2w2-112298",
+      "hawaiian": "mīkini ʻapo leo"
+    },
+    {
+      "entryId": "w2w2-43288",
+      "hawaiian": "mīkini lola"
+    },
+    {
+      "entryId": "w2w2-118843",
+      "hawaiian": "moʻolelo ʻahaʻōlelo lāhui"
+    },
+    {
+      "entryId": "w2w2-14271",
+      "hawaiian": "mokuahi"
+    },
+    {
+      "entryId": "w2w2-129926",
+      "hawaiian": "nahele kēwai"
+    },
+    {
+      "entryId": "w2w2-116303",
+      "hawaiian": "nalo keleawe"
+    },
+    {
+      "entryId": "w2w2-53893",
+      "hawaiian": "nalo meli"
+    },
+    {
+      "entryId": "w2w2-116307",
+      "hawaiian": "nalo meli paʻahana"
+    },
+    {
+      "entryId": "w2w2-15744",
+      "hawaiian": "nele"
+    },
+    {
+      "entryId": "w2w2-112359",
+      "hawaiian": "nīoi loloa"
+    },
+    {
+      "entryId": "w2w2-42357",
+      "hawaiian": "no ka mea"
+    },
+    {
+      "entryId": "w2w2-115063",
+      "hawaiian": "noho kū"
+    },
+    {
+      "entryId": "w2w2-115080",
+      "hawaiian": "noho pōmaikaʻi"
+    },
+    {
+      "entryId": "w2w2-122296",
+      "hawaiian": "nuʻu laulaha"
+    },
+    {
+      "entryId": "w2w2-109720",
+      "hawaiian": "pae malū"
+    },
+    {
+      "entryId": "w2w2-125239",
+      "hawaiian": "pae moku hoaka"
+    },
+    {
+      "entryId": "w2w2-125240",
+      "hawaiian": "paepae alapiʻi"
+    },
+    {
+      "entryId": "w2w2-84454",
+      "hawaiian": "pahi ʻō"
+    },
+    {
+      "entryId": "w2w2-122007",
+      "hawaiian": "pahu aʻo"
+    },
+    {
+      "entryId": "w2w2-115093",
+      "hawaiian": "pahu hoʻoulu meakanu"
+    },
+    {
+      "entryId": "w2w2-122016",
+      "hawaiian": "pahu paʻi wikiō"
+    },
+    {
+      "entryId": "w2w2-129723",
+      "hawaiian": "pahu pilina moe"
+    },
+    {
+      "entryId": "w2w2-62121",
+      "hawaiian": "paʻa manehu kūʻēʻē"
+    },
+    {
+      "entryId": "w2w2-24880",
+      "hawaiian": "paʻakea"
+    },
+    {
+      "entryId": "w2w2-119466",
+      "hawaiian": "paka hanuhanu"
+    },
+    {
+      "entryId": "w2w2-29291",
+      "hawaiian": "paka lōlō"
+    },
+    {
+      "entryId": "w2w2-105501",
+      "hawaiian": "pala hao"
+    },
+    {
+      "entryId": "w2w2-66436",
+      "hawaiian": "palaoa pāpaʻa"
+    },
+    {
+      "entryId": "w2w2-70815",
+      "hawaiian": "palapala kalahala"
+    },
+    {
+      "entryId": "w2w2-51361",
+      "hawaiian": "palapala kila"
+    },
+    {
+      "entryId": "w2w2-70866",
+      "hawaiian": "palapala noi hoʻololi kānāwai"
+    },
+    {
+      "entryId": "w2w2-111672",
+      "hawaiian": "pālau kea"
+    },
+    {
+      "entryId": "w2w2-110929",
+      "hawaiian": "palehui"
+    },
+    {
+      "entryId": "w2w2-119579",
+      "hawaiian": "paniinoa kuhi laulā"
+    },
+    {
+      "entryId": "w2w2-125420",
+      "hawaiian": "papa ʻililahi"
+    },
+    {
+      "entryId": "w2w2-129049",
+      "hawaiian": "papa kuhikuhi ʻāina"
+    },
+    {
+      "entryId": "w2w2-125405",
+      "hawaiian": "papa laehano"
+    },
+    {
+      "entryId": "w2w2-119642",
+      "hawaiian": "pāpaʻi limu"
+    },
+    {
+      "entryId": "w2w2-54808",
+      "hawaiian": "pāpale ʻie"
+    },
+    {
+      "entryId": "w2w2-51842",
+      "hawaiian": "paukū kālele"
+    },
+    {
+      "entryId": "w2w2-3118",
+      "hawaiian": "pela uea"
+    },
+    {
+      "entryId": "w2w2-277",
+      "hawaiian": "pepeke ʻōhua"
+    },
+    {
+      "entryId": "w2w2-125475",
+      "hawaiian": "pihi pīnaʻi"
+    },
+    {
+      "entryId": "w2w2-112138",
+      "hawaiian": "pīlali mea ʻala"
+    },
+    {
+      "entryId": "w2w2-94414",
+      "hawaiian": "pipi kini"
+    },
+    {
+      "entryId": "w2w2-125544",
+      "hawaiian": "poelele hoʻokolohua wā loa"
+    },
+    {
+      "entryId": "w2w2-111450",
+      "hawaiian": "pōʻailewa"
+    },
+    {
+      "entryId": "w2w2-120061",
+      "hawaiian": "poʻo kuakea"
+    },
+    {
+      "entryId": "w2w2-78597",
+      "hawaiian": "poʻohala"
+    },
+    {
+      "entryId": "w2w2-42004",
+      "hawaiian": "poniʻala"
+    },
+    {
+      "entryId": "w2w2-125572",
+      "hawaiian": "pono haʻawina"
+    },
+    {
+      "entryId": "w2w2-120167",
+      "hawaiian": "pū kī wai"
+    },
+    {
+      "entryId": "w2w2-130213",
+      "hawaiian": "pū laipela kaulona maiau"
+    },
+    {
+      "entryId": "w2w2-53974",
+      "hawaiian": "pua hōkū"
+    },
+    {
+      "entryId": "w2w2-54013",
+      "hawaiian": "pua lahilahi"
+    },
+    {
+      "entryId": "w2w2-53935",
+      "hawaiian": "puaʻa laho"
+    },
+    {
+      "entryId": "w2w2-105508",
+      "hawaiian": "pualeo"
+    },
+    {
+      "entryId": "w2w2-120111",
+      "hawaiian": "puapoʻo"
+    },
+    {
+      "entryId": "w2w2-65147",
+      "hawaiian": "puhi lau milo"
+    },
+    {
+      "entryId": "w2w2-46828",
+      "hawaiian": "puʻupaʻa"
+    },
+    {
+      "entryId": "w2w2-115088",
+      "hawaiian": "puka hoʻokomo iho"
+    },
+    {
+      "entryId": "w2w2-125606",
+      "hawaiian": "puke alakaʻi"
+    },
+    {
+      "entryId": "w2w2-125610",
+      "hawaiian": "puke hoʻomakeʻaka"
+    },
+    {
+      "entryId": "w2w2-125615",
+      "hawaiian": "puke mākau noʻonoʻo"
+    },
+    {
+      "entryId": "w2w2-125617",
+      "hawaiian": "puke moʻomanaʻo"
+    },
+    {
+      "entryId": "w2w2-3757",
+      "hawaiian": "puke noiʻi"
+    },
+    {
+      "entryId": "w2w2-185013",
+      "hawaiian": "pūnaewele kūākea"
+    },
+    {
+      "entryId": "w2w2-77301",
+      "hawaiian": "uahi wai"
+    },
+    {
+      "entryId": "w2w2-77995",
+      "hawaiian": "uea makika"
+    },
+    {
+      "entryId": "w2w2-115956",
+      "hawaiian": "waha mana"
+    },
+    {
+      "entryId": "w2w2-120547",
+      "hawaiian": "wahine kāne make"
+    },
+    {
+      "entryId": "w2w2-108819",
+      "hawaiian": "wai kōī"
+    },
+    {
+      "entryId": "w2w2-125664",
+      "hawaiian": "waihona pepa"
+    },
+    {
+      "entryId": "w2w2-129648",
+      "hawaiian": "waiwai koho"
+    },
+    {
+      "entryId": "w2w2-46566",
+      "hawaiian": "weke ʻā, wekeʻaʻā"
+    },
+    {
+      "entryId": "w2w2-125690",
+      "hawaiian": "welu ʻeha"
+    },
+    {
+      "entryId": "w2w2-113579",
+      "hawaiian": "woela mōkio"
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "recipe_original": {
+    "entries": 226,
+    "covered": 58,
+    "coverage": 0.25663716814159293,
+    "hits": {
+      "1": 0,
+      "5": 0,
+      "10": 0
+    },
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "coveredAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "characterErrorRate": 0.9606522509748316,
+    "coveredCharacterErrorRate": 0.8254716981132075,
+    "missingPredictionPolicy": "Empty string for overall character error rate",
+    "failureReasons": {
+      "noMatchingRecipe": 126,
+      "missingComponentTranslations": 42
+    },
+    "candidateRecall": 0.0,
+    "candidateRecallCount": 0,
+    "byWordCount": {
+      "single": {
+        "entries": 42,
+        "covered": 18,
+        "coverage": 0.42857142857142855,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.9444444444444444,
+        "coveredCharacterErrorRate": 0.8680555555555556,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {
+          "missingComponentTranslations": 10,
+          "noMatchingRecipe": 14
+        },
+        "candidateRecall": 0.0,
+        "candidateRecallCount": 0
+      },
+      "multiple": {
+        "entries": 184,
+        "covered": 40,
+        "coverage": 0.21739130434782608,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.962888261395724,
+        "coveredCharacterErrorRate": 0.8130081300813008,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {
+          "noMatchingRecipe": 112,
+          "missingComponentTranslations": 32
+        },
+        "candidateRecall": 0.0,
+        "candidateRecallCount": 0
+      }
+    }
+  },
+  "recipe_expanded": {
+    "entries": 226,
+    "covered": 76,
+    "coverage": 0.336283185840708,
+    "hits": {
+      "1": 0,
+      "5": 0,
+      "10": 1
+    },
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.004424778761061947
+    },
+    "coveredAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.013157894736842105
+    },
+    "characterErrorRate": 0.9539170506912442,
+    "coveredCharacterErrorRate": 0.847953216374269,
+    "missingPredictionPolicy": "Empty string for overall character error rate",
+    "failureReasons": {
+      "noMatchingRecipe": 126,
+      "missingComponentTranslations": 24
+    },
+    "candidateRecall": 0.004424778761061947,
+    "candidateRecallCount": 1,
+    "byWordCount": {
+      "single": {
+        "entries": 42,
+        "covered": 22,
+        "coverage": 0.5238095238095238,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.9912280701754386,
+        "coveredCharacterErrorRate": 0.9824561403508771,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {
+          "noMatchingRecipe": 14,
+          "missingComponentTranslations": 6
+        },
+        "candidateRecall": 0.0,
+        "candidateRecallCount": 0
+      },
+      "multiple": {
+        "entries": 184,
+        "covered": 54,
+        "coverage": 0.29347826086956524,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 1
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.005434782608695652
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.018518518518518517
+        },
+        "characterErrorRate": 0.9487696651875757,
+        "coveredCharacterErrorRate": 0.814327485380117,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {
+          "noMatchingRecipe": 112,
+          "missingComponentTranslations": 18
+        },
+        "candidateRecall": 0.005434782608695652,
+        "candidateRecallCount": 1
+      }
+    }
+  },
+  "neural_17": {
+    "entries": 226,
+    "covered": 226,
+    "coverage": 1.0,
+    "hits": {
+      "1": 0,
+      "5": 0,
+      "10": 0
+    },
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "coveredAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "characterErrorRate": 0.8124778447359092,
+    "coveredCharacterErrorRate": 0.8124778447359092,
+    "missingPredictionPolicy": "Empty string for overall character error rate",
+    "failureReasons": {},
+    "candidateRecall": null,
+    "candidateRecallCount": null,
+    "byWordCount": {
+      "single": {
+        "entries": 42,
+        "covered": 42,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.9152046783625731,
+        "coveredCharacterErrorRate": 0.9152046783625731,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      },
+      "multiple": {
+        "entries": 184,
+        "covered": 184,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.7983057684550222,
+        "coveredCharacterErrorRate": 0.7983057684550222,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      }
+    }
+  },
+  "neural_29": {
+    "entries": 226,
+    "covered": 226,
+    "coverage": 1.0,
+    "hits": {
+      "1": 0,
+      "5": 0,
+      "10": 0
+    },
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "coveredAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0
+    },
+    "characterErrorRate": 0.804324707550514,
+    "coveredCharacterErrorRate": 0.804324707550514,
+    "missingPredictionPolicy": "Empty string for overall character error rate",
+    "failureReasons": {},
+    "candidateRecall": null,
+    "candidateRecallCount": null,
+    "byWordCount": {
+      "single": {
+        "entries": 42,
+        "covered": 42,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.9824561403508771,
+        "coveredCharacterErrorRate": 0.9824561403508771,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      },
+      "multiple": {
+        "entries": 184,
+        "covered": 184,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.7797498991528842,
+        "coveredCharacterErrorRate": 0.7797498991528842,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      }
+    }
+  },
+  "neural_43": {
+    "entries": 226,
+    "covered": 226,
+    "coverage": 1.0,
+    "hits": {
+      "1": 0,
+      "5": 0,
+      "10": 1
+    },
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.004424778761061947
+    },
+    "coveredAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.004424778761061947
+    },
+    "characterErrorRate": 0.7922722438851472,
+    "coveredCharacterErrorRate": 0.7922722438851472,
+    "missingPredictionPolicy": "Empty string for overall character error rate",
+    "failureReasons": {},
+    "candidateRecall": null,
+    "candidateRecallCount": null,
+    "byWordCount": {
+      "single": {
+        "entries": 42,
+        "covered": 42,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 0
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.0
+        },
+        "characterErrorRate": 0.8538011695906432,
+        "coveredCharacterErrorRate": 0.8538011695906432,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      },
+      "multiple": {
+        "entries": 184,
+        "covered": 184,
+        "coverage": 1.0,
+        "hits": {
+          "1": 0,
+          "5": 0,
+          "10": 1
+        },
+        "overallAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.005434782608695652
+        },
+        "coveredAccuracy": {
+          "1": 0.0,
+          "5": 0.0,
+          "10": 0.005434782608695652
+        },
+        "characterErrorRate": 0.7837837837837838,
+        "coveredCharacterErrorRate": 0.7837837837837838,
+        "missingPredictionPolicy": "Empty string for overall character error rate",
+        "failureReasons": {},
+        "candidateRecall": null,
+        "candidateRecallCount": null
+      }
+    }
+  },
+  "neuralMean": {
+    "overallAccuracy": {
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0014749262536873156
+    },
+    "characterErrorRate": 0.8030249320571902,
+    "characterErrorRateStd": 0.008299945328529304,
+    "seedSelection": "All three reported; no test-based seed selection"
+  }
+}
