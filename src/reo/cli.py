@@ -1,4 +1,6 @@
 from pathlib import Path
+from shutil import copy2, rmtree
+from tempfile import mkdtemp
 
 import typer
 
@@ -18,6 +20,8 @@ from reo.lexicon.ingest_hawcorpus import SOURCE as HAWCORPUS
 from reo.lexicon.ingest_hawcorpus import loadFreqList
 from reo.lexicon.ingest_kaikki import loadKaikki
 from reo.lexicon.schema import Entry
+from reo.ortho import normalize
+from reo.phon import isValidHawaiian
 from reo.search.exists import lookup
 from reo.search.glosses import headwordsForGloss
 
@@ -41,27 +45,67 @@ def _open(db: Path):
         raise typer.BadParameter(str(err)) from err
 
 
+def _recipesFor(db: Path) -> Path:
+    return RECIPES if db.resolve() == DEFAULT_DB.resolve() else db.parent / "recipes.json"
+
+
 @app.command()
 def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIST) -> None:
-    for path in (kaikki, freqlist):
-        if not path.exists():
+    for path in (kaikki, freqlist, WORCOMAL):
+        if not path.is_file():
             raise typer.BadParameter(f"missing input {path}; see README setup")
-    # build into sibling temp files and swap in only after everything succeeded
-    tmpDb, tmpRecipes = db.with_suffix(".tmp"), RECIPES.with_suffix(".tmp")
-    for t in (tmpDb, tmpRecipes):
-        t.unlink(missing_ok=True)
-    conn = store.connect(tmpDb)
-    entries = loadKaikki(kaikki)
-    store.insertEntries(conn, entries)
-    freq = loadFreqList(freqlist)
-    store.insertFreq(conn, freq, HAWCORPUS)
-    conn.close()
-    n = buildRecipes(WORCOMAL, tmpRecipes) if WORCOMAL.exists() else 0
-    tmpDb.replace(db)
+    recipePath = _recipesFor(db)
+    if db.resolve() == recipePath.resolve():
+        raise typer.BadParameter("database and recipe output paths must differ")
+    db.parent.mkdir(parents=True, exist_ok=True)
+    recipePath.parent.mkdir(parents=True, exist_ok=True)
+    staging = Path(mkdtemp(prefix=".reo-build-", dir=db.parent))
+    tmpDb, tmpRecipes = staging / "reo.db", staging / "recipes.json"
+    keepStage = False
+    try:
+        conn = store.connect(tmpDb)
+        try:
+            entries = loadKaikki(kaikki)
+            store.insertEntries(conn, entries)
+            freq = loadFreqList(freqlist)
+            store.insertFreq(conn, freq, HAWCORPUS)
+        finally:
+            conn.close()
+        n = buildRecipes(WORCOMAL, tmpRecipes)
+        if not entries or not n:
+            raise typer.BadParameter("build requires Hawaiian entries and usable compound recipes")
+        outputs = [(tmpDb, db), (tmpRecipes, recipePath)]
+        backups = {}
+        for position, (_, target) in enumerate(outputs):
+            backup = staging / f"output-{position}.backup"
+            if target.exists():
+                copy2(target, backup)
+                backups[target] = backup
+            else:
+                backups[target] = None
+        published = []
+        try:
+            for source, target in outputs:
+                source.replace(target)
+                published.append(target)
+        except OSError as error:
+            try:
+                for target in reversed(published):
+                    if backups[target] is None:
+                        target.unlink(missing_ok=True)
+                    else:
+                        backups[target].replace(target)
+            except OSError as restoreError:
+                keepStage = True
+                raise typer.BadParameter(f"restore failed; backups retained at {staging}: {restoreError}") from restoreError
+            raise typer.BadParameter(f"could not publish resources: {error}") from error
+    except OSError as error:
+        raise typer.BadParameter(f"build failed: {error}") from error
+    finally:
+        if not keepStage:
+            rmtree(staging, ignore_errors=True)
     typer.echo(f"{len(entries)} entries, {len(freq)} frequency rows -> {db}")
-    if n:
-        tmpRecipes.replace(RECIPES)
-        typer.echo(f"{n} compounding recipes -> {RECIPES}")
+    typer.echo(f"{n} compounding recipes -> {recipePath}")
 
 
 @app.command()
@@ -104,14 +148,18 @@ def generate(
     if not (concept or seed or pair or cognate or loan):
         typer.echo("give a concept and/or --seed, --pair, --cognate, --loan; see --help")
         raise typer.Exit(code=2)
+    seed = [normalize(value.strip(), lower=True) for value in seed]
+    if any(not isValidHawaiian(value, strict=True) for value in seed):
+        raise typer.BadParameter("--seed requires a nonempty Hawaiian word")
     conn = _open(db)
-    if concept and not RECIPES.exists():
+    recipePath = _recipesFor(db)
+    if concept and not recipePath.exists():
         typer.echo("note: no compounding recipes built (worcomal data missing); G6 skipped")
     cands: list[Candidate] = []
     existing: list[Candidate] = []
     if concept:
-        if RECIPES.exists():
-            recipes = loadRecipes(RECIPES)
+        if recipePath.exists():
+            recipes = loadRecipes(recipePath)
             cands += compoundsForConcept(concept, recipes, lambda g: headwordsForGloss(conn, g))
         existing = extend(conn, concept)
     for s in seed:
@@ -145,10 +193,11 @@ def generate(
 def eval(cases: Path = EVAL_CASES, db: Path = DEFAULT_DB) -> None:
     # hit@k of the committee's own words against the generators
     conn = _open(db)
-    for asset in (RECIPES, CMUDICT):
+    recipePath = _recipesFor(db)
+    for asset in (recipePath, CMUDICT):
         if not asset.exists():
             raise typer.BadParameter(f"eval needs {asset}; see README setup")
-    recipes = loadRecipes(RECIPES)
+    recipes = loadRecipes(recipePath)
     cmu = loadCmudict(CMUDICT)
     results = []
     for case in readCases(cases):

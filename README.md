@@ -52,7 +52,12 @@ uv sync --group dev
 uv run pytest
 ```
 
-Download the open data into `data/raw/` (see `docs/data-sources.md` for licenses):
+If `data/build/reo.db` and `data/build/recipes.json` are already present, the lookup and
+generation commands can use those saved resources directly. `data/raw/cmudict.dict`
+adds pronunciation-based loanwords and is required by `reo eval`. Rebuilding is optional.
+
+For a fresh resource build, download the open data into `data/raw/` (see
+`docs/data-sources.md` for licenses):
 
 ```
 mkdir -p data/raw && cd data/raw
@@ -63,6 +68,12 @@ mkdir -p worcomal-old && curl -sSL -o worcomal-old/new-all.tsv https://raw.githu
 cd ../..
 uv run reo build
 ```
+
+`reo build` requires all three source inputs: Kaikki, corpus frequencies, and the
+Worcomal compound table. It rejects missing inputs or a build with no usable entries
+or recipes before replacing saved resources. If publishing an output fails, it restores
+the previous outputs; a failed restoration reports the retained backup directory.
+For `--db PATH`, recipes are stored and read as `recipes.json` beside that database.
 
 ## Usage
 
@@ -76,7 +87,9 @@ uv run reo eval                      # hit@k of committee words per guideline
 ```
 
 The notebooks in `notebooks/` walk through the lexicon and each generator with the
-committee's own examples.
+committee's own examples. Select the project's Python 3.12 `.venv` as the kernel and
+start from the project root or its `notebooks/` directory. Both notebooks open the
+saved database read-only and report missing resources without creating an empty one.
 
 ## Layout
 
