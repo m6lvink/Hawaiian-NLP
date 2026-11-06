@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from reo.generate.affix import affix
+from reo.generate.affix import affix, uncausative
 from reo.generate.blend import blend, compound
 from reo.generate.loan import fromPronunciation, fromSpelling, loadCmudict
 from reo.generate.polynesian import reflex
@@ -156,3 +156,56 @@ def test_loan_alternatives_and_stress(tmp_path):
     cmu = {"rabbit": [["R", "AE1", "B", "AH0", "T"]], "ship": [["SH", "IH1", "P"]]}
     assert "lāpaki" in forms(fromPronunciation("rabbit", cmu))
     assert "hipa" in forms(fromPronunciation("ship", cmu))
+
+
+def test_reduplication_inverts_causative_allomorph():
+    out = forms(reduplicate("hoʻāla"))
+    assert "hoʻālaala" in out and "hoʻālaāla" not in out
+
+
+def test_loan_pronunciations_are_capped_separately():
+    cmu = {
+        "oxygen": [
+            ["AA1", "K", "S", "AH0", "JH", "AH0", "N"],
+            ["AA1", "K", "S", "IH0", "JH", "AH0", "N"],
+        ]
+    }
+    assert {"ʻokikana", "ʻokikene"} <= set(forms(fromPronunciation("oxygen", cmu)))
+
+
+def test_loan_keeps_niihau_consonants_as_flagged_variants():
+    byForm = {c.form: c for c in fromSpelling("tannic")}
+    assert "kanika" in byForm and not byForm["kanika"].niihau
+    assert byForm["tanika"].valid and byForm["tanika"].niihau
+    assert all(c.valid for c in fromSpelling("tannic"))
+    cmu = {"tannic": [["T", "AE1", "N", "IH0", "K"]]}
+    assert "tanika" in forms(fromPronunciation("tannic", cmu))
+
+
+@pytest.mark.parametrize("base", ["ala", "emi", "ʻike", "ʻā", "ā", "āla", "maʻemaʻe"])
+def test_uncausative_round_trips(base):
+    for form in affix(base):
+        if form.rationale == f"causative of {base}":
+            assert base in uncausative(form.form)
+
+
+def test_uncausative_rejects_bare_prefix_entries():
+    assert uncausative("hōʻ-") == []
+    assert uncausative("hōkū") == [] and uncausative("hoʻi") == []
+
+
+def test_loan_budget_covers_each_substitution_once():
+    # default first, then one form per single substitution, before any pair takes budget
+    cmu = {"hospital": [["HH", "AA1", "S", "P", "IH0", "T", "AH0", "L"]]}
+    out = set(forms(fromPronunciation("hospital", cmu)))
+    singles = {"hakapikala", "hokapikala", "hahapikala", "hasapikala", "hakapitala", "hakapikela"}
+    assert singles <= out
+    assert "hohapikala" in out
+
+
+def test_loan_extension_never_evicts_classic_forms():
+    # statistics has more single substitutions than one budget holds; the classic stream
+    # (final s -> h) must survive the extended-alphabet stream
+    assert "kakikikaha" in forms(fromSpelling("statistics"))
+    cmu = {"statistics": [["S", "T", "AH0", "T", "IH1", "S", "T", "IH0", "K", "S"]]}
+    assert "kakikikaha" in forms(fromPronunciation("statistics", cmu))

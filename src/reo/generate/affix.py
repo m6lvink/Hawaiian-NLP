@@ -1,6 +1,6 @@
 from reo.generate.base import Candidate, dedupe
-from reo.ortho import OKINA, normalize
-from reo.phon import SHORT_VOWELS, VOWELS, lengthen
+from reo.ortho import LONG_TO_SHORT, OKINA, normalize
+from reo.phon import LONG_VOWELS, SHORT_VOWELS, VOWELS, lengthen
 
 PREFIXES = {
     "kālai": "-ology, scientific study of",
@@ -28,6 +28,20 @@ def causative(base: str) -> list[str]:
             forms.append("hoʻ" + base[1:])
         return forms
     return ["hoʻo" + base]
+
+
+def uncausative(word: str) -> list[str]:
+    # inverse of causative(): possible bases, most likely first; [] when not causative.
+    # hō- counts only before an ʻokina (hōʻike), never bare (hōkū); hoʻ+V̄ hides ala, ʻala, āla, ʻāla
+    if word.startswith("hoʻo") and len(word) > 5:
+        return [word[4:]]
+    if word.startswith("hōʻ") and len(word) > 3 and word[3] in VOWELS:
+        return [word[2:]]
+    if word.startswith("hoʻ") and len(word) > 3 and word[3] in LONG_VOWELS:
+        long = word[3:]
+        short = long[0].translate(LONG_TO_SHORT) + long[1:]
+        return [short, OKINA + short, long, OKINA + long]
+    return []
 
 
 def affix(word: str, posClass: str | None = None) -> list[Candidate]:

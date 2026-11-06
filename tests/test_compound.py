@@ -42,6 +42,7 @@ def conn():
             _entry("kanaka", ["person, human being"]),
             _entry("halemaʻi", ["hospital"]),
             _entry("greenhouse", ["glasshouse (for plants)"]),
+            _entry("maʻemaʻe", ["to be clean"], pos="verb"),
         ],
     )
     return c
@@ -75,6 +76,7 @@ def test_headwords_for_gloss_matches_whole_gloss(conn):
     assert headwordsForGloss(conn, "sick") == ["maʻi"]
     assert "greenhouse" not in headwordsForGloss(conn, "house")
     assert headwordsForGloss(conn, "glasshouse") == ["greenhouse"]
+    assert "maʻemaʻe" in headwordsForGloss(conn, "clean")
 
 
 def test_compounds_for_concept(conn, recipes):
