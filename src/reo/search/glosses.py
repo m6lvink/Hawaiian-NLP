@@ -23,7 +23,7 @@ def headwordsForGloss(conn: sqlite3.Connection, english: str) -> list[str]:
 def _matches(word: str, gloss: str) -> bool:
     for part in _split.split(gloss):
         core = _paren.sub("", part).strip().lower()
-        core = re.sub(r"^(to|a|an|the) ", "", core)
+        core = re.sub(r"^(?:(?:to|be|a|an|the)\s+)+", "", core)
         if core == word:
             return True
     return False

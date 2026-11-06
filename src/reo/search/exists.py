@@ -1,12 +1,13 @@
 import sqlite3
 from dataclasses import dataclass, field
 
+from reo.generate.affix import uncausative
 from reo.lexicon import store
 from reo.lexicon.schema import Entry
 from reo.ortho import normalize, stripDiacritics
 from reo.phon import moraCount, syllabify
 
-PREFIXES = ["hoʻo", "kālai"]
+PREFIXES = ["kālai"]
 SUFFIXES = ["ʻia", "hia", "ana", "na"]
 MIN_STEM_MORAS = 2
 
@@ -37,8 +38,13 @@ def lookup(conn: sqlite3.Connection, word: str, nearMiss: bool = True) -> Exists
     ]
     if nearMiss:
         report.nearMiss = _nearMisses(conn, queryTs)
+    seenTs: set[str] = set()
     for stem in candidateStems(query):
-        hits = store.findByTs(conn, stripDiacritics(stem))
+        stemTs = stripDiacritics(stem)
+        if stemTs in seenTs:
+            continue  # lookup is diacritic-insensitive (ala, ʻala) --> one section per spelling
+        seenTs.add(stemTs)
+        hits = store.findByTs(conn, stemTs)
         if hits:
             report.stems[stem] = hits
     report.corpusCount = store.frequency(conn, queryTs)
@@ -48,7 +54,7 @@ def lookup(conn: sqlite3.Connection, word: str, nearMiss: bool = True) -> Exists
 
 def candidateStems(word: str) -> list[str]:
     # strip productive affixes and collapse full reduplication --> possible base forms
-    stems: list[str] = []
+    stems: list[str] = uncausative(word)
     for p in PREFIXES:
         if word.startswith(p) and len(word) > len(p) + 1:
             stems.append(word[len(p) :])

@@ -31,6 +31,8 @@ def conn():
             _entry("haumia", "pollution, defiled"),
             _entry("maʻemaʻe", "clean"),
             _entry("ulia", "accident"),
+            _entry("ala", "path"),
+            _entry("ʻala", "fragrance"),
         ],
     )
     store.insertFreq(c, [("ia", "ia", 7446), ("hale", "hale", 900)], "test")
@@ -58,7 +60,7 @@ def test_near_miss_skipped_for_short_words(conn):
 def test_near_miss(conn):
     r = lookup(conn, "hala")
     assert not r.found
-    assert [e.headword for e in r.nearMiss] == ["hale"]
+    assert sorted(e.headword for e in r.nearMiss) == ["ala", "hale", "ʻala"]
 
 
 def test_stems_surface_base_forms(conn):
@@ -66,6 +68,10 @@ def test_stems_surface_base_forms(conn):
     assert "maʻemaʻe" in r.stems
     r = lookup(conn, "ulialia")
     assert "ulia" in r.stems
+    # ala and ʻala share a traditional spelling --> one stem section, not two identical ones
+    r = lookup(conn, "hoʻāla")
+    assert list(r.stems) == ["ala"]
+    assert {e.headword for e in r.stems["ala"]} == {"ala", "ʻala"}
 
 
 def test_candidate_stems():
@@ -94,3 +100,12 @@ def test_stems_are_valid_and_not_from_pseudo_prefixes():
     assert candidateStems("hana") == []
     assert "hoki" in reduplicationStems("hohoki")
     assert "lani" in reduplicationStems("lalani")
+
+
+def test_causative_allomorph_stems():
+    assert "ala" in candidateStems("hoʻāla")
+    assert "ʻike" in candidateStems("hōʻike")
+    assert candidateStems("hōkū") == []
+    assert candidateStems("hoʻi") == []
+    # one-syllable bases survive only as their long-vowel readings (ā, ʻā)
+    assert {"ā", "ʻā"} <= set(candidateStems("hoʻā"))
