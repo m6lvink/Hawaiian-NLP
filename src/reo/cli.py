@@ -97,7 +97,9 @@ def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIS
                         backups[target].replace(target)
             except OSError as restoreError:
                 keepStage = True
-                raise typer.BadParameter(f"restore failed; backups retained at {staging}: {restoreError}") from restoreError
+                raise typer.BadParameter(
+                    f"restore failed; backups retained at {staging}: {restoreError}"
+                ) from restoreError
             raise typer.BadParameter(f"could not publish resources: {error}") from error
     except OSError as error:
         raise typer.BadParameter(f"build failed: {error}") from error
