@@ -16,6 +16,11 @@ dev = [
     "pytest>=8.2",
     "ruff>=0.5",
 ]
+experiments = [
+    "numpy>=2.5.4",
+    "scipy>=1.18.1",
+    "tqdm>=4.70.1",
+]
 
 [build-system]
 requires = ["hatchling"]
