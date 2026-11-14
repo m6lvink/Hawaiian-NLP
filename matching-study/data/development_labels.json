@@ -1,0 +1,866 @@
+[
+  {
+    "entryId": "w2w2-124037",
+    "hawaiian": "aʻa kino akemāmā"
+  },
+  {
+    "entryId": "w2w2-129904",
+    "hawaiian": "akamai maka launa"
+  },
+  {
+    "entryId": "w2w2-129881",
+    "hawaiian": "ala hai limahana"
+  },
+  {
+    "entryId": "w2w2-76463",
+    "hawaiian": "ala hānuku"
+  },
+  {
+    "entryId": "w2w2-11673",
+    "hawaiian": "alaula"
+  },
+  {
+    "entryId": "w2w2-129729",
+    "hawaiian": "ana pīnaʻi"
+  },
+  {
+    "entryId": "w2w2-129730",
+    "hawaiian": "ana pīnaʻi"
+  },
+  {
+    "entryId": "w2w2-129891",
+    "hawaiian": "ana pīnaʻi hawewe lēkiō"
+  },
+  {
+    "entryId": "w2w2-22397",
+    "hawaiian": "au makani kikī"
+  },
+  {
+    "entryId": "w2w2-185350",
+    "hawaiian": "ea māmā"
+  },
+  {
+    "entryId": "w2w2-100164",
+    "hawaiian": "eaʻaʻā"
+  },
+  {
+    "entryId": "w2w2-86911",
+    "hawaiian": "eamāmā"
+  },
+  {
+    "entryId": "w2w2-185357",
+    "hawaiian": "ehuea kōā kaiahōkū"
+  },
+  {
+    "entryId": "w2w2-124111",
+    "hawaiian": "hāʻawiaholo"
+  },
+  {
+    "entryId": "w2w2-85890",
+    "hawaiian": "haʻawina hoʻi hope"
+  },
+  {
+    "entryId": "w2w2-124116",
+    "hawaiian": "haʻi hoʻokō"
+  },
+  {
+    "entryId": "w2w2-129837",
+    "hawaiian": "hakinaheʻe papakū"
+  },
+  {
+    "entryId": "w2w2-115416",
+    "hawaiian": "halaʻai"
+  },
+  {
+    "entryId": "w2w2-110305",
+    "hawaiian": "hana kuleana pau"
+  },
+  {
+    "entryId": "w2w2-124069",
+    "hawaiian": "hauwaiūtepe"
+  },
+  {
+    "entryId": "w2w2-185456",
+    "hawaiian": "hawewe lēkiō"
+  },
+  {
+    "entryId": "w2w2-129865",
+    "hawaiian": "heʻe"
+  },
+  {
+    "entryId": "w2w2-69532",
+    "hawaiian": "helu kuhi"
+  },
+  {
+    "entryId": "w2w2-79472",
+    "hawaiian": "helu naʻau"
+  },
+  {
+    "entryId": "w2w2-124164",
+    "hawaiian": "hoaka kū"
+  },
+  {
+    "entryId": "w2w2-129867",
+    "hawaiian": "hoʻohua"
+  },
+  {
+    "entryId": "w2w2-57804",
+    "hawaiian": "hoʻokamakama"
+  },
+  {
+    "entryId": "w2w2-3818",
+    "hawaiian": "hoʻopuka hoʻoponopono ʻia"
+  },
+  {
+    "entryId": "w2w2-185468",
+    "hawaiian": "hōkūhele kinoea"
+  },
+  {
+    "entryId": "w2w2-31196",
+    "hawaiian": "hope hōʻuluʻulu palapala"
+  },
+  {
+    "entryId": "w2w2-31197",
+    "hawaiian": "hope kahua"
+  },
+  {
+    "entryId": "w2w2-124280",
+    "hawaiian": "hua loulou"
+  },
+  {
+    "entryId": "w2w2-124295",
+    "hawaiian": "huaʻōlelo puana like"
+  },
+  {
+    "entryId": "w2w2-129408",
+    "hawaiian": "hualono"
+  },
+  {
+    "entryId": "w2w2-8606",
+    "hawaiian": "huamakani"
+  },
+  {
+    "entryId": "w2w2-117010",
+    "hawaiian": "hue wai pueo"
+  },
+  {
+    "entryId": "w2w2-108493",
+    "hawaiian": "huila mūhune"
+  },
+  {
+    "entryId": "w2w2-78738",
+    "hawaiian": "huinanui hapa"
+  },
+  {
+    "entryId": "w2w2-129442",
+    "hawaiian": "huli loea"
+  },
+  {
+    "entryId": "w2w2-117230",
+    "hawaiian": "humuhumu umauma lei"
+  },
+  {
+    "entryId": "w2w2-112103",
+    "hawaiian": "ʻahalualike"
+  },
+  {
+    "entryId": "w2w2-185329",
+    "hawaiian": "ʻai kula kiʻekiʻe"
+  },
+  {
+    "entryId": "w2w2-125724",
+    "hawaiian": "ʻai peku"
+  },
+  {
+    "entryId": "w2w2-75903",
+    "hawaiian": "ʻaila meakanu"
+  },
+  {
+    "entryId": "w2w2-77178",
+    "hawaiian": "ʻāina kumu wai"
+  },
+  {
+    "entryId": "w2w2-125793",
+    "hawaiian": "ʻāpana noiʻi"
+  },
+  {
+    "entryId": "w2w2-78459",
+    "hawaiian": "ʻau pōuleule"
+  },
+  {
+    "entryId": "w2w2-11950",
+    "hawaiian": "ʻauinalā"
+  },
+  {
+    "entryId": "w2w2-125733",
+    "hawaiian": "ʻaukā helu hapa ʻumi"
+  },
+  {
+    "entryId": "w2w2-184887",
+    "hawaiian": "ʻauola kumukahi"
+  },
+  {
+    "entryId": "w2w2-90459",
+    "hawaiian": "ʻawelike kaha"
+  },
+  {
+    "entryId": "w2w2-8456",
+    "hawaiian": "ʻō koholā"
+  },
+  {
+    "entryId": "w2w2-119055",
+    "hawaiian": "ʻōhiʻa ma ka nahele"
+  },
+  {
+    "entryId": "w2w2-119255",
+    "hawaiian": "ʻoʻopu haole"
+  },
+  {
+    "entryId": "w2w2-109354",
+    "hawaiian": "ʻoihana haʻilono"
+  },
+  {
+    "entryId": "w2w2-36952",
+    "hawaiian": "ʻoihana hana kālā"
+  },
+  {
+    "entryId": "w2w2-109604",
+    "hawaiian": "ʻoki mahiole"
+  },
+  {
+    "entryId": "w2w2-119193",
+    "hawaiian": "ʻōlemukaʻa"
+  },
+  {
+    "entryId": "w2w2-125893",
+    "hawaiian": "ʻoma kōʻala"
+  },
+  {
+    "entryId": "w2w2-130281",
+    "hawaiian": "ʻōnaehana noi pūnaewele"
+  },
+  {
+    "entryId": "w2w2-99545",
+    "hawaiian": "ʻōpū ʻukuʻuku"
+  },
+  {
+    "entryId": "w2w2-185271",
+    "hawaiian": "ʻōpū kaiahōkū wiliau"
+  },
+  {
+    "entryId": "w2w2-9135",
+    "hawaiian": "ʻuaʻu kani"
+  },
+  {
+    "entryId": "w2w2-112595",
+    "hawaiian": "ʻulaʻulaila"
+  },
+  {
+    "entryId": "w2w2-129878",
+    "hawaiian": "iho ikehu lā"
+  },
+  {
+    "entryId": "w2w2-6223",
+    "hawaiian": "ikehu neʻe"
+  },
+  {
+    "entryId": "w2w2-191253",
+    "hawaiian": "inoa mea hoʻohana"
+  },
+  {
+    "entryId": "w2w2-27369",
+    "hawaiian": "ipu pāʻina"
+  },
+  {
+    "entryId": "w2w2-185369",
+    "hawaiian": "iwi ʻanoʻano"
+  },
+  {
+    "entryId": "w2w2-123250",
+    "hawaiian": "iwi ʻanoʻano maka"
+  },
+  {
+    "entryId": "w2w2-114834",
+    "hawaiian": "iwi manamana lima"
+  },
+  {
+    "entryId": "w2w2-124339",
+    "hawaiian": "kaha hoʻokaulihi"
+  },
+  {
+    "entryId": "w2w2-124342",
+    "hawaiian": "kaha hoʻolālani"
+  },
+  {
+    "entryId": "w2w2-124345",
+    "hawaiian": "kaha hoʻoneʻe"
+  },
+  {
+    "entryId": "w2w2-124349",
+    "hawaiian": "kaha kiʻi kūkulu"
+  },
+  {
+    "entryId": "w2w2-117129",
+    "hawaiian": "kahahui"
+  },
+  {
+    "entryId": "w2w2-117085",
+    "hawaiian": "kaʻa hapaʻumi"
+  },
+  {
+    "entryId": "w2w2-122854",
+    "hawaiian": "kaʻa holo ʻāpuʻupuʻu"
+  },
+  {
+    "entryId": "w2w2-130114",
+    "hawaiian": "kaʻaahi huila hao"
+  },
+  {
+    "entryId": "w2w2-124704",
+    "hawaiian": "kāʻei kau lā"
+  },
+  {
+    "entryId": "w2w2-185039",
+    "hawaiian": "kāʻei manehu mākēneki"
+  },
+  {
+    "entryId": "w2w2-100662",
+    "hawaiian": "kaʻina pīʻāpā"
+  },
+  {
+    "entryId": "w2w2-124321",
+    "hawaiian": "kāinoa hiki mua"
+  },
+  {
+    "entryId": "w2w2-35336",
+    "hawaiian": "kākāʻōlelo"
+  },
+  {
+    "entryId": "w2w2-129981",
+    "hawaiian": "kala ʻauina kahi"
+  },
+  {
+    "entryId": "w2w2-130043",
+    "hawaiian": "kālā noi"
+  },
+  {
+    "entryId": "w2w2-129615",
+    "hawaiian": "kālai koehana"
+  },
+  {
+    "entryId": "w2w2-129947",
+    "hawaiian": "kālai lolouila"
+  },
+  {
+    "entryId": "w2w2-15015",
+    "hawaiian": "kālaiʻāina"
+  },
+  {
+    "entryId": "w2w2-28036",
+    "hawaiian": "kālaimoku"
+  },
+  {
+    "entryId": "w2w2-59577",
+    "hawaiian": "kalo kalakoa"
+  },
+  {
+    "entryId": "w2w2-124322",
+    "hawaiian": "kaola kāwele"
+  },
+  {
+    "entryId": "w2w2-64048",
+    "hawaiian": "kapuahi ʻaila māhu"
+  },
+  {
+    "entryId": "w2w2-129634",
+    "hawaiian": "kēkelē laeuhai"
+  },
+  {
+    "entryId": "w2w2-124744",
+    "hawaiian": "kelepona inoa"
+  },
+  {
+    "entryId": "w2w2-130207",
+    "hawaiian": "kelepona paʻalima"
+  },
+  {
+    "entryId": "w2w2-114231",
+    "hawaiian": "kī kaola"
+  },
+  {
+    "entryId": "w2w2-49050",
+    "hawaiian": "kia kaʻa"
+  },
+  {
+    "entryId": "w2w2-114797",
+    "hawaiian": "kiʻe kūpono"
+  },
+  {
+    "entryId": "w2w2-185047",
+    "hawaiian": "kilo hōkū kūmaka"
+  },
+  {
+    "entryId": "w2w2-112313",
+    "hawaiian": "kīloi ulele kikī"
+  },
+  {
+    "entryId": "w2w2-114777",
+    "hawaiian": "kini kīkī"
+  },
+  {
+    "entryId": "w2w2-185092",
+    "hawaiian": "koli hapa meki"
+  },
+  {
+    "entryId": "w2w2-102353",
+    "hawaiian": "kolokolo kuahiwi"
+  },
+  {
+    "entryId": "w2w2-91057",
+    "hawaiian": "kūʻē lula"
+  },
+  {
+    "entryId": "w2w2-124913",
+    "hawaiian": "kuʻi nukeliu"
+  },
+  {
+    "entryId": "w2w2-124847",
+    "hawaiian": "kūkā hoʻēmiemi"
+  },
+  {
+    "entryId": "w2w2-112082",
+    "hawaiian": "kūkaeakua"
+  },
+  {
+    "entryId": "w2w2-38427",
+    "hawaiian": "kūkaehao"
+  },
+  {
+    "entryId": "w2w2-8605",
+    "hawaiian": "kūkaelā"
+  },
+  {
+    "entryId": "w2w2-185120",
+    "hawaiian": "kūkālā kākau"
+  },
+  {
+    "entryId": "w2w2-90720",
+    "hawaiian": "kukui hele pō"
+  },
+  {
+    "entryId": "w2w2-92880",
+    "hawaiian": "kula uku"
+  },
+  {
+    "entryId": "w2w2-26330",
+    "hawaiian": "kulanui"
+  },
+  {
+    "entryId": "w2w2-117530",
+    "hawaiian": "kumu hōʻaiʻē"
+  },
+  {
+    "entryId": "w2w2-12130",
+    "hawaiian": "kumukānāwai"
+  },
+  {
+    "entryId": "w2w2-65554",
+    "hawaiian": "kūnalohia"
+  },
+  {
+    "entryId": "w2w2-3873",
+    "hawaiian": "lani"
+  },
+  {
+    "entryId": "w2w2-116177",
+    "hawaiian": "lani paʻa"
+  },
+  {
+    "entryId": "w2w2-104286",
+    "hawaiian": "lapa niho"
+  },
+  {
+    "entryId": "w2w2-116197",
+    "hawaiian": "lau kapalili"
+  },
+  {
+    "entryId": "w2w2-1259",
+    "hawaiian": "laulā kala"
+  },
+  {
+    "entryId": "w2w2-88533",
+    "hawaiian": "lehua kahiki"
+  },
+  {
+    "entryId": "w2w2-57243",
+    "hawaiian": "lei ʻāʻī"
+  },
+  {
+    "entryId": "w2w2-73229",
+    "hawaiian": "lilina puʻu mauʻu"
+  },
+  {
+    "entryId": "w2w2-79363",
+    "hawaiian": "luaʻuhane"
+  },
+  {
+    "entryId": "w2w2-108173",
+    "hawaiian": "lula poho"
+  },
+  {
+    "entryId": "w2w2-99389",
+    "hawaiian": "lumi linohau"
+  },
+  {
+    "entryId": "w2w2-96841",
+    "hawaiian": "luna hoʻokele"
+  },
+  {
+    "entryId": "w2w2-118578",
+    "hawaiian": "luna hoʻokō"
+  },
+  {
+    "entryId": "w2w2-118597",
+    "hawaiian": "luna leka"
+  },
+  {
+    "entryId": "w2w2-129830",
+    "hawaiian": "mahi maʻemaʻe"
+  },
+  {
+    "entryId": "w2w2-72842",
+    "hawaiian": "mahina hapalua hope"
+  },
+  {
+    "entryId": "w2w2-82942",
+    "hawaiian": "maʻi hilo"
+  },
+  {
+    "entryId": "w2w2-107488",
+    "hawaiian": "maiʻa ʻohe"
+  },
+  {
+    "entryId": "w2w2-5394",
+    "hawaiian": "maiʻa ihu ʻū"
+  },
+  {
+    "entryId": "w2w2-5413",
+    "hawaiian": "maiʻa loha"
+  },
+  {
+    "entryId": "w2w2-5456",
+    "hawaiian": "maile haʻi wale"
+  },
+  {
+    "entryId": "w2w2-87230",
+    "hawaiian": "maile kaluhea"
+  },
+  {
+    "entryId": "w2w2-2358",
+    "hawaiian": "maka keleawe"
+  },
+  {
+    "entryId": "w2w2-2316",
+    "hawaiian": "makahekili"
+  },
+  {
+    "entryId": "w2w2-2532",
+    "hawaiian": "makaʻala maʻaka"
+  },
+  {
+    "entryId": "w2w2-107691",
+    "hawaiian": "mākaʻi koa"
+  },
+  {
+    "entryId": "w2w2-107692",
+    "hawaiian": "mākaʻi kū huina"
+  },
+  {
+    "entryId": "w2w2-2423",
+    "hawaiian": "makani holo ʻūhā"
+  },
+  {
+    "entryId": "w2w2-75145",
+    "hawaiian": "manamana lima nui"
+  },
+  {
+    "entryId": "w2w2-92442",
+    "hawaiian": "manawaea"
+  },
+  {
+    "entryId": "w2w2-115244",
+    "hawaiian": "manu mūkīkī"
+  },
+  {
+    "entryId": "w2w2-83929",
+    "hawaiian": "mauʻu kūkae puaʻa"
+  },
+  {
+    "entryId": "w2w2-185150",
+    "hawaiian": "maulele lewa lipo"
+  },
+  {
+    "entryId": "w2w2-124427",
+    "hawaiian": "me ke kau i ka hano"
+  },
+  {
+    "entryId": "w2w2-124429",
+    "hawaiian": "me ke kau i ka hano hāweo"
+  },
+  {
+    "entryId": "w2w2-111820",
+    "hawaiian": "mea kau lole"
+  },
+  {
+    "entryId": "w2w2-118722",
+    "hawaiian": "mele ukali hua kumu"
+  },
+  {
+    "entryId": "w2w2-191276",
+    "hawaiian": "mīkini hoʻēmi kawaūea"
+  },
+  {
+    "entryId": "w2w2-104039",
+    "hawaiian": "mimi kō"
+  },
+  {
+    "entryId": "w2w2-118830",
+    "hawaiian": "moʻoahilele"
+  },
+  {
+    "entryId": "w2w2-62735",
+    "hawaiian": "moʻohelu kālā"
+  },
+  {
+    "entryId": "w2w2-105967",
+    "hawaiian": "mokihana kūkae moa"
+  },
+  {
+    "entryId": "w2w2-125181",
+    "hawaiian": "mokuhaulana"
+  },
+  {
+    "entryId": "w2w2-48176",
+    "hawaiian": "muli puka"
+  },
+  {
+    "entryId": "w2w2-48173",
+    "hawaiian": "naʻinaʻi mimi"
+  },
+  {
+    "entryId": "w2w2-116302",
+    "hawaiian": "nalo hope ʻeha"
+  },
+  {
+    "entryId": "w2w2-109513",
+    "hawaiian": "pā halihali"
+  },
+  {
+    "entryId": "w2w2-3115",
+    "hawaiian": "pā uea maka ʻaha"
+  },
+  {
+    "entryId": "w2w2-185197",
+    "hawaiian": "pāhawewe ʻumekaumaha"
+  },
+  {
+    "entryId": "w2w2-94291",
+    "hawaiian": "pahu kupapaʻu"
+  },
+  {
+    "entryId": "w2w2-60722",
+    "hawaiian": "pahuwaiea"
+  },
+  {
+    "entryId": "w2w2-111225",
+    "hawaiian": "paʻaalewa"
+  },
+  {
+    "entryId": "w2w2-120579",
+    "hawaiian": "paʻalole hele lewa"
+  },
+  {
+    "entryId": "w2w2-125302",
+    "hawaiian": "pākihuila"
+  },
+  {
+    "entryId": "w2w2-51723",
+    "hawaiian": "pakuhi makaʻaha"
+  },
+  {
+    "entryId": "w2w2-125322",
+    "hawaiian": "palaoa pūhaʻuhaʻu"
+  },
+  {
+    "entryId": "w2w2-70778",
+    "hawaiian": "palapala hōʻike ukana o ka moku"
+  },
+  {
+    "entryId": "w2w2-70883",
+    "hawaiian": "palapala lani"
+  },
+  {
+    "entryId": "w2w2-70812",
+    "hawaiian": "palapalai lau liʻi"
+  },
+  {
+    "entryId": "w2w2-122093",
+    "hawaiian": "palena holo kani"
+  },
+  {
+    "entryId": "w2w2-112033",
+    "hawaiian": "pālulu ʻaoʻao"
+  },
+  {
+    "entryId": "w2w2-49394",
+    "hawaiian": "panepoʻo"
+  },
+  {
+    "entryId": "w2w2-125265",
+    "hawaiian": "pani ʻenekini"
+  },
+  {
+    "entryId": "w2w2-105782",
+    "hawaiian": "pani.pipi"
+  },
+  {
+    "entryId": "w2w2-119577",
+    "hawaiian": "paniinoa kālele manaʻo"
+  },
+  {
+    "entryId": "w2w2-64449",
+    "hawaiian": "papa huaʻōlelo"
+  },
+  {
+    "entryId": "w2w2-119646",
+    "hawaiian": "papa keʻehina"
+  },
+  {
+    "entryId": "w2w2-46994",
+    "hawaiian": "papa kuhikuhi"
+  },
+  {
+    "entryId": "w2w2-185214",
+    "hawaiian": "papahana kūwaho"
+  },
+  {
+    "entryId": "w2w2-117418",
+    "hawaiian": "paukū iwi kuamoʻo"
+  },
+  {
+    "entryId": "w2w2-119713",
+    "hawaiian": "pehuakoa"
+  },
+  {
+    "entryId": "w2w2-65800",
+    "hawaiian": "penikala"
+  },
+  {
+    "entryId": "w2w2-119751",
+    "hawaiian": "pepa lei"
+  },
+  {
+    "entryId": "w2w2-57464",
+    "hawaiian": "pika pua"
+  },
+  {
+    "entryId": "w2w2-41995",
+    "hawaiian": "pōʻai lōʻihi"
+  },
+  {
+    "entryId": "w2w2-61866",
+    "hawaiian": "poʻoʻōlelo"
+  },
+  {
+    "entryId": "w2w2-37690",
+    "hawaiian": "poʻomanaʻo"
+  },
+  {
+    "entryId": "w2w2-54012",
+    "hawaiian": "pua laha ʻole"
+  },
+  {
+    "entryId": "w2w2-94314",
+    "hawaiian": "puapuaʻi lā"
+  },
+  {
+    "entryId": "w2w2-65138",
+    "hawaiian": "puhi kāpīpī"
+  },
+  {
+    "entryId": "w2w2-65154",
+    "hawaiian": "puhi nukuʻula"
+  },
+  {
+    "entryId": "w2w2-26061",
+    "hawaiian": "puʻulele"
+  },
+  {
+    "entryId": "w2w2-99285",
+    "hawaiian": "puʻumana"
+  },
+  {
+    "entryId": "w2w2-56187",
+    "hawaiian": "puʻupau"
+  },
+  {
+    "entryId": "w2w2-74986",
+    "hawaiian": "puʻuwai pana ʻewaʻewa"
+  },
+  {
+    "entryId": "w2w2-17735",
+    "hawaiian": "pukaaniani"
+  },
+  {
+    "entryId": "w2w2-125619",
+    "hawaiian": "puke ʻalemanaka"
+  },
+  {
+    "entryId": "w2w2-120185",
+    "hawaiian": "pūliki kaua"
+  },
+  {
+    "entryId": "w2w2-70640",
+    "hawaiian": "pūpū kani oe"
+  },
+  {
+    "entryId": "w2w2-126042",
+    "hawaiian": "tuko pīlali"
+  },
+  {
+    "entryId": "w2w2-94959",
+    "hawaiian": "ua limua"
+  },
+  {
+    "entryId": "w2w2-105440",
+    "hawaiian": "uinihapa ʻakopie"
+  },
+  {
+    "entryId": "w2w2-77530",
+    "hawaiian": "ula pāpapa"
+  },
+  {
+    "entryId": "w2w2-78032",
+    "hawaiian": "ulele kikī"
+  },
+  {
+    "entryId": "w2w2-103345",
+    "hawaiian": "ulu hānau"
+  },
+  {
+    "entryId": "w2w2-67951",
+    "hawaiian": "ulukai"
+  },
+  {
+    "entryId": "w2w2-122625",
+    "hawaiian": "unu lawelawe"
+  },
+  {
+    "entryId": "w2w2-36954",
+    "hawaiian": "waihona kālā"
+  },
+  {
+    "entryId": "w2w2-66551",
+    "hawaiian": "waihona ō"
+  }
+]

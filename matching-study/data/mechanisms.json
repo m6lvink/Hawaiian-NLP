@@ -1,0 +1,176 @@
+[
+  {
+    "method": "concat",
+    "middle": "",
+    "count": 465362,
+    "frequency": 0.6578651987186556
+  },
+  {
+    "method": "drop_left",
+    "middle": "",
+    "count": 221832,
+    "frequency": 0.3135957657955673
+  },
+  {
+    "method": "glue",
+    "middle": "a",
+    "count": 1216,
+    "frequency": 0.001719014620106251
+  },
+  {
+    "method": "glue",
+    "middle": "b",
+    "count": 618,
+    "frequency": 0.0008736439434421571
+  },
+  {
+    "method": "glue",
+    "middle": "c",
+    "count": 373,
+    "frequency": 0.0005272964254108812
+  },
+  {
+    "method": "glue",
+    "middle": "d",
+    "count": 911,
+    "frequency": 0.001287847301740785
+  },
+  {
+    "method": "glue",
+    "middle": "e",
+    "count": 1185,
+    "frequency": 0.0016751910566002528
+  },
+  {
+    "method": "glue",
+    "middle": "f",
+    "count": 435,
+    "frequency": 0.0006149435524228776
+  },
+  {
+    "method": "glue",
+    "middle": "g",
+    "count": 701,
+    "frequency": 0.00099097800057112
+  },
+  {
+    "method": "glue",
+    "middle": "h",
+    "count": 342,
+    "frequency": 0.00048347286190488306
+  },
+  {
+    "method": "glue",
+    "middle": "i",
+    "count": 1073,
+    "frequency": 0.001516860762643098
+  },
+  {
+    "method": "glue",
+    "middle": "j",
+    "count": 113,
+    "frequency": 0.00015974395729605786
+  },
+  {
+    "method": "glue",
+    "middle": "k",
+    "count": 618,
+    "frequency": 0.0008736439434421571
+  },
+  {
+    "method": "glue",
+    "middle": "l",
+    "count": 1236,
+    "frequency": 0.0017472878868843142
+  },
+  {
+    "method": "glue",
+    "middle": "m",
+    "count": 799,
+    "frequency": 0.0011295170077836303
+  },
+  {
+    "method": "glue",
+    "middle": "n",
+    "count": 2197,
+    "frequency": 0.0031058183555702575
+  },
+  {
+    "method": "glue",
+    "middle": "o",
+    "count": 600,
+    "frequency": 0.0008481980033419001
+  },
+  {
+    "method": "glue",
+    "middle": "p",
+    "count": 527,
+    "frequency": 0.000745000579601969
+  },
+  {
+    "method": "glue",
+    "middle": "q",
+    "count": 6,
+    "frequency": 8.481980033419002e-06
+  },
+  {
+    "method": "glue",
+    "middle": "r",
+    "count": 1422,
+    "frequency": 0.0020102292679203032
+  },
+  {
+    "method": "glue",
+    "middle": "s",
+    "count": 3080,
+    "frequency": 0.004354083083821754
+  },
+  {
+    "method": "glue",
+    "middle": "t",
+    "count": 1511,
+    "frequency": 0.0021360453050826853
+  },
+  {
+    "method": "glue",
+    "middle": "u",
+    "count": 358,
+    "frequency": 0.0005060914753273338
+  },
+  {
+    "method": "glue",
+    "middle": "v",
+    "count": 402,
+    "frequency": 0.0005682926622390731
+  },
+  {
+    "method": "glue",
+    "middle": "w",
+    "count": 171,
+    "frequency": 0.00024173643095244153
+  },
+  {
+    "method": "glue",
+    "middle": "x",
+    "count": 41,
+    "frequency": 5.796019689502984e-05
+  },
+  {
+    "method": "glue",
+    "middle": "y",
+    "count": 61,
+    "frequency": 8.623346367309318e-05
+  },
+  {
+    "method": "glue",
+    "middle": "z",
+    "count": 192,
+    "frequency": 0.00027142336106940806
+  },
+  {
+    "method": "glue",
+    "middle": " ",
+    "count": 0,
+    "frequency": 0.6578651987186556
+  }
+]
