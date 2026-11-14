@@ -1,0 +1,1978 @@
+[
+ {
+  "entryId": "w2w2-115954",
+  "english": "To scold, utter scathing remarks; one who does so",
+  "recipe": "one-eyed",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124320",
+  "english": "Late registration",
+  "recipe": "late",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118732",
+  "english": "Clothes presser, mangle",
+  "recipe": "clothes",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-34828",
+  "english": "Company of warriors",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124830",
+  "english": "Due process of law,   the process by which the government must treat accused persons fairly according to rules established by law",
+  "recipe": "law",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-93168",
+  "english": "Having ways of ordinary folk",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112333",
+  "english": "Reel-to-reel tape",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-128985",
+  "english": "Homozygous,   having identical alleles for a trait in a pair of alleles inherited one from each parent, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-109117",
+  "english": "Two sheets, as of printed percale or patchwork, sewn together at edges, used as bed covering over the sleeper and under the nicer quilt; In some, the lower edges are left open so that a blanket may be inserted",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113628",
+  "english": "Crepuscular,   appearing or flying in the twilight",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124748",
+  "english": "/  Local call; to make such a call",
+  "recipe": "local",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-70870",
+  "english": "Thematic map",
+  "recipe": "map",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-109896",
+  "english": "White person",
+  "recipe": "white",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-35382",
+  "english": "Practice of telling stories all night, especially to a chief",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-105786",
+  "english": "Directrix, as a line from which a curve can be made by taking all equidistant points of a conic section, in math",
+  "recipe": "aerosol can",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-53829",
+  "english": "Place where bones of chiefs were hidden, as in a cave",
+  "recipe": "meeting place",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-103578",
+  "english": "A kind of fine, slippery brown alga forming a thin layer on stones in ocean pools; Eaten by small fish but not by people",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185166",
+  "english": "True brightness, in astronomy",
+  "recipe": "true",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-3417",
+  "english": "A fine pandanus mat, of 6 cm strands",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-59955",
+  "english": "Charge card",
+  "recipe": "charge",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125909",
+  "english": "Coordinated physician referral system",
+  "recipe": "endocrine system",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-81105",
+  "english": "Warranty, a written guarantee of integrity of a product with promise to repair or replace",
+  "recipe": "guarantee",
+  "label": "equivalent",
+  "note": "synonym of the main sense",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-110923",
+  "english": "Writ of error",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184997",
+  "english": "Spindle fiber,   a structure that forms inside a dividing cell during mitosis",
+  "recipe": "cell phone",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124781",
+  "english": "Tile windows, as in a computer program",
+  "recipe": "tile",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-95163",
+  "english": "Sudden strong wind, gust",
+  "recipe": "solar wind",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-75150",
+  "english": "A kind of seaweed",
+  "recipe": "seaweed",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185467",
+  "english": "Terrestrial planet,   a planet primarily composed of solid matter",
+  "recipe": "dark matter",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-87231",
+  "english": "A variety of maile  , with narrow pointed leaves",
+  "recipe": "leaves",
+  "label": "related but different",
+  "note": "word matches but the recipe parts do not carry that sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-116855",
+  "english": "A reedlike grass, a bent grass  , originally found in Australia, and now found through Polynesia; Probable",
+  "recipe": "grass",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-89943",
+  "english": "Biological control",
+  "recipe": "remote control",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115036",
+  "english": "Mushroom coral",
+  "recipe": "mushroom",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-66701",
+  "english": "The pride of Barbados  , an ornamental leguminous shrub with red and orange flowers; One variety has yellow flowers",
+  "recipe": "red",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-18491",
+  "english": "Water oozing as from a precipice or trickling down",
+  "recipe": "water chestnut",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-59388",
+  "english": "Sorcery to free a victim from power of the hana aloha, love inducing sorcery",
+  "recipe": "power of attorney",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-49367",
+  "english": "Order form",
+  "recipe": "form",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-65171",
+  "english": "A variety of eel",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-92186",
+  "english": "A fish similar to but darker than the palani or pualu; It has bright orange-red spots around the gills and side fins and at the base of the caudal fin where the spike is set",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-84449",
+  "english": "Sharp knife used for dressing beef",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118339",
+  "english": "A variety of wild taro",
+  "recipe": "taro",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112360",
+  "english": "A chili pepper about 8 or 10 cm long and curved like a hog's tusk",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-11107",
+  "english": "A variety of taro, grown on Maui; petioles deep-pink at base, grading to light-pink and green with white edge; corm used for poi",
+  "recipe": "base",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115940",
+  "english": "A variety of turtle",
+  "recipe": "green sea turtle",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-108986",
+  "english": "Feast given at the completion of a student's first work  , or of a child's first fish catch; one purpose was to ask the gods to grant greater knowledge and skill to the craftsman",
+  "recipe": "fish",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124163",
+  "english": "Three-point arc, in basketball",
+  "recipe": "dew point",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-39658",
+  "english": "Any stone god used to attract fish, whether tiny or enormous, carved or natural, named for the god of fishermen; heiau near the sea for worship of fish gods",
+  "recipe": "tiny",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125614",
+  "english": "Supplementary text or book; any book which supplements a primary text",
+  "recipe": "text",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-41899",
+  "english": "Green onion; its leaves are eaten with salt salmon",
+  "recipe": "green",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-130131",
+  "english": "In printing; Monotone color",
+  "recipe": "printing",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-53948",
+  "english": "Early name for cattle when brought to the islands by Vancouver",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-9517",
+  "english": "Name of the sacred sennit cord used in taboo services; name of this rigid taboo",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-81397",
+  "english": "Severe headaches, perhaps due to high blood pressure",
+  "recipe": "perhaps",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113625",
+  "english": "Slalom course",
+  "recipe": "course",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-11381",
+  "english": "Onset of a syllable, in linguistics",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-36798",
+  "english": "Hair of the head; PCP lauofo, lauoso",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118014",
+  "english": "Stickpin, common pin",
+  "recipe": "common good",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-87496",
+  "english": "A kidney disease that impedes urination",
+  "recipe": "venereal disease",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-47763",
+  "english": "Medical coverage number",
+  "recipe": "cardinal number",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-70766",
+  "english": "Writ of error",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-108967",
+  "english": "Feast given to honor those who prepared the feast and served, the workers being served by those who had celebrated before",
+  "recipe": "feast",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-111521",
+  "english": "Water table, in geology",
+  "recipe": "water chestnut",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-48282",
+  "english": "Broad-leafed plantain  , a Eurasian stemless weed, with thick broad leaves, 2.5 to 25 cm long, forming a rosette near the ground, and with tiny flowers developing in a cylindrical head at the tip of a slender stalk; used externally to ripen and heal boils, internally for diabetes and other ailments; Marsh pennywort",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-82629",
+  "english": "Plant propagated by slips or scions, formerly of pandanus aerial roots; to plant thus",
+  "recipe": "formerly",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-191246",
+  "english": "Geothermal energy",
+  "recipe": "potential energy",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-2422",
+  "english": "Ice-cold mountain wind",
+  "recipe": "solar wind",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-110428",
+  "english": "Shark's-tooth knife, as used for wood carving and cutting hair",
+  "recipe": "shark",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-114043",
+  "english": "Alternative education, as a school program",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124114",
+  "english": "Fiber, as referring to diet",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-64145",
+  "english": "Aunt who is older sister or cousin of the father or mother",
+  "recipe": "aunt",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-2284",
+  "english": "nvs; Walleyed; cross-eyed",
+  "recipe": "one-eyed",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124660",
+  "english": "Sneaker, tennis shoe",
+  "recipe": "tennis",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119127",
+  "english": "Crabs found in the open ocean, possibly of the genera Planes or Pachygrapsus",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-79159",
+  "english": "Swimming tube",
+  "recipe": "swimming pool",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119077",
+  "english": "Said to be",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-87316",
+  "english": "Residue of excreta that remains to be wiped off",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-105097",
+  "english": "/  Mail merge, as in a computer program",
+  "recipe": "merge",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129570",
+  "english": "As in the college major or field of study; Administration of justice",
+  "recipe": "administration",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185193",
+  "english": "Cosmic microwave background radiation",
+  "recipe": "background",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185283",
+  "english": "Reflection nebula",
+  "recipe": "nebula",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-116988",
+  "english": "Seeds of the laulele plant; Hernia",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-109409",
+  "english": "Varsity, as a league of sports at school",
+  "recipe": "boarding school",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-102052",
+  "english": "Close hauled on the starboard side,   sailing into the wind at the closest angle possible, generally 67°, with the starboard side windward",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185030",
+  "english": "Funds for disbursement",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185034",
+  "english": "Monaural,   having one audio channel",
+  "recipe": "one-eyed",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-46687",
+  "english": "Sport in which players attempted to unseat one another by pushing with their feet",
+  "recipe": "sport",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185108",
+  "english": "Interstellar extinction",
+  "recipe": "interstellar space",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-106558",
+  "english": "Convertible,   a car with a top that can be lowered or removed",
+  "recipe": "aerosol can",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-65661",
+  "english": "some introduced species of Digitaria are; sanguinalis and D; adscendens",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-64339",
+  "english": "A black magic prayer which was uttered without drawing breath",
+  "recipe": "without",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-106561",
+  "english": "Three native species of trees in the four-o'clock family, belonging to the genus Pisonia",
+  "recipe": "four o'clock",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115960",
+  "english": "Protruding lips; unintelligible speech, as of one who has had a stroke",
+  "recipe": "one-eyed",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-83238",
+  "english": "Death caused by capturing the spirit of a live person",
+  "recipe": "death",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112244",
+  "english": "A wild onion, used for sore throat",
+  "recipe": "wild",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129832",
+  "english": "Support services",
+  "recipe": "support",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185033",
+  "english": "Law of physics",
+  "recipe": "law",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115410",
+  "english": "New taro patch",
+  "recipe": "taro",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-116244",
+  "english": "Scrimmage line, in football",
+  "recipe": "football",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119663",
+  "english": "Poke bonnet",
+  "recipe": "bonnet",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-41959",
+  "english": "Paper nautilus",
+  "recipe": "paper",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-97955",
+  "english": "An organism that produces its own nourishment through photosynthesis or other processes; Autotroph",
+  "recipe": "through",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-46051",
+  "english": "Remote manipulator arm, space crane",
+  "recipe": "crane",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185310",
+  "english": "Standard measurement,   a measurement used as a standard for comparison, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-82140",
+  "english": "A small holothurian",
+  "recipe": "small",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125873",
+  "english": "Biological family",
+  "recipe": "family planning",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-117623",
+  "english": "To loiter about the door of a house as though desiring food gifts; one who does so",
+  "recipe": "one-eyed",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-111738",
+  "english": "Full regalia, dress uniform",
+  "recipe": "uniform",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113584",
+  "english": "Tense vowel, in linguistics",
+  "recipe": "vowel",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-67899",
+  "english": "A bright-yellow reef fish",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185032",
+  "english": "Filter for certain wavelengths of light, as used with telescopes and cameras",
+  "recipe": "speed of light",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-130286",
+  "english": "Meatball made of ground beef",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120237",
+  "english": "A marine shell",
+  "recipe": "shell",
+  "label": "uncertain",
+  "note": "definition too vague to judge",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129552",
+  "english": "Sophomore, in class standing",
+  "recipe": "class",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-5379",
+  "english": "An ancient variety of banana",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113585",
+  "english": "Lax vowel, in linguistics",
+  "recipe": "vowel",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-53389",
+  "english": "Balancing tray for scales",
+  "recipe": "tray",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-127727",
+  "english": "Chemotroph, an organism that obtains nourishment from the oxidation of chemical compounds",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124260",
+  "english": "To multiply through, in math",
+  "recipe": "through",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-36950",
+  "english": "Gold money",
+  "recipe": "money order",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-108823",
+  "english": "Cataract of the eye",
+  "recipe": "cataract",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-2427",
+  "english": "Spirit that possesses a medium and speaks through him",
+  "recipe": "through",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185225",
+  "english": "Standard candle,   any astronomical object of known luminosity that can thus be used to determine a distance, in astronomy",
+  "recipe": "radio astronomy",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-29438",
+  "english": "First-born child, oldest child",
+  "recipe": "first aid kit",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-82188",
+  "english": "One of the wrasses  , 45 cm long, red body with green rectangular spots",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-128986",
+  "english": "Heterozygous,   having two different alleles for a trait in a pair of alleles inherited one from each parent, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-1848",
+  "english": "Back stroke, in swimming; to swim the back stroke",
+  "recipe": "swimming pool",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185024",
+  "english": "Portable hard drive or storage drive for computers",
+  "recipe": "portable",
+  "label": "related but different",
+  "note": "word matches but the recipe parts do not carry that sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120582",
+  "english": "Raffia, the fiber of the raffia palm of Madagascar",
+  "recipe": "palm",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112170",
+  "english": "Medicinal juices mixed with poi or mashed sweet potato, used to build up strength",
+  "recipe": "sweet potato",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118244",
+  "english": "Person presiding over the game of kilu",
+  "recipe": "game",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-28090",
+  "english": "A species of cowry",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-59651",
+  "english": "A native shrub   with small leaves 1.3 to 2.6 cm long, found only on Mt",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-117507",
+  "english": "To plot evil, concoct mischief, contrive secretly to destroy by witchcraft or treachery",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120251",
+  "english": "A marine shell",
+  "recipe": "shell",
+  "label": "uncertain",
+  "note": "definition too vague to judge",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118960",
+  "english": "One with familiar spirits, necromancer; to speak through familiar spirits",
+  "recipe": "familiar",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-82957",
+  "english": "Illness due to natural causes rather than to sorcery or gods",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-43169",
+  "english": "It is small, has a long pectoral fin, and reaches about 35 kilos in weight",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112435",
+  "english": "Legal-size paper",
+  "recipe": "paper",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-79664",
+  "english": "Prayer to insure good crops",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124749",
+  "english": "/  Long-distance call; to make such a call",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-55437",
+  "english": "A snare used to catch shrimps and small fish, made of sennit and coconut midrib",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184910",
+  "english": "Monounsaturated fatty acid",
+  "recipe": "fatty acid",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-5438",
+  "english": "A Hawaiian variety of banana",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125090",
+  "english": "State wildlife official",
+  "recipe": "wildlife",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-9222",
+  "english": "Case and larva of case moth  , found on cement walls of basements or in caves; A strange malady, the only symptoms of which were fine tracings of blood vessels on the stomach at birth which vanished shortly afterward; One with such tracings would grow up to be sterile, if a male, or if a female, would not have a child that lived more than a few months",
+  "recipe": "stomach",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-122623",
+  "english": "Tab, as on soda cans",
+  "recipe": "baking soda",
+  "label": "unrelated",
+  "note": "shares a word, unrelated",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-75194",
+  "english": "A variety of taro, the leaf stem mainly light green, the leaf blade with white leaf center, veins, and edges",
+  "recipe": "white",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124113",
+  "english": "Serving of food",
+  "recipe": "food chain",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129645",
+  "english": "Associate director",
+  "recipe": "director",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184891",
+  "english": "Essential fatty acid",
+  "recipe": "fatty acid",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115110",
+  "english": "To measure depth, as in the ocean",
+  "recipe": "tape measure",
+  "label": "related but different",
+  "note": "shares one word, different thing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185312",
+  "english": "Hydrostatic equilibrium, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129755",
+  "english": "To shoot time-lapse photography",
+  "recipe": "time",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129813",
+  "english": "As in photography and printing; Grayscale",
+  "recipe": "printing",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-64636",
+  "english": "A chicken with yellow feathers",
+  "recipe": "yellow",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113011",
+  "english": "Facility,   something that is built, installed, or established to serve a particular purpose",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-38988",
+  "english": "Dial tone, on a telephone",
+  "recipe": "tone",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118836",
+  "english": "Long-tailed lizard, found on trees",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-56135",
+  "english": "The Hawaiian mistletoes  , small plants perching on trees and extracting part of their food from them; They have flat or cylindrical jointed green stems",
+  "recipe": "green",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-5396",
+  "english": "A variety of banana growing wild on Maui, rarely cultivated; The trunk is tall; the fruit long, skin yellow, flesh white and edible only when cooked",
+  "recipe": "long",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-54414",
+  "english": "Dark-skinned, as dark Hawaiians",
+  "recipe": "dark",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-111811",
+  "english": "Post-colonial country",
+  "recipe": "post",
+  "label": "unrelated",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115226",
+  "english": "Original jurisdiction, in law",
+  "recipe": "law",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112016",
+  "english": "An edible locust",
+  "recipe": "edible",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-109008",
+  "english": "A sixteenth note",
+  "recipe": "note",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115056",
+  "english": "The yellow oleander or be-still tree  , an ever-blooming shrub or small tree from tropical America, with long narrow leaves and yellow funnel-shaped flowers; All parts of the plant are poisonous to eat",
+  "recipe": "small",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-92806",
+  "english": "A native variety of taro, with leaves dark-green and crinkled below; the corms with lilac-purple flesh, yielding the popular lehua red poi",
+  "recipe": "purple",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129588",
+  "english": "Financial audit; financial auditor",
+  "recipe": "auditor",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124681",
+  "english": "Bunsen burner",
+  "recipe": "burner",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184917",
+  "english": "Kingdom Fungi, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-107989",
+  "english": "Extra large  , as shirt size",
+  "recipe": "large",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-104015",
+  "english": "The common sunflower  , a coarse annual herb, 1 to 4.5 m high, from the western United States; It is a member of the daisy family and has flower heads from 8 to 35 cm across, the yellow ray florets surrounding a brown-purple center",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-130217",
+  "english": "Science outreach specialist",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-130039",
+  "english": "Facilities,   anything that facilitates an operation, as facilities in a hospital or gym",
+  "recipe": "operation",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129540",
+  "english": "Process color",
+  "recipe": "process",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-46330",
+  "english": "Constant term, in math",
+  "recipe": "constant",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125915",
+  "english": "In meteorology; High-pressure system",
+  "recipe": "meteorology",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-108851",
+  "english": "Interest on principal, premium, extra or overtime pay",
+  "recipe": "interest",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119415",
+  "english": "Flaming sword; saw sword",
+  "recipe": "sword",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184890",
+  "english": "Trans-fatty acid",
+  "recipe": "fatty acid",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-97128",
+  "english": "oblong and narrow leaves; greenish-purple, curved flowers; and sweet, edible yellow berries",
+  "recipe": "purple",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-49536",
+  "english": "Student teacher; to student teach",
+  "recipe": "student",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185043",
+  "english": "Key blank",
+  "recipe": "blank",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-96541",
+  "english": "Offering to a Congregational church of the first earnings in a new job or undertaking; offerings in gratitude for a particular success, as a big fish catch; Initial letter, first word",
+  "recipe": "initial",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-85376",
+  "english": "Piece labor, pay by the job rather than according to time, as on sugar plantations; used in pidgin for any work that everyone should pitch in gladly to finish; contract labor",
+  "recipe": "sugar",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-234",
+  "english": "loc; Group of houses comprising a Hawaiian home, formerly consisting of men's eating house, women's eating house, sleeping house, cook-house, canoe house, etc; Term was later used even if the home included but a single house, and is sometimes used for hamlet or settlement; It is used without an article",
+  "recipe": "without",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112361",
+  "english": "Large peppers, much liked by Hawaiians in relishes",
+  "recipe": "large",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-117257",
+  "english": "White-marked goldfish",
+  "recipe": "white",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-89466",
+  "english": "To lift weights",
+  "recipe": "lift",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115118",
+  "english": "Abdominal aorta",
+  "recipe": "aorta",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-191328",
+  "english": "Special education, as a school program",
+  "recipe": "special",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112431",
+  "english": "Record album cover",
+  "recipe": "record",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112088",
+  "english": "Spiny bur  , a branching, prostrate tropical American weed, 10 to 60 cm long, bearing small star-shaped bristly fruits",
+  "recipe": "spiny",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129542",
+  "english": "In printing; CMYK color",
+  "recipe": "printing",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-74938",
+  "english": "Ring binder",
+  "recipe": "ring",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-48492",
+  "english": "The mountain apple  , a forest tree to 15 meters high, found on many islands of the Pacific; It belongs to the myrtle family, has large oval leaves, tufted flowers growing from trunk and branches, and cerise, apple-like fruits; Formerly Hawaiians prepared the fruit, splitting and drying it in the sun",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185138",
+  "english": "Coevolve, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112850",
+  "english": "A tropical American shrub  , known as the angel's trumpet; it bears white, trumpet-shaped, pendent flowers to about 25 cm long; Though flowers and leaves are poisonous to eat, the plant is grown for its high ornamental value",
+  "recipe": "trumpet",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-114715",
+  "english": "Extremely well-suited, fine-looking",
+  "recipe": "well",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-128846",
+  "english": "To synchronize data between two or more computers, PDA, etc",
+  "recipe": "data",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185019",
+  "english": "Elliptical galaxy",
+  "recipe": "galaxy",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124249",
+  "english": "State wildlife official",
+  "recipe": "wildlife",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184908",
+  "english": "Omega 6 fatty acid",
+  "recipe": "fatty acid",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-116036",
+  "english": "Tip pass, in basketball; to throw such a pass",
+  "recipe": "pass",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185114",
+  "english": "a stone to be used in making an adze prior to shaping; Adze blank",
+  "recipe": "blank",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-106437",
+  "english": "Blood alcohol level",
+  "recipe": "blood",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-15722",
+  "english": "Stevedore; The few Hawaiian varieties of small native trees  , in the euphorbia family, with soft wood, large oblong, toothed leaves, small clustered flowers, the fruit a three-parted capsule",
+  "recipe": "large",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124912",
+  "english": "Plug-in, as in a computer program",
+  "recipe": "plug",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-111670",
+  "english": "A variety of sweet potato; A freshwater alga found in taro patches",
+  "recipe": "taro",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-55095",
+  "english": "White-flowered beach morning-glory  , distributed in tropical regions, with oblong to lyre-shaped leaves, and white flowers with yellow centers",
+  "recipe": "white",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119079",
+  "english": "Fantail filefish; yellow with black dots on its body, a diagonal stripe on head; the tail is orange; this fish is seldom seen but occasionally appears in great numbers and by some is considered an omen of the future death of royalty; sometimes they are washed ashore; seldom eaten but sometimes the dried fish are used for fuel",
+  "recipe": "diagonal",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115714",
+  "english": "Infantry soldier",
+  "recipe": "infantry",
+  "label": "equivalent",
+  "note": "same thing, recipe uses the entry wording",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-31231",
+  "english": "Vowel reduction, in linguistics",
+  "recipe": "vowel",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119925",
+  "english": "Bath rubber",
+  "recipe": "rubber",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-53623",
+  "english": "A Hawaiian variety of banana, with short, green trunk; one of two varieties not taboo to women in old times; the root of young plants used medicinally; Fruit is rounded and yellow, the flesh salmon-pink, edible raw but preferred baked",
+  "recipe": "edible",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-115230",
+  "english": "Fish stick",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118473",
+  "english": "Adze or chisel with broad, flat blade",
+  "recipe": "chisel",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-36189",
+  "english": "To ride a surfboard; surfing; surf rider",
+  "recipe": "surfboard",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185017",
+  "english": "Irregular galaxy",
+  "recipe": "galaxy",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185372",
+  "english": "Optical telescope",
+  "recipe": "telescope",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129562",
+  "english": "To admit into a program or institution",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-107482",
+  "english": "A Hawaiian variety of banana with a tall, yellowish-green trunk; The fruit is large, somewhat egg-shaped, and yellow; the flesh yellow, edible raw or cooked",
+  "recipe": "edible",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129929",
+  "english": "On a computer keyboard; Command key",
+  "recipe": "command",
+  "label": "related but different",
+  "note": "a side word from the definition, not the thing itself",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-113586",
+  "english": "Vowel quality, in linguistics",
+  "recipe": "vowel",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119931",
+  "english": "Mooring rock for anchoring canoes, said to float, perhaps of pumice or perhaps mythical",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-114809",
+  "english": "Sphincter,   an annular muscle surrounding and able to contract or close a bodily opening or channel",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-60066",
+  "english": "To subincise or circumcise",
+  "recipe": "circumcise",
+  "label": "equivalent",
+  "note": "definition gives two verbs and the recipe is the second",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-2460",
+  "english": "Fishhook with two opposite barbs, as used for eels",
+  "recipe": "opposite",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-53481",
+  "english": "Beloved wife or friend, beloved friendship united in such close relationship",
+  "recipe": "friend",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-130223",
+  "english": "Negative polarity",
+  "recipe": "polarity",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-110382",
+  "english": "Opposite leg or side, of a right triangle",
+  "recipe": "opposite",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-83738",
+  "english": "Bustle-style dress",
+  "recipe": "style",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129754",
+  "english": "Time-lapse photography",
+  "recipe": "time",
+  "label": "related but different",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-116037",
+  "english": "Lob pass, in basketball; to throw such a pass",
+  "recipe": "pass",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184906",
+  "english": "Omega 3 fatty acid",
+  "recipe": "fatty acid",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124684",
+  "english": "Fisher burner",
+  "recipe": "burner",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-75282",
+  "english": "California valley quail  , an early introduction, common in the 1890s",
+  "recipe": "introduction",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112237",
+  "english": "A line used to indicate that something is to be deleted, in proofreading",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "function word, names nothing",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-114793",
+  "english": "Allotrope,   a different molecular form of an element, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120230",
+  "english": "A land shell",
+  "recipe": "shell",
+  "label": "uncertain",
+  "note": "definition too vague to judge",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124652",
+  "english": "To slash and burn, a method of land cultivation",
+  "recipe": "slash",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-117130",
+  "english": "Death by sorcery",
+  "recipe": "death",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-176962",
+  "english": "Yellow tang or surgeonfish; A brilliant yellow reef fish which grows to 8 inches; A favorite in the aquarium fish trade",
+  "recipe": "yellow",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-96984",
+  "english": "A Hawaiian variety of banana that bears yellow fruit, edible raw or cooked",
+  "recipe": "edible",
+  "label": "unrelated",
+  "note": "only a describing word from the definition",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-91167",
+  "english": "To subincise or circumcise",
+  "recipe": "circumcise",
+  "label": "equivalent",
+  "note": "definition gives two verbs and the recipe is the second",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-22417",
+  "english": "Drift current, in oceanography",
+  "recipe": "oceanography",
+  "label": "related but different",
+  "note": "field or context word, not the main concept",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-114388",
+  "english": "Index finger; in printing, an index or hand calling attention to a note",
+  "recipe": "index",
+  "label": "related but different",
+  "note": "same spelling, different sense",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120225",
+  "english": "A marine shell, Drupa ricinas, Purpura aperta",
+  "recipe": "shell",
+  "label": "related but different",
+  "note": "head word only, modifier dropped, so broader",
+  "checked": false
+ }
+]

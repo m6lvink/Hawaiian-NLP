@@ -1,0 +1,74 @@
+[
+ {
+  "english": "a water bird",
+  "recipe": "water bird",
+  "label": "equivalent",
+  "note": "article only"
+ },
+ {
+  "english": "the honey bee",
+  "recipe": "honey bee",
+  "label": "equivalent",
+  "note": "article only"
+ },
+ {
+  "english": "fire-drill",
+  "recipe": "fire drill",
+  "label": "equivalent",
+  "note": "hyphen or space"
+ },
+ {
+  "english": "bird of prey",
+  "recipe": "the bird of prey",
+  "label": "equivalent",
+  "note": "article only"
+ },
+ {
+  "english": "automobile",
+  "recipe": "car",
+  "label": "equivalent",
+  "note": "synonyms"
+ },
+ {
+  "english": "physician",
+  "recipe": "doctor",
+  "label": "equivalent",
+  "note": "synonyms"
+ },
+ {
+  "english": "purchase",
+  "recipe": "buy",
+  "label": "equivalent",
+  "note": "synonyms"
+ },
+ {
+  "english": "golf cart",
+  "recipe": "shopping cart",
+  "label": "related but different",
+  "note": "different carts"
+ },
+ {
+  "english": "endowment fund",
+  "recipe": "fund",
+  "label": "related but different",
+  "note": "endowment is lost"
+ },
+ {
+  "english": "without sugar",
+  "recipe": "sugar",
+  "label": "related but different",
+  "note": "negation is lost"
+ },
+ {
+  "english": "dog bites man",
+  "recipe": "man bites dog",
+  "label": "related but different",
+  "note": "same words, order reversed"
+ },
+ {
+  "english": "room 2",
+  "recipe": "room 3",
+  "label": "related but different",
+  "note": "different room"
+ }
+]

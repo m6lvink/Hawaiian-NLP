@@ -1,0 +1,5 @@
+sample,entryId,english,similarRecipe,similarity,label,note,rule,wordsMissing,wordsAdded
+A,w2w2-81105,"Warranty, a written guarantee of integrity of a product with promise to repair or replace",guarantee,0.5115,equivalent,synonym of the main sense,rejected,integrity or product promise repair replace warranty written,
+B,w2w2-115714,Infantry soldier,infantry,1.0,equivalent,"same thing, recipe uses the entry wording",rejected,soldier,
+B,w2w2-60066,To subincise or circumcise,circumcise,1.0,equivalent,definition gives two verbs and the recipe is the second,rejected,or subincise,
+B,w2w2-91167,To subincise or circumcise,circumcise,1.0,equivalent,definition gives two verbs and the recipe is the second,rejected,or subincise,

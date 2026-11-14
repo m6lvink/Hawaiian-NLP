@@ -1,0 +1,248 @@
+sample,entryId,english,similarRecipe,similarity,label,note,rule,wordsMissing,wordsAdded
+A,w2w2-115954,"To scold, utter scathing remarks; one who does so",one-eyed,0.5558,unrelated,"shares a word, unrelated",rejected,does remarks scathing scold so utter who,eyed
+A and B,w2w2-124320,Late registration,late,1.0,unrelated,only a describing word from the definition,rejected,registration,
+A and B,w2w2-118732,"Clothes presser, mangle",clothes,1.0,related but different,"a side word from the definition, not the thing itself",rejected,mangle presser,
+A,w2w2-34828,Company of warriors,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,company warriors,light speed
+A,w2w2-124830,"Due process of law,   the process by which the government must treat accused persons fairly according to rules established by law",law,0.5952,related but different,"a side word from the definition, not the thing itself",rejected,according accused due established fairly government law must persons process rules treat which,
+A,w2w2-93168,Having ways of ordinary folk,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,folk having ordinary ways,light speed
+A,w2w2-112333,Reel-to-reel tape,to,0.7266,unrelated,"function word, names nothing",rejected,reel tape,
+A and B,w2w2-128985,"Homozygous,   having identical alleles for a trait in a pair of alleles inherited one from each parent, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,alleles each having homozygous identical inherited one pair parent trait,
+A,w2w2-109117,"Two sheets, as of printed percale or patchwork, sewn together at edges, used as bed covering over the sleeper and under the nicer quilt; In some, the lower edges are left open so that a blanket may be inserted",speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,and are be bed blanket covering edges inserted left lower may nicer open or over patchwork percale printed quilt sewn sheets sleeper so some that together two under used,light speed
+A,w2w2-113628,"Crepuscular,   appearing or flying in the twilight",for the time being,0.3693,unrelated,"function word, names nothing",rejected,appearing crepuscular flying or twilight,being time
+A and B,w2w2-124748,/  Local call; to make such a call,local,1.0,unrelated,only a describing word from the definition,rejected,call make such,
+A and B,w2w2-70870,Thematic map,map,1.0,related but different,"head word only, modifier dropped, so broader",rejected,thematic,
+A and B,w2w2-109896,White person,white,1.0,unrelated,only a describing word from the definition,rejected,person,
+A and B,w2w2-35382,"Practice of telling stories all night, especially to a chief",to,1.0,unrelated,"function word, names nothing",rejected,all chief especially night practice stories telling,
+A,w2w2-105786,"Directrix, as a line from which a curve can be made by taking all equidistant points of a conic section, in math",aerosol can,0.3437,unrelated,"shares a word, unrelated",rejected,all be conic curve directrix equidistant line made math points section taking which,aerosol
+A,w2w2-53829,"Place where bones of chiefs were hidden, as in a cave",meeting place,0.4277,related but different,"shares one word, different thing",rejected,bones cave chiefs hidden were where,meeting
+A,w2w2-103578,"A kind of fine, slippery brown alga forming a thin layer on stones in ocean pools; Eaten by small fish but not by people",fish,0.7071,related but different,"field or context word, not the main concept",rejected,alga brown but eaten fine forming kind layer not ocean people pools slippery small stones thin,
+A and B,w2w2-185166,"True brightness, in astronomy",true,1.0,unrelated,only a describing word from the definition,rejected,astronomy brightness,
+A,w2w2-3417,"A fine pandanus mat, of 6 cm strands",speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,6 cm fine mat pandanus strands,light speed
+A,w2w2-59955,Charge card,charge,0.7071,unrelated,only a describing word from the definition,rejected,card,
+A,w2w2-125909,Coordinated physician referral system,endocrine system,0.5398,related but different,"shares one word, different thing",rejected,coordinated physician referral,endocrine
+A,w2w2-81105,"Warranty, a written guarantee of integrity of a product with promise to repair or replace",guarantee,0.5115,equivalent,synonym of the main sense,rejected,integrity or product promise repair replace warranty written,
+A,w2w2-110923,Writ of error,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,error writ,light speed
+A,w2w2-184997,"Spindle fiber,   a structure that forms inside a dividing cell during mitosis",cell phone,0.5952,unrelated,"shares a word, unrelated",rejected,dividing during fiber forms inside mitosis spindle structure that,phone
+A and B,w2w2-124781,"Tile windows, as in a computer program",tile,1.0,related but different,"same spelling, different sense",rejected,computer program windows,
+A,w2w2-95163,"Sudden strong wind, gust",solar wind,0.5952,related but different,"shares one word, different thing",rejected,gust strong sudden,solar
+A,w2w2-75150,A kind of seaweed,seaweed,0.7408,related but different,"head word only, modifier dropped, so broader",rejected,kind,
+A,w2w2-185467,"Terrestrial planet,   a planet primarily composed of solid matter",dark matter,0.4354,related but different,"shares one word, different thing",rejected,composed planet primarily solid terrestrial,dark
+A,w2w2-87231,"A variety of maile  , with narrow pointed leaves",leaves,0.7071,related but different,word matches but the recipe parts do not carry that sense,rejected,maile narrow pointed variety,
+A and B,w2w2-116855,"A reedlike grass, a bent grass  , originally found in Australia, and now found through Polynesia; Probable",grass,1.0,related but different,"head word only, modifier dropped, so broader",rejected,and australia bent found grass now originally polynesia probable reedlike through,
+A,w2w2-89943,Biological control,remote control,0.5774,related but different,"shares one word, different thing",rejected,biological,remote
+A and B,w2w2-115036,Mushroom coral,mushroom,1.0,related but different,only a describing word from the definition,rejected,coral,
+A and B,w2w2-66701,"The pride of Barbados  , an ornamental leguminous shrub with red and orange flowers; One variety has yellow flowers",red,1.0,unrelated,only a describing word from the definition,rejected,and barbados flowers has leguminous one orange ornamental pride shrub variety yellow,
+A,w2w2-18491,Water oozing as from a precipice or trickling down,water chestnut,0.5774,unrelated,"shares a word, unrelated",rejected,down oozing or precipice trickling,chestnut
+A,w2w2-59388,"Sorcery to free a victim from power of the hana aloha, love inducing sorcery",power of attorney,0.5825,unrelated,"shares a word, unrelated",rejected,aloha free hana inducing love sorcery victim,attorney
+A,w2w2-49367,Order form,form,0.7266,related but different,"head word only, modifier dropped, so broader",rejected,order,
+A,w2w2-65171,A variety of eel,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,eel variety,light speed
+A,w2w2-92186,A fish similar to but darker than the palani or pualu; It has bright orange-red spots around the gills and side fins and at the base of the caudal fin where the spike is set,fish,0.5068,related but different,"head word only, modifier dropped, so broader",rejected,and around base bright but caudal darker fin fins gills has is it or orange palani pualu red set side similar spike spots than where,
+A,w2w2-84449,Sharp knife used for dressing beef,for the time being,0.3905,unrelated,"function word, names nothing",rejected,beef dressing knife sharp used,being time
+A,w2w2-118339,A variety of wild taro,taro,0.5952,related but different,"head word only, modifier dropped, so broader",rejected,variety wild,
+A and B,w2w2-112360,A chili pepper about 8 or 10 cm long and curved like a hog's tusk,long,1.0,unrelated,only a describing word from the definition,rejected,10 8 about and chili cm curved hog like or pepper s tusk,
+A and B,w2w2-11107,"A variety of taro, grown on Maui; petioles deep-pink at base, grading to light-pink and green with white edge; corm used for poi",base,1.0,unrelated,only a describing word from the definition,rejected,and corm deep edge grading green grown light maui petioles pink poi taro used variety white,
+A,w2w2-115940,A variety of turtle,green sea turtle,0.3385,related but different,"shares one word, different thing",rejected,variety,green sea
+A,w2w2-108986,"Feast given at the completion of a student's first work  , or of a child's first fish catch; one purpose was to ask the gods to grant greater knowledge and skill to the craftsman",fish,0.5952,unrelated,"shares a word, unrelated",rejected,and ask catch child completion craftsman feast first given gods grant greater knowledge one or purpose s skill student was work,
+A,w2w2-124163,"Three-point arc, in basketball",dew point,0.5774,unrelated,"shares a word, unrelated",rejected,arc basketball three,dew
+A and B,w2w2-39658,"Any stone god used to attract fish, whether tiny or enormous, carved or natural, named for the god of fishermen; heiau near the sea for worship of fish gods",tiny,1.0,unrelated,only a describing word from the definition,rejected,any attract carved enormous fish fishermen god gods heiau named natural near or sea stone used whether worship,
+A and B,w2w2-125614,Supplementary text or book; any book which supplements a primary text,text,1.0,related but different,"head word only, modifier dropped, so broader",rejected,any book or primary supplementary supplements text which,
+A and B,w2w2-41899,Green onion; its leaves are eaten with salt salmon,green,1.0,unrelated,only a describing word from the definition,rejected,are eaten its leaves onion salmon salt,
+A and B,w2w2-130131,In printing; Monotone color,printing,1.0,related but different,"field or context word, not the main concept",rejected,color monotone,
+A,w2w2-53948,Early name for cattle when brought to the islands by Vancouver,to,0.5878,unrelated,"function word, names nothing",rejected,brought cattle early islands name vancouver when,
+A,w2w2-9517,Name of the sacred sennit cord used in taboo services; name of this rigid taboo,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,cord name rigid sacred sennit services taboo this used,light speed
+A,w2w2-81397,"Severe headaches, perhaps due to high blood pressure",perhaps,0.5878,unrelated,"function word, names nothing",rejected,blood due headaches high pressure severe,
+A and B,w2w2-113625,Slalom course,course,1.0,related but different,"head word only, modifier dropped, so broader",rejected,slalom,
+A,w2w2-11381,"Onset of a syllable, in linguistics",speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,linguistics onset syllable,light speed
+A,w2w2-36798,"Hair of the head; PCP lauofo, lauoso",speed of light,0.297,unrelated,"shares a word, unrelated",rejected,hair head lauofo lauoso pcp,light speed
+A,w2w2-118014,"Stickpin, common pin",common good,0.5558,unrelated,"shares a word, unrelated",rejected,pin stickpin,good
+A,w2w2-87496,A kidney disease that impedes urination,venereal disease,0.5774,related but different,"shares one word, different thing",rejected,impedes kidney that urination,venereal
+A,w2w2-47763,Medical coverage number,cardinal number,0.5266,related but different,"shares one word, different thing",rejected,coverage medical,cardinal
+A,w2w2-70766,Writ of error,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,error writ,light speed
+A,w2w2-108967,"Feast given to honor those who prepared the feast and served, the workers being served by those who had celebrated before",feast,0.5878,related but different,"head word only, modifier dropped, so broader",rejected,and before being celebrated feast given had honor prepared served those who workers,
+A,w2w2-111521,"Water table, in geology",water chestnut,0.5774,unrelated,"shares a word, unrelated",rejected,geology table,chestnut
+A and B,w2w2-48282,"Broad-leafed plantain  , a Eurasian stemless weed, with thick broad leaves, 2.5 to 25 cm long, forming a rosette near the ground, and with tiny flowers developing in a cylindrical head at the tip of a slender stalk; used externally to ripen and heal boils, internally for diabetes and other ailments; Marsh pennywort",to,1.0,unrelated,"function word, names nothing",rejected,2 25 5 ailments and boils broad cm cylindrical developing diabetes eurasian externally flowers forming ground head heal internally leafed leaves long marsh near other pennywort plantain ripen rosette slender stalk stemless thick tiny tip used weed,
+A,w2w2-82629,"Plant propagated by slips or scions, formerly of pandanus aerial roots; to plant thus",formerly,0.7408,unrelated,"function word, names nothing",rejected,aerial or pandanus plant propagated roots scions slips thus,
+A,w2w2-191246,Geothermal energy,potential energy,0.5374,related but different,"shares one word, different thing",rejected,geothermal,potential
+A,w2w2-2422,Ice-cold mountain wind,solar wind,0.3437,related but different,"shares one word, different thing",rejected,cold ice mountain,solar
+A and B,w2w2-110428,"Shark's-tooth knife, as used for wood carving and cutting hair",shark,1.0,related but different,only a describing word from the definition,rejected,and carving cutting hair knife s tooth used wood,
+A,w2w2-114043,"Alternative education, as a school program",program,0.7408,related but different,"field or context word, not the main concept",rejected,alternative education school,
+A and B,w2w2-124114,"Fiber, as referring to diet",to,1.0,unrelated,"function word, names nothing",rejected,diet fiber referring,
+A,w2w2-64145,Aunt who is older sister or cousin of the father or mother,aunt,0.5187,related but different,"head word only, modifier dropped, so broader",rejected,cousin father is mother older or sister who,
+A,w2w2-2284,nvs; Walleyed; cross-eyed,one-eyed,0.4157,related but different,"shares one word, different thing",rejected,cross nvs walleyed,one
+A and B,w2w2-124660,"Sneaker, tennis shoe",tennis,1.0,related but different,only a describing word from the definition,rejected,shoe sneaker,
+A,w2w2-119127,"Crabs found in the open ocean, possibly of the genera Planes or Pachygrapsus",for the time being,0.3693,unrelated,"function word, names nothing",rejected,crabs found genera ocean open or pachygrapsus planes possibly,being time
+A,w2w2-79159,Swimming tube,swimming pool,0.5774,related but different,"shares one word, different thing",rejected,tube,pool
+A and B,w2w2-119077,Said to be,to,1.0,unrelated,"function word, names nothing",rejected,be said,
+A,w2w2-87316,Residue of excreta that remains to be wiped off,to,0.7408,unrelated,"function word, names nothing",rejected,be excreta off remains residue that wiped,
+A,w2w2-105097,"/  Mail merge, as in a computer program",merge,0.7266,related but different,"head word only, modifier dropped, so broader",rejected,computer mail program,
+A,w2w2-129570,As in the college major or field of study; Administration of justice,administration,0.5952,related but different,"head word only, modifier dropped, so broader",rejected,college field justice major or study,
+A,w2w2-185193,Cosmic microwave background radiation,background,0.7266,related but different,"a side word from the definition, not the thing itself",rejected,cosmic microwave radiation,
+A,w2w2-185283,Reflection nebula,nebula,0.7071,related but different,"head word only, modifier dropped, so broader",rejected,reflection,
+A,w2w2-116988,Seeds of the laulele plant; Hernia,speed of light,0.297,unrelated,"shares a word, unrelated",rejected,hernia laulele plant seeds,light speed
+A,w2w2-109409,"Varsity, as a league of sports at school",boarding school,0.3817,related but different,"shares one word, different thing",rejected,league sports varsity,boarding
+A,w2w2-102052,"Close hauled on the starboard side,   sailing into the wind at the closest angle possible, generally 67°, with the starboard side windward",for the time being,0.3693,unrelated,"function word, names nothing",rejected,67 angle close closest generally hauled into possible sailing side starboard wind windward,being time
+A,w2w2-185030,Funds for disbursement,for the time being,0.3905,unrelated,"function word, names nothing",rejected,disbursement funds,being time
+A,w2w2-185034,"Monaural,   having one audio channel",one-eyed,0.5558,related but different,"shares one word, different thing",rejected,audio channel having monaural,eyed
+A,w2w2-46687,Sport in which players attempted to unseat one another by pushing with their feet,sport,0.5878,related but different,"head word only, modifier dropped, so broader",rejected,another attempted feet one players pushing their unseat which,
+A,w2w2-185108,Interstellar extinction,interstellar space,0.5878,related but different,"shares one word, different thing",rejected,extinction,space
+A,w2w2-106558,"Convertible,   a car with a top that can be lowered or removed",aerosol can,0.4082,unrelated,"shares a word, unrelated",rejected,be car convertible lowered or removed that top,aerosol
+A,w2w2-65661,some introduced species of Digitaria are; sanguinalis and D; adscendens,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,adscendens and are d digitaria introduced sanguinalis some species,light speed
+A,w2w2-64339,A black magic prayer which was uttered without drawing breath,without,0.7071,unrelated,"function word, names nothing",rejected,black breath drawing magic prayer uttered was which,
+A,w2w2-106561,"Three native species of trees in the four-o'clock family, belonging to the genus Pisonia",four o'clock,0.7526,related but different,"same spelling, different sense",rejected,belonging family genus native pisonia species three trees,
+A,w2w2-115960,"Protruding lips; unintelligible speech, as of one who has had a stroke",one-eyed,0.4011,unrelated,"shares a word, unrelated",rejected,had has lips protruding speech stroke unintelligible who,eyed
+A,w2w2-83238,Death caused by capturing the spirit of a live person,death,0.6067,related but different,"head word only, modifier dropped, so broader",rejected,capturing caused live person spirit,
+A and B,w2w2-112244,"A wild onion, used for sore throat",wild,1.0,unrelated,only a describing word from the definition,rejected,onion sore throat used,
+A and B,w2w2-129832,Support services,support,1.0,related but different,"head word only, modifier dropped, so broader",rejected,services,
+A,w2w2-185033,Law of physics,law,0.7408,related but different,"head word only, modifier dropped, so broader",rejected,physics,
+A,w2w2-115410,New taro patch,taro,0.7071,related but different,"a side word from the definition, not the thing itself",rejected,new patch,
+A and B,w2w2-116244,"Scrimmage line, in football",football,1.0,related but different,"field or context word, not the main concept",rejected,line scrimmage,
+A and B,w2w2-119663,Poke bonnet,bonnet,1.0,related but different,"head word only, modifier dropped, so broader",rejected,poke,
+A and B,w2w2-41959,Paper nautilus,paper,1.0,related but different,only a describing word from the definition,rejected,nautilus,
+A and B,w2w2-97955,An organism that produces its own nourishment through photosynthesis or other processes; Autotroph,through,1.0,unrelated,"function word, names nothing",rejected,autotroph its nourishment or organism other own photosynthesis processes produces that,
+A,w2w2-46051,"Remote manipulator arm, space crane",crane,0.7266,related but different,"head word only, modifier dropped, so broader",rejected,arm manipulator remote space,
+A and B,w2w2-185310,"Standard measurement,   a measurement used as a standard for comparison, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,comparison measurement standard used,
+A and B,w2w2-82140,A small holothurian,small,1.0,unrelated,only a describing word from the definition,rejected,holothurian,
+A,w2w2-125873,Biological family,family planning,0.5774,related but different,"shares one word, different thing",rejected,biological,planning
+A,w2w2-117623,To loiter about the door of a house as though desiring food gifts; one who does so,one-eyed,0.5558,unrelated,"shares a word, unrelated",rejected,about desiring does door food gifts house loiter so though who,eyed
+A and B,w2w2-111738,"Full regalia, dress uniform",uniform,1.0,related but different,"head word only, modifier dropped, so broader",rejected,dress full regalia,
+A and B,w2w2-113584,"Tense vowel, in linguistics",vowel,1.0,related but different,"head word only, modifier dropped, so broader",rejected,linguistics tense,
+A,w2w2-67899,A bright-yellow reef fish,fish,0.7071,related but different,"head word only, modifier dropped, so broader",rejected,bright reef yellow,
+A,w2w2-185032,"Filter for certain wavelengths of light, as used with telescopes and cameras",speed of light,0.6555,related but different,"shares one word, different thing",rejected,and cameras certain filter telescopes used wavelengths,speed
+A,w2w2-130286,Meatball made of ground beef,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,beef ground made meatball,light speed
+A and B,w2w2-120237,A marine shell,shell,1.0,uncertain,definition too vague to judge,rejected,marine,
+A and B,w2w2-129552,"Sophomore, in class standing",class,1.0,related but different,"field or context word, not the main concept",rejected,sophomore standing,
+A,w2w2-5379,An ancient variety of banana,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,ancient banana variety,light speed
+A and B,w2w2-113585,"Lax vowel, in linguistics",vowel,1.0,related but different,"head word only, modifier dropped, so broader",rejected,lax linguistics,
+A,w2w2-53389,Balancing tray for scales,tray,0.7071,related but different,"head word only, modifier dropped, so broader",rejected,balancing scales,
+A,w2w2-127727,"Chemotroph, an organism that obtains nourishment from the oxidation of chemical compounds",speed of light,0.297,unrelated,"shares a word, unrelated",rejected,chemical chemotroph compounds nourishment obtains organism oxidation that,light speed
+A and B,w2w2-124260,"To multiply through, in math",through,1.0,unrelated,"function word, names nothing",rejected,math multiply,
+A,w2w2-36950,Gold money,money order,0.5878,related but different,"shares one word, different thing",rejected,gold,order
+A,w2w2-108823,Cataract of the eye,cataract,0.6067,related but different,"same spelling, different sense",rejected,eye,
+A,w2w2-2427,Spirit that possesses a medium and speaks through him,through,0.7071,unrelated,"function word, names nothing",rejected,and him medium possesses speaks spirit that,
+A,w2w2-185225,"Standard candle,   any astronomical object of known luminosity that can thus be used to determine a distance, in astronomy",radio astronomy,0.5952,related but different,"shares one word, different thing",rejected,any astronomical be can candle determine distance known luminosity object standard that thus used,radio
+A,w2w2-29438,"First-born child, oldest child",first aid kit,0.4472,unrelated,"shares a word, unrelated",rejected,born child oldest,aid kit
+A and B,w2w2-82188,"One of the wrasses  , 45 cm long, red body with green rectangular spots",long,1.0,unrelated,only a describing word from the definition,rejected,45 body cm green one rectangular red spots wrasses,
+A and B,w2w2-128986,"Heterozygous,   having two different alleles for a trait in a pair of alleles inherited one from each parent, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,alleles different each having heterozygous inherited one pair parent trait two,
+A,w2w2-1848,"Back stroke, in swimming; to swim the back stroke",swimming pool,0.5774,related but different,"shares one word, different thing",rejected,back stroke swim,pool
+A,w2w2-185024,Portable hard drive or storage drive for computers,portable,0.7071,related but different,word matches but the recipe parts do not carry that sense,rejected,computers drive hard or storage,
+A,w2w2-120582,"Raffia, the fiber of the raffia palm of Madagascar",palm,0.6067,related but different,"a side word from the definition, not the thing itself",rejected,fiber madagascar raffia,
+A and B,w2w2-112170,"Medicinal juices mixed with poi or mashed sweet potato, used to build up strength",sweet potato,1.0,related but different,"a side word from the definition, not the thing itself",rejected,build juices mashed medicinal mixed or poi strength up used,
+A,w2w2-118244,Person presiding over the game of kilu,game,0.6067,related but different,"a side word from the definition, not the thing itself",rejected,kilu over person presiding,
+A,w2w2-28090,A species of cowry,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,cowry species,light speed
+A and B,w2w2-59651,"A native shrub   with small leaves 1.3 to 2.6 cm long, found only on Mt",long,1.0,unrelated,only a describing word from the definition,rejected,1 2 3 6 cm found leaves mt native only shrub small,
+A and B,w2w2-117507,"To plot evil, concoct mischief, contrive secretly to destroy by witchcraft or treachery",to,1.0,unrelated,"function word, names nothing",rejected,concoct contrive destroy evil mischief or plot secretly treachery witchcraft,
+A and B,w2w2-120251,A marine shell,shell,1.0,uncertain,definition too vague to judge,rejected,marine,
+A,w2w2-118960,"One with familiar spirits, necromancer; to speak through familiar spirits",familiar,0.7266,related but different,only a describing word from the definition,rejected,familiar necromancer one speak spirits through,
+A and B,w2w2-82957,Illness due to natural causes rather than to sorcery or gods,to,1.0,unrelated,"function word, names nothing",rejected,causes due gods illness natural or rather sorcery than,
+A and B,w2w2-43169,"It is small, has a long pectoral fin, and reaches about 35 kilos in weight",long,1.0,unrelated,only a describing word from the definition,rejected,35 about and fin has is it kilos pectoral reaches small weight,
+A and B,w2w2-112435,Legal-size paper,paper,1.0,related but different,"head word only, modifier dropped, so broader",rejected,legal size,
+A,w2w2-79664,Prayer to insure good crops,to,0.7071,unrelated,"function word, names nothing",rejected,crops good insure prayer,
+A and B,w2w2-124749,/  Long-distance call; to make such a call,long,1.0,unrelated,only a describing word from the definition,rejected,call distance make such,
+A,w2w2-55437,"A snare used to catch shrimps and small fish, made of sennit and coconut midrib",fish,0.5774,related but different,"a side word from the definition, not the thing itself",rejected,and catch coconut made midrib sennit shrimps small snare used,
+A and B,w2w2-184910,Monounsaturated fatty acid,fatty acid,1.0,related but different,"head word only, modifier dropped, so broader",rejected,monounsaturated,
+A,w2w2-5438,A Hawaiian variety of banana,speed of light,0.4291,unrelated,"shares a word, unrelated",rejected,banana hawaiian variety,light speed
+A and B,w2w2-125090,State wildlife official,wildlife,1.0,related but different,"a side word from the definition, not the thing itself",rejected,official state,
+A,w2w2-9222,"Case and larva of case moth  , found on cement walls of basements or in caves; A strange malady, the only symptoms of which were fine tracings of blood vessels on the stomach at birth which vanished shortly afterward; One with such tracings would grow up to be sterile, if a male, or if a female, would not have a child that lived more than a few months",stomach,0.5263,unrelated,"shares a word, unrelated",rejected,afterward and basements be birth blood case caves cement child female few fine found grow have if larva lived malady male months more moth not one only or shortly sterile strange such symptoms than that tracings up vanished vessels walls were which would,
+A,w2w2-122623,"Tab, as on soda cans",baking soda,0.5774,unrelated,"shares a word, unrelated",rejected,cans tab,baking
+A and B,w2w2-75194,"A variety of taro, the leaf stem mainly light green, the leaf blade with white leaf center, veins, and edges",white,1.0,unrelated,only a describing word from the definition,rejected,and blade center edges green leaf light mainly stem taro variety veins,
+A,w2w2-124113,Serving of food,food chain,0.4277,related but different,"shares one word, different thing",rejected,serving,chain
+A and B,w2w2-129645,Associate director,director,1.0,related but different,"head word only, modifier dropped, so broader",rejected,associate,
+A and B,w2w2-184891,Essential fatty acid,fatty acid,1.0,related but different,"head word only, modifier dropped, so broader",rejected,essential,
+A,w2w2-115110,"To measure depth, as in the ocean",tape measure,0.5878,related but different,"shares one word, different thing",rejected,depth ocean,tape
+B,w2w2-185312,"Hydrostatic equilibrium, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,equilibrium hydrostatic,
+B,w2w2-129755,To shoot time-lapse photography,time,1.0,related but different,only a describing word from the definition,rejected,lapse photography shoot,
+B,w2w2-129813,As in photography and printing; Grayscale,printing,1.0,related but different,"field or context word, not the main concept",rejected,and grayscale photography,
+B,w2w2-64636,A chicken with yellow feathers,yellow,1.0,unrelated,only a describing word from the definition,rejected,chicken feathers,
+B,w2w2-113011,"Facility,   something that is built, installed, or established to serve a particular purpose",to,1.0,unrelated,"function word, names nothing",rejected,built established facility installed is or particular purpose serve something that,
+B,w2w2-38988,"Dial tone, on a telephone",tone,1.0,related but different,"head word only, modifier dropped, so broader",rejected,dial telephone,
+B,w2w2-118836,"Long-tailed lizard, found on trees",long,1.0,unrelated,only a describing word from the definition,rejected,found lizard tailed trees,
+B,w2w2-56135,"The Hawaiian mistletoes  , small plants perching on trees and extracting part of their food from them; They have flat or cylindrical jointed green stems",green,1.0,unrelated,only a describing word from the definition,rejected,and cylindrical extracting flat food have hawaiian jointed mistletoes or part perching plants small stems their them they trees,
+B,w2w2-5396,"A variety of banana growing wild on Maui, rarely cultivated; The trunk is tall; the fruit long, skin yellow, flesh white and edible only when cooked",long,1.0,unrelated,only a describing word from the definition,rejected,and banana cooked cultivated edible flesh fruit growing is maui only rarely skin tall trunk variety when white wild yellow,
+B,w2w2-54414,"Dark-skinned, as dark Hawaiians",dark,1.0,related but different,only a describing word from the definition,rejected,dark hawaiians skinned,
+B,w2w2-111811,Post-colonial country,post,1.0,unrelated,"same spelling, different sense",rejected,colonial country,
+B,w2w2-115226,"Original jurisdiction, in law",law,1.0,related but different,"field or context word, not the main concept",rejected,jurisdiction original,
+B,w2w2-112016,An edible locust,edible,1.0,unrelated,only a describing word from the definition,rejected,locust,
+B,w2w2-109008,A sixteenth note,note,1.0,related but different,"head word only, modifier dropped, so broader",rejected,sixteenth,
+B,w2w2-115056,"The yellow oleander or be-still tree  , an ever-blooming shrub or small tree from tropical America, with long narrow leaves and yellow funnel-shaped flowers; All parts of the plant are poisonous to eat",small,1.0,unrelated,only a describing word from the definition,rejected,all america and are be blooming eat ever flowers funnel leaves long narrow oleander or parts plant poisonous shaped shrub still tree tropical yellow,
+B,w2w2-92806,"A native variety of taro, with leaves dark-green and crinkled below; the corms with lilac-purple flesh, yielding the popular lehua red poi",purple,1.0,unrelated,only a describing word from the definition,rejected,and below corms crinkled dark flesh green leaves lehua lilac native poi popular red taro variety yielding,
+B,w2w2-129588,Financial audit; financial auditor,auditor,1.0,related but different,"head word only, modifier dropped, so broader",rejected,audit financial,
+B,w2w2-124681,Bunsen burner,burner,1.0,related but different,"head word only, modifier dropped, so broader",rejected,bunsen,
+B,w2w2-184917,"Kingdom Fungi, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,fungi kingdom,
+B,w2w2-107989,"Extra large  , as shirt size",large,1.0,related but different,only a describing word from the definition,rejected,extra shirt size,
+B,w2w2-104015,"The common sunflower  , a coarse annual herb, 1 to 4.5 m high, from the western United States; It is a member of the daisy family and has flower heads from 8 to 35 cm across, the yellow ray florets surrounding a brown-purple center",to,1.0,unrelated,"function word, names nothing",rejected,1 35 4 5 8 across and annual brown center cm coarse common daisy family florets flower has heads herb high is it m member purple ray states sunflower surrounding united western yellow,
+B,w2w2-130217,Science outreach specialist,science,1.0,related but different,"field or context word, not the main concept",rejected,outreach specialist,
+B,w2w2-130039,"Facilities,   anything that facilitates an operation, as facilities in a hospital or gym",operation,1.0,related but different,"a side word from the definition, not the thing itself",rejected,anything facilitates facilities gym hospital or that,
+B,w2w2-129540,Process color,process,1.0,related but different,only a describing word from the definition,rejected,color,
+B,w2w2-46330,"Constant term, in math",constant,1.0,related but different,only a describing word from the definition,rejected,math term,
+B,w2w2-125915,In meteorology; High-pressure system,meteorology,1.0,related but different,"field or context word, not the main concept",rejected,high pressure system,
+B,w2w2-108851,"Interest on principal, premium, extra or overtime pay",interest,1.0,related but different,"head word only, modifier dropped, so broader",rejected,extra or overtime pay premium principal,
+B,w2w2-119415,Flaming sword; saw sword,sword,1.0,related but different,"head word only, modifier dropped, so broader",rejected,flaming saw sword,
+B,w2w2-184890,Trans-fatty acid,fatty acid,1.0,related but different,"head word only, modifier dropped, so broader",rejected,trans,
+B,w2w2-97128,"oblong and narrow leaves; greenish-purple, curved flowers; and sweet, edible yellow berries",purple,1.0,unrelated,only a describing word from the definition,rejected,and berries curved edible flowers greenish leaves narrow oblong sweet yellow,
+B,w2w2-49536,Student teacher; to student teach,student,1.0,related but different,only a describing word from the definition,rejected,student teach teacher,
+B,w2w2-185043,Key blank,blank,1.0,related but different,"same spelling, different sense",rejected,key,
+B,w2w2-96541,"Offering to a Congregational church of the first earnings in a new job or undertaking; offerings in gratitude for a particular success, as a big fish catch; Initial letter, first word",initial,1.0,unrelated,only a describing word from the definition,rejected,big catch church congregational earnings first fish gratitude job letter new offering offerings or particular success undertaking word,
+B,w2w2-85376,"Piece labor, pay by the job rather than according to time, as on sugar plantations; used in pidgin for any work that everyone should pitch in gladly to finish; contract labor",sugar,1.0,unrelated,only a describing word from the definition,rejected,according any contract everyone finish gladly job labor pay pidgin piece pitch plantations rather should than that time used work,
+B,w2w2-234,"loc; Group of houses comprising a Hawaiian home, formerly consisting of men's eating house, women's eating house, sleeping house, cook-house, canoe house, etc; Term was later used even if the home included but a single house, and is sometimes used for hamlet or settlement; It is used without an article",without,1.0,unrelated,"function word, names nothing",rejected,and article but canoe comprising consisting cook eating etc even formerly group hamlet hawaiian home house houses if included is it later loc men or s settlement single sleeping sometimes term used was women,
+B,w2w2-112361,"Large peppers, much liked by Hawaiians in relishes",large,1.0,unrelated,only a describing word from the definition,rejected,hawaiians liked much peppers relishes,
+B,w2w2-117257,White-marked goldfish,white,1.0,unrelated,only a describing word from the definition,rejected,goldfish marked,
+B,w2w2-89466,To lift weights,lift,1.0,related but different,"head word only, modifier dropped, so broader",rejected,weights,
+B,w2w2-115118,Abdominal aorta,aorta,1.0,related but different,"head word only, modifier dropped, so broader",rejected,abdominal,
+B,w2w2-191328,"Special education, as a school program",special,1.0,related but different,only a describing word from the definition,rejected,education program school,
+B,w2w2-112431,Record album cover,record,1.0,related but different,only a describing word from the definition,rejected,album cover,
+B,w2w2-112088,"Spiny bur  , a branching, prostrate tropical American weed, 10 to 60 cm long, bearing small star-shaped bristly fruits",spiny,1.0,unrelated,only a describing word from the definition,rejected,10 60 american bearing branching bristly bur cm fruits long prostrate shaped small star tropical weed,
+B,w2w2-129542,In printing; CMYK color,printing,1.0,related but different,"field or context word, not the main concept",rejected,cmyk color,
+B,w2w2-74938,Ring binder,ring,1.0,related but different,only a describing word from the definition,rejected,binder,
+B,w2w2-48492,"The mountain apple  , a forest tree to 15 meters high, found on many islands of the Pacific; It belongs to the myrtle family, has large oval leaves, tufted flowers growing from trunk and branches, and cerise, apple-like fruits; Formerly Hawaiians prepared the fruit, splitting and drying it in the sun",to,1.0,unrelated,"function word, names nothing",rejected,15 and apple belongs branches cerise drying family flowers forest formerly found fruit fruits growing has hawaiians high islands it large leaves like many meters mountain myrtle oval pacific prepared splitting sun tree trunk tufted,
+B,w2w2-185138,"Coevolve, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,coevolve,
+B,w2w2-112850,"A tropical American shrub  , known as the angel's trumpet; it bears white, trumpet-shaped, pendent flowers to about 25 cm long; Though flowers and leaves are poisonous to eat, the plant is grown for its high ornamental value",trumpet,1.0,related but different,"a side word from the definition, not the thing itself",rejected,25 about american and angel are bears cm eat flowers grown high is it its known leaves long ornamental pendent plant poisonous s shaped shrub though tropical trumpet value white,
+B,w2w2-114715,"Extremely well-suited, fine-looking",well,1.0,unrelated,"function word, names nothing",rejected,extremely fine looking suited,
+B,w2w2-128846,"To synchronize data between two or more computers, PDA, etc",data,1.0,related but different,"a side word from the definition, not the thing itself",rejected,between computers etc more or pda synchronize two,
+B,w2w2-185019,Elliptical galaxy,galaxy,1.0,related but different,"head word only, modifier dropped, so broader",rejected,elliptical,
+B,w2w2-124249,State wildlife official,wildlife,1.0,related but different,"a side word from the definition, not the thing itself",rejected,official state,
+B,w2w2-184908,Omega 6 fatty acid,fatty acid,1.0,related but different,"head word only, modifier dropped, so broader",rejected,6 omega,
+B,w2w2-116036,"Tip pass, in basketball; to throw such a pass",pass,1.0,related but different,"head word only, modifier dropped, so broader",rejected,basketball pass such throw tip,
+B,w2w2-185114,a stone to be used in making an adze prior to shaping; Adze blank,blank,1.0,related but different,"same spelling, different sense",rejected,adze be making prior shaping stone used,
+B,w2w2-106437,Blood alcohol level,blood,1.0,related but different,only a describing word from the definition,rejected,alcohol level,
+B,w2w2-15722,"Stevedore; The few Hawaiian varieties of small native trees  , in the euphorbia family, with soft wood, large oblong, toothed leaves, small clustered flowers, the fruit a three-parted capsule",large,1.0,unrelated,only a describing word from the definition,rejected,capsule clustered euphorbia family few flowers fruit hawaiian leaves native oblong parted small soft stevedore three toothed trees varieties wood,
+B,w2w2-124912,"Plug-in, as in a computer program",plug,1.0,related but different,"head word only, modifier dropped, so broader",rejected,computer program,
+B,w2w2-111670,A variety of sweet potato; A freshwater alga found in taro patches,taro,1.0,related but different,"a side word from the definition, not the thing itself",rejected,alga found freshwater patches potato sweet variety,
+B,w2w2-55095,"White-flowered beach morning-glory  , distributed in tropical regions, with oblong to lyre-shaped leaves, and white flowers with yellow centers",white,1.0,unrelated,only a describing word from the definition,rejected,and beach centers distributed flowered flowers glory leaves lyre morning oblong regions shaped tropical white yellow,
+B,w2w2-119079,"Fantail filefish; yellow with black dots on its body, a diagonal stripe on head; the tail is orange; this fish is seldom seen but occasionally appears in great numbers and by some is considered an omen of the future death of royalty; sometimes they are washed ashore; seldom eaten but sometimes the dried fish are used for fuel",diagonal,1.0,unrelated,only a describing word from the definition,rejected,and appears are ashore black body but considered death dots dried eaten fantail filefish fish fuel future great head is its numbers occasionally omen orange royalty seen seldom some sometimes stripe tail they this used washed yellow,
+B,w2w2-115714,Infantry soldier,infantry,1.0,equivalent,"same thing, recipe uses the entry wording",rejected,soldier,
+B,w2w2-31231,"Vowel reduction, in linguistics",vowel,1.0,related but different,"head word only, modifier dropped, so broader",rejected,linguistics reduction,
+B,w2w2-119925,Bath rubber,rubber,1.0,related but different,"same spelling, different sense",rejected,bath,
+B,w2w2-53623,"A Hawaiian variety of banana, with short, green trunk; one of two varieties not taboo to women in old times; the root of young plants used medicinally; Fruit is rounded and yellow, the flesh salmon-pink, edible raw but preferred baked",edible,1.0,unrelated,only a describing word from the definition,rejected,and baked banana but flesh fruit green hawaiian is medicinally not old one pink plants preferred raw root rounded salmon short taboo times trunk two used varieties variety women yellow young,
+B,w2w2-115230,Fish stick,fish,1.0,related but different,"a side word from the definition, not the thing itself",rejected,stick,
+B,w2w2-118473,"Adze or chisel with broad, flat blade",chisel,1.0,related but different,"head word only, modifier dropped, so broader",rejected,adze blade broad flat or,
+B,w2w2-36189,To ride a surfboard; surfing; surf rider,surfboard,1.0,related but different,"a side word from the definition, not the thing itself",rejected,ride rider surf surfing,
+B,w2w2-185017,Irregular galaxy,galaxy,1.0,related but different,"head word only, modifier dropped, so broader",rejected,irregular,
+B,w2w2-185372,Optical telescope,telescope,1.0,related but different,"head word only, modifier dropped, so broader",rejected,optical,
+B,w2w2-129562,To admit into a program or institution,program,1.0,related but different,"a side word from the definition, not the thing itself",rejected,admit institution into or,
+B,w2w2-107482,"A Hawaiian variety of banana with a tall, yellowish-green trunk; The fruit is large, somewhat egg-shaped, and yellow; the flesh yellow, edible raw or cooked",edible,1.0,unrelated,only a describing word from the definition,rejected,and banana cooked egg flesh fruit green hawaiian is large or raw shaped somewhat tall trunk variety yellow yellowish,
+B,w2w2-129929,On a computer keyboard; Command key,command,1.0,related but different,"a side word from the definition, not the thing itself",rejected,computer key keyboard,
+B,w2w2-113586,"Vowel quality, in linguistics",vowel,1.0,related but different,"head word only, modifier dropped, so broader",rejected,linguistics quality,
+B,w2w2-119931,"Mooring rock for anchoring canoes, said to float, perhaps of pumice or perhaps mythical",to,1.0,unrelated,"function word, names nothing",rejected,anchoring canoes float mooring mythical or perhaps pumice rock said,
+B,w2w2-114809,"Sphincter,   an annular muscle surrounding and able to contract or close a bodily opening or channel",to,1.0,unrelated,"function word, names nothing",rejected,able and annular bodily channel close contract muscle opening or sphincter surrounding,
+B,w2w2-60066,To subincise or circumcise,circumcise,1.0,equivalent,definition gives two verbs and the recipe is the second,rejected,or subincise,
+B,w2w2-2460,"Fishhook with two opposite barbs, as used for eels",opposite,1.0,unrelated,only a describing word from the definition,rejected,barbs eels fishhook two used,
+B,w2w2-53481,"Beloved wife or friend, beloved friendship united in such close relationship",friend,1.0,related but different,"head word only, modifier dropped, so broader",rejected,beloved close friendship or relationship such united wife,
+B,w2w2-130223,Negative polarity,polarity,1.0,related but different,"head word only, modifier dropped, so broader",rejected,negative,
+B,w2w2-110382,"Opposite leg or side, of a right triangle",opposite,1.0,related but different,only a describing word from the definition,rejected,leg or right side triangle,
+B,w2w2-83738,Bustle-style dress,style,1.0,related but different,only a describing word from the definition,rejected,bustle dress,
+B,w2w2-129754,Time-lapse photography,time,1.0,related but different,only a describing word from the definition,rejected,lapse photography,
+B,w2w2-116037,"Lob pass, in basketball; to throw such a pass",pass,1.0,related but different,"head word only, modifier dropped, so broader",rejected,basketball lob pass such throw,
+B,w2w2-184906,Omega 3 fatty acid,fatty acid,1.0,related but different,"head word only, modifier dropped, so broader",rejected,3 omega,
+B,w2w2-124684,Fisher burner,burner,1.0,related but different,"head word only, modifier dropped, so broader",rejected,fisher,
+B,w2w2-75282,"California valley quail  , an early introduction, common in the 1890s",introduction,1.0,related but different,"same spelling, different sense",rejected,1890s california common early quail valley,
+B,w2w2-112237,"A line used to indicate that something is to be deleted, in proofreading",to,1.0,unrelated,"function word, names nothing",rejected,be deleted indicate is line proofreading something that used,
+B,w2w2-114793,"Allotrope,   a different molecular form of an element, in science",science,1.0,related but different,"field or context word, not the main concept",rejected,allotrope different element form molecular,
+B,w2w2-120230,A land shell,shell,1.0,uncertain,definition too vague to judge,rejected,land,
+B,w2w2-124652,"To slash and burn, a method of land cultivation",slash,1.0,related but different,"head word only, modifier dropped, so broader",rejected,and burn cultivation land method,
+B,w2w2-117130,Death by sorcery,death,1.0,related but different,"head word only, modifier dropped, so broader",rejected,sorcery,
+B,w2w2-176962,Yellow tang or surgeonfish; A brilliant yellow reef fish which grows to 8 inches; A favorite in the aquarium fish trade,yellow,1.0,unrelated,only a describing word from the definition,rejected,8 aquarium brilliant favorite fish grows inches or reef surgeonfish tang trade which yellow,
+B,w2w2-96984,"A Hawaiian variety of banana that bears yellow fruit, edible raw or cooked",edible,1.0,unrelated,only a describing word from the definition,rejected,banana bears cooked fruit hawaiian or raw that variety yellow,
+B,w2w2-91167,To subincise or circumcise,circumcise,1.0,equivalent,definition gives two verbs and the recipe is the second,rejected,or subincise,
+B,w2w2-22417,"Drift current, in oceanography",oceanography,1.0,related but different,"field or context word, not the main concept",rejected,current drift,
+B,w2w2-114388,"Index finger; in printing, an index or hand calling attention to a note",index,1.0,related but different,"same spelling, different sense",rejected,attention calling finger hand index note or printing,
+B,w2w2-120225,"A marine shell, Drupa ricinas, Purpura aperta",shell,1.0,related but different,"head word only, modifier dropped, so broader",rejected,aperta drupa marine purpura ricinas,

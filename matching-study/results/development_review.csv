@@ -1,0 +1,122 @@
+entryId,english,similarRecipe,label,note,rule,wordsMissing,wordsAdded,candidatesFromSimilarRecipe
+w2w2-124037,Pulmonary vein,jugular vein,related but different,different vein,rejected,pulmonary,jugular,174
+w2w2-129904,Social skills,,no match,,no match,,,0
+w2w2-129881,Employment opportunities,,no match,,no match,,,0
+w2w2-11673,"Light of early dawn, sunset glow",speed of light,related but different,"light of dawn, not how fast light travels",rejected,dawn early glow sunset,speed,0
+w2w2-129730,"To echolocate,   the process whereby the distance and direction of objects is determined by the reception of the reflection of some type of wavelength",determined,related but different,"word from the explanation, not echolocation",rejected,and direction distance echolocate is objects process reception reflection some type wavelength whereby,,58
+w2w2-185350,"Rarefied air, in science",science,related but different,science is just the subject area,rejected,air rarefied,,811
+w2w2-185357,Intergalactic medium,medium rare,unrelated,"cooking term, nothing to do with galaxies",rejected,intergalactic,rare,116
+w2w2-124111,"To give and go, in basketball",,no match,,no match,,,0
+w2w2-85890,Review Lesson,,no match,,no match,,,0
+w2w2-129837,in geology; Dip-slip fault,dip,related but different,dip alone is not a dip-slip fault,rejected,fault geology slip,,2080
+w2w2-110305,"A work made for hire, such as a story or work of art to which the writer or artist relinquishes all personal rights",to,unrelated,"""to"" is not a thing",rejected,all art artist hire made or personal relinquishes rights story such which work writer,,7966
+w2w2-124069,Frozen yogurt,,no match,,no match,,,0
+w2w2-69532,Zip code,code,related but different,"any code, not a zip code",rejected,zip,,9004
+w2w2-79472,Mental math,,no match,,no match,,,0
+w2w2-3818,"/  Interim or maintenance release, as of a computer program",program,related but different,"the program itself, not a release of it",rejected,computer interim maintenance or release,,638
+w2w2-185468,"Gaseous planet,   a planet primarily composed of gaseous matter",dark matter,related but different,both astronomy but different things,rejected,composed gaseous planet primarily,dark,464
+w2w2-31196,"Subsummary, as in a computer program",program,related but different,"program is the context, not the subsummary",rejected,computer subsummary,,638
+w2w2-31197,"Subfield, as in a computer program",program,related but different,"subfield is part of a program, not the program",rejected,computer subfield,,638
+w2w2-129408,"Podcast,   audio or audio visual programming primarily for dissemination over the internet",for the time being,unrelated,"time phrase, unrelated",rejected,audio dissemination internet or over podcast primarily programming visual,being time,0
+w2w2-117010,Water gourd shaped like an hourglass,water chestnut,unrelated,water chestnut is not a gourd,rejected,gourd hourglass like shaped,chestnut,0
+w2w2-108493,"Biofilter for a fish tank, in aquaculture",aquaculture,related but different,aquaculture is where the filter is used,rejected,biofilter fish tank,,0
+w2w2-129442,In computing; Advanced search,,no match,,no match,,,0
+w2w2-117230,A variety of humuhumu fish,fish,related but different,"any fish, not this variety",rejected,humuhumu variety,,90792
+w2w2-185329,High school credit,credit,related but different,"any credit, not school credit",rejected,high school,,7294
+w2w2-125724,"Field goal, in football",football,related but different,"the sport, not the field goal",rejected,field goal,,2610
+w2w2-125793,"Quadrat,   a rectangular plot used for ecological or population studies",for the time being,unrelated,"time phrase, unrelated",rejected,ecological or plot population quadrat rectangular studies used,being time,0
+w2w2-125733,"Tenth strip, in math",,no match,,no match,,,0
+w2w2-184887,"Kingdom Protista, in science",science,related but different,science is just the subject area,rejected,kingdom protista,,811
+w2w2-90459,Grade point average,dew point,unrelated,dew point is a weather measurement,rejected,average grade,dew,290
+w2w2-119055,"The currant tomato  , resembling the common table tomato but with small round red fruits only about 1.3 cm in diameter",diameter,related but different,diameter is only mentioned in the description,rejected,1 3 about but cm common currant fruits only red resembling round small table tomato,,1624
+w2w2-119255,"Name for black bass, introduced in 1901",supermassive black hole,unrelated,"black hole, not black bass",rejected,1901 bass introduced name,hole supermassive,0
+w2w2-109604,To cut the hair leaving a strip down the middle,for the time being,unrelated,"time phrase, unrelated",rejected,cut down hair leaving middle strip,being time,0
+w2w2-125893,Broiler oven,microwave oven,related but different,different kind of oven,rejected,broiler,microwave,203
+w2w2-130281,Online application system,endocrine system,unrelated,"body system, not an online system",rejected,application online,endocrine,0
+w2w2-185271,"Bulge, as in a spiral galaxy",spiral galaxy,related but different,"the whole galaxy, not its bulge",rejected,bulge,,0
+w2w2-9135,Wedge-tailed shearwater or moaning bird,,no match,,no match,,,0
+w2w2-112595,A child whose sire was a chief and whose mother a commoner,commoner,related but different,"commoner is the mother, not the child",rejected,and chief child mother sire was whose,,116
+w2w2-129878,"Solar power battery, solar energy cell, photovoltaic cell",cell phone,related but different,different sense of cell,rejected,battery cell energy photovoltaic power solar,phone,0
+w2w2-27369,A variety of cantaloupe,speed of light,unrelated,"unrelated, only shares ""of""",rejected,cantaloupe variety,light speed,0
+w2w2-185369,Seed coat,,no match,,no match,,,0
+w2w2-124339,"Two vertical lines written to the left of lines of print to indicate that the left margin should be justified, in proofreading",print,related but different,"print is the medium, not the marks",rejected,be indicate justified left lines margin proofreading should that two vertical written,,6769
+w2w2-124342,"Horizontal lines written above and below a word or words to indicate that they should be written or printed straight, in proofreading",to,unrelated,"""to"" is not a thing",rejected,above and be below horizontal indicate lines or printed proofreading should straight that they word words written,,7966
+w2w2-124345,"A circle around a word or words with an arrow going from the words to the place where they are to be moved, in proofreading",to,unrelated,"""to"" is not a thing",rejected,are around arrow be circle going moved or place proofreading they where word words,,7966
+w2w2-117129,"Bracket combining two items, as male and female voices in music; tenor clef; plus sign in arithmetic",clef,related but different,clef is broader and misses the bracket,rejected,and arithmetic bracket combining female items male music plus sign tenor two voices,,0
+w2w2-117085,Horse-drawn trolley car,horse,related but different,"the horse, not the trolley",rejected,car drawn trolley,,42960
+w2w2-124704,Solar constant,constant,related but different,"any constant, not the solar constant",rejected,solar,,6369
+w2w2-129981,in printing; Monochrome color,printing,related but different,"printing is the context, not the color",rejected,color monochrome,,116
+w2w2-130043,Grant funds,,no match,,no match,,,0
+w2w2-59577,"Caladium  , a tropical American herb, an aroid grown in gardens for the many color forms of its heart-shaped leaves",for the time being,unrelated,"time phrase, unrelated",rejected,american aroid caladium color forms gardens grown heart herb its leaves many shaped tropical,being time,0
+w2w2-124322,Towel rack,dish towel,related but different,"the towel, not the rack",rejected,rack,dish,0
+w2w2-64048,Kerosene stove,kerosene,related but different,"the fuel, not the stove",rejected,stove,,406
+w2w2-129634,As a degree at a community college; Associate degree,college,related but different,"the college, not the degree",rejected,associate community degree,,18072
+w2w2-124744,/  Person-to-person call; to make such a call,to,unrelated,"""to"" is not a thing",rejected,call make person such,,7966
+w2w2-114231,Crossbar or beam used to close a door or gate,to,unrelated,"""to"" is not a thing",rejected,beam close crossbar door gate or used,,7966
+w2w2-114797,Altitude of a triangle,speed of light,unrelated,"unrelated, only shares ""of""",rejected,altitude triangle,light speed,0
+w2w2-185047,Optical astronomy,radio astronomy,related but different,different branch of astronomy,rejected,optical,radio,58
+w2w2-112313,"Lead pass, in basketball; to throw such a pass",pass,related but different,"any pass, not a lead pass",rejected,basketball lead pass such throw,,7571
+w2w2-185092,Stony-iron meteorite,,no match,,no match,,,0
+w2w2-102353,"Two loosestrifes  , small native shrubs with purplish flowers, the branches densely covered with narrow, pointed leaves; L",leaves,related but different,"leaves are a part, not the shrub",rejected,branches covered densely flowers l loosestrifes narrow native pointed purplish shrubs small two,,870
+w2w2-91057,Exception to a rule,to,unrelated,"""to"" is not a thing",rejected,exception rule,,7966
+w2w2-124847,"Plea bargain, as in the negotiation of an agreement between a prosecutor and a defendant",speed of light,unrelated,"unrelated, only shares ""of""",rejected,agreement and bargain between defendant negotiation plea prosecutor,light speed,0
+w2w2-112082,"A brownish substance, sometimes noticed under trees in the shape of paste squeezed from a tube; if the substance contains red, it is believed to be the excreta of the ghost of a dying person, and a sign that someone is dying",red,related but different,red is a color in the description,rejected,and be believed brownish contains dying excreta ghost if is it noticed paste person shape sign someone sometimes squeezed substance that trees tube under,,5565
+w2w2-8605,"Eggs deposited by flies, as in meat",,no match,,no match,,,0
+w2w2-185120,Silent auction,auction,related but different,"any auction, not a silent one",rejected,silent,,638
+w2w2-116197,"Legendary name for trembling leaves of the first taro, said to have been born of a woman",to,unrelated,"""to"" is not a thing",rejected,been born first have leaves legendary name said taro trembling woman,,7966
+w2w2-73229,Grass linen,grass,related but different,"the plant, not the cloth",rejected,linen,,8845
+w2w2-99389,"Deluxe room, as in a hotel",,no match,,no match,,,0
+w2w2-118578,Executive officer,,no match,,no match,,,0
+w2w2-118597,Postmaster,,no match,,no match,,,0
+w2w2-129830,Organic farming,,no match,,no match,,,0
+w2w2-72842,Waning of the moon,full moon,related but different,"full moon is a phase, waning is the change",rejected,waning,full,1392
+w2w2-107488,An ancient Hawaiian variety of banana,speed of light,unrelated,"unrelated, only shares ""of""",rejected,ancient banana hawaiian variety,light speed,0
+w2w2-5394,"The fruit is yellow, edible only when cooked",edible,related but different,"edible is a property, not the fruit",rejected,cooked fruit is only when yellow,,579
+w2w2-5413,An ancient Hawaiian variety of banana,speed of light,unrelated,"unrelated, only shares ""of""",rejected,ancient banana hawaiian variety,light speed,0
+w2w2-5456,"A variety of maile   with small, rounded leaves",leaves,related but different,"leaves are a part, not the maile variety",rejected,maile rounded small variety,,870
+w2w2-87230,A variety of maile,speed of light,unrelated,"unrelated, only shares ""of""",rejected,maile variety,light speed,0
+w2w2-2358,"Brazen look; horse eye of a whitish color, but with good vision",brazen,related but different,"brazen describes the look, and misses the horse eye sense",rejected,but color eye good horse look vision whitish,,174
+w2w2-2316,Hailstone,,no match,,no match,,,0
+w2w2-107691,Military police,,no match,,no match,,,0
+w2w2-107692,Traffic policeman,,no match,,no match,,,0
+w2w2-2423,Cold wind,solar wind,related but different,solar wind is not a cold wind,rejected,cold,solar,812
+w2w2-115244,"Honeycreeper, general term",general election,unrelated,"election, not a bird",rejected,honeycreeper term,election,667
+w2w2-83929,"A kind of crab grass  , used medicinally",grass,related but different,"any grass, not this crab grass",rejected,crab kind medicinally used,,8845
+w2w2-185150,"Planetesimals, in astronomy",radio astronomy,related but different,"a field of study, not the objects",rejected,planetesimals,radio,58
+w2w2-124427,"Cum laude, with distinction, with honors, as in academics",,no match,,no match,,,0
+w2w2-124429,"Summa cum laude, with highest honors, as in academics",,no match,,no match,,,0
+w2w2-118722,"Alphabet song, as one repeating the vowels",love song,related but different,different kind of song,rejected,alphabet one repeating vowels,love,116
+w2w2-191276,Dehumidifier,,no match,,no match,,,0
+w2w2-118830,"Fiery flying dragon, as in European fairy tales",,no match,,no match,,,0
+w2w2-105967,A small native tree   with red leaf stems; when bruised its leaves have a lemony odor; found on several islands; P; h; var,leaves,related but different,"leaves are a part, not the tree",rejected,bruised found h have islands its leaf lemony native odor p red several small stems tree var when,,870
+w2w2-48176,"Graduate level, as of a student in a university who has already achieved an undergraduate degree",student,related but different,"any student, graduate level is lost",rejected,achieved already degree graduate has level undergraduate university who,,4866
+w2w2-48173,Contest in urinating by small boys,small,related but different,small describes the boys,rejected,boys contest urinating,,43533
+w2w2-116302,Hornet   and other Hymenoptera,,no match,,no match,,,0
+w2w2-3115,Chicken-wire fence,,no match,,no match,,,0
+w2w2-185197,Gravitational radiation,,no match,,no match,,,0
+w2w2-111225,Flexed-arm hang,,no match,,no match,,,0
+w2w2-125302,Flatbed trailer,,no match,,no match,,,0
+w2w2-125322,Popover,,no match,,no match,,,0
+w2w2-70778,Bill of lading,speed of light,unrelated,"unrelated, only shares ""of""",rejected,bill lading,light speed,0
+w2w2-70883,Celestial map,map,related but different,"any map, not a celestial one",rejected,celestial,,24509
+w2w2-70812,"A native fern  , 10 to 30 cm high, with narrow, pinnate fronds",narrow,related but different,narrow describes the fronds,rejected,10 30 cm fern fronds high native pinnate,,32176
+w2w2-105782,Cat's-eye,,no match,,no match,,,0
+w2w2-119577,Emphatic pronoun,pronoun,related but different,"any pronoun, not the emphatic kind",rejected,emphatic,,2664
+w2w2-185214,Outreach program,program,related but different,"any program, not an outreach one",rejected,outreach,,638
+w2w2-119713,Tapa colored with an infusion made of koa bark,speed of light,unrelated,"unrelated, only shares ""of""",rejected,bark colored infusion koa made tapa,light speed,0
+w2w2-119751,"Crepe paper, as used in lei making",paper,related but different,"any paper, not crepe paper",rejected,crepe lei making used,,16562
+w2w2-94314,"Solar prominences,   puffs of gas which gently drift above the surface of the sun",gas,related but different,gas is what it is made of,rejected,above drift gently prominences puffs solar sun surface which,,10440
+w2w2-65138,A variety of eel,speed of light,unrelated,"unrelated, only shares ""of""",rejected,eel variety,light speed,0
+w2w2-65154,A variety of eel,speed of light,unrelated,"unrelated, only shares ""of""",rejected,eel variety,light speed,0
+w2w2-26061,"Rupture, hernia",,no match,,no match,,,0
+w2w2-99285,A caret sign of omission; A new mesh added in the enlargement of a net,speed of light,unrelated,"unrelated, only shares ""of""",rejected,added caret enlargement mesh net new omission sign,light speed,0
+w2w2-56187,Sore throat with swelling on sides of the neck; throat cancer,speed of light,unrelated,"unrelated, only shares ""of""",rejected,cancer neck sides sore swelling throat,light speed,0
+w2w2-74986,Cardiac arrhythmia,,no match,,no match,,,0
+w2w2-120185,"Suit of armor, coat of mail, habergeon",space suit,related but different,different kind of suit,rejected,armor coat habergeon mail,space,348
+w2w2-70640,A land shell,shell,related but different,"any shell, not a land shell",rejected,land,,0
+w2w2-126042,Used as an adhesive; Silicone,,no match,,no match,,,0
+w2w2-94959,A period of constant rain,constant,related but different,constant describes the rain,rejected,period rain,,6369
+w2w2-105440,Adobe block,adobe,uncertain,"adobe could mean the material or a block, cannot tell",rejected,block,,0
+w2w2-77530,A gray crayfish,gray,related but different,"gray is the color, not the crayfish",rejected,crayfish,,1737
+w2w2-78032,"Fast break, as in basketball",,no match,,no match,,,0
+w2w2-66551,Endowment fund,fund,related but different,"any fund, endowment is lost",rejected,endowment,,174

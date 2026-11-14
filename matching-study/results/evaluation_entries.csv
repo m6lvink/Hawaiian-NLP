@@ -1,0 +1,227 @@
+entryId,english,reference,similarRecipe,rule,wordsMissing,wordsAdded,exactCandidates,exactTop,exactReferenceRank,exactOutcome,similarCandidates,similarTop,similarReferenceRank,similarOutcome,strictCandidates,strictTop,strictReferenceRank,strictOutcome
+w2w2-21051,"Volcano, volcanic fire",ahi ʻai honua,,exact,,,2320,huhū kuahiwi,,reference not built,2320,huhū kuahiwi,,reference not built,2320,huhū kuahiwi,,reference not built
+w2w2-46600,Nerve,aʻalolo,,exact,,,2310,aʻe ko,,reference not built,2310,aʻe ko,,reference not built,2310,aʻe ko,,reference not built
+w2w2-185327,Sensory nerve,aʻalolo lonoa,nerve,rejected,sensory,,0,,,no recipe,2310,aʻe ko,,reference not built,0,,,rejected by rule
+w2w2-124049,Traditional knowledge-based learning,aʻo kahua ʻike kuʻuna,knowledge,rejected,based learning traditional,,0,,,no recipe,16638,maikaʻi ʻike,,reference not built,0,,,rejected by rule
+w2w2-124050,Language-based learning,aʻo kahua ʻōlelo,learning,rejected,based language,,0,,,no recipe,3636,aʻe ʻike,,reference not built,0,,,rejected by rule
+w2w2-124048,"Performance-based learning, kinesthetic-based learning",aʻo kahua lawena,learning,rejected,based kinesthetic learning performance,,0,,,no recipe,3636,aʻe ʻike,,reference not built,0,,,rejected by rule
+w2w2-28410,"Railway, railroad track",alahao,,exact,,,1160,ala hale,,reference not built,1160,ala hale,,reference not built,1160,ala hale,,reference not built
+w2w2-108020,Marine railway,alahukimoku,railway,rejected,marine,,0,,,no recipe,1160,ala hale,,reference not built,0,,,rejected by rule
+w2w2-21379,Seismograph,ana ʻōlaʻi,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-22395,"Equatorial current, in oceanography",au kāʻei pōʻai waena honua,oceanography,rejected,current equatorial,,0,,,no recipe,58,hoʻopaʻa māʻila,,reference not built,0,,,rejected by rule
+w2w2-129395,"Allosome,   a sex chromosome",awe ōewe hoʻokumu maʻi,chromosome,rejected,allosome sex,,0,,,no recipe,406,kino waihoʻoluʻu,,reference not built,0,,,rejected by rule
+w2w2-185378,Visible light,ehuwewe kūmaka,,exact,,,406,akaaka hoʻaʻā,,reference not built,406,akaaka hoʻaʻā,,reference not built,406,akaaka hoʻaʻā,,reference not built
+w2w2-115117,"Greatest decrease, in math",emi haʻahaʻa loa,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-112280,Deceleration,emi māmā holo,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-191257,General fund appropriation,haʻawina kālā kūmau,fund,rejected,appropriation general,,0,,,no recipe,174,pono כספא,,reference not built,0,,,rejected by rule
+w2w2-124078,"Eolithic, in anthropology",haku kūlohelohe,anthropology,rejected,eolithic,,0,,,no recipe,1617,kanaka ʻike,,reference not built,0,,,rejected by rule
+w2w2-115425,"Said by some Hawaiians to be a native variety of pineapple; plant spreading vinelike; leaves with thorny edges; fruit plain green when unripe, yellow when ripe, small, fragrant, good-tasting; pieces of the skin were used for hat leis",hala kea,,exact,,,43881,liʻi nona,,reference not built,43881,liʻi nona,,reference not built,43881,liʻi nona,,reference not built
+w2w2-121352,"Athletic club, fitness center",hale hoʻoikaika kino,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-115459,"Teahouse, teashop",hale inu kī,,exact,,,2610,kī ʻoe,,reference not built,2610,kī ʻoe,,reference not built,2610,kī ʻoe,,reference not built
+w2w2-115474,"Tomb, sepulcher  , grave; undertaking parlor",hale kupapaʻu,,exact,,,12101,hē ʻoe,,reference not built,12101,hē ʻoe,,reference not built,12101,hē ʻoe,,reference not built
+w2w2-124107,"Medium rare, as meat",hapa moʻa,,exact,,,116,hapa kiko,,reference not built,116,hapa kiko,,reference not built,116,hapa kiko,,reference not built
+w2w2-116808,Heiau where first fruits were offered to insure further growth,heiau hoʻoulu ʻai,to,rejected,first fruits further growth heiau insure offered were where,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-124133,"Coefficient,   a number placed in front of a chemical symbol or formula in order to balance the chemical equation",helu hoʻonui kemikala,,exact,,,348,hua helu ʻōnaehana,,reference not built,348,hua helu ʻōnaehana,,reference not built,348,hua helu ʻōnaehana,,reference not built
+w2w2-80500,"Cross section, in math",hiʻona kaha,,exact,,,1856,mahele nihoa,,reference not built,1856,mahele nihoa,,reference not built,1856,mahele nihoa,,reference not built
+w2w2-47954,Texture,hiʻonapāʻili,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-113512,A kind of fish; Cleaner wrasse,hīnālea nāʻuke,fish,rejected,cleaner kind wrasse,,0,,,no recipe,90792,aʻe iʻa,,reference not built,0,,,rejected by rule
+w2w2-24476,Italic,hiō,,exact,,,116,kahi paʻi,,reference not built,116,kahi paʻi,,reference not built,116,kahi paʻi,,reference not built
+w2w2-69059,To modernize a written document using modern spelling and punctuation standards,hōʻano hou,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-23906,"To unencrypt, as a code or computer data",hoʻokala pāʻālua,code,rejected,computer data or unencrypt,,0,,,no recipe,9004,aʻe mai,,reference not built,0,,,rejected by rule
+w2w2-79865,"To undo, in math",hoʻomakala,,exact,,,2088,uhi ʻoe,,reference not built,2088,uhi ʻoe,,reference not built,2088,uhi ʻoe,,reference not built
+w2w2-100650,To attend the calls of nature,hoʻopau pilikia,speed of light,rejected,attend calls nature,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-115146,"Bubble chamber, in chemistry",hōkelo huʻa,bubble,rejected,chamber chemistry,,0,,,no recipe,580,puaʻi wai,,reference not built,0,,,rejected by rule
+w2w2-185413,Estrogen,hōmona hoʻowahine,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-13341,Initial,hua inoa,,exact,,,4152,leka ʻoe,,reference not built,4152,leka ʻoe,,reference not built,4152,leka ʻoe,,reference not built
+w2w2-88490,"Union, as of states or countries into one political entity",hui ʻāina,,exact,,,5070,hoʻonoho pilina,,reference not built,5070,hoʻonoho pilina,,reference not built,5070,hoʻonoho pilina,,reference not built
+w2w2-81503,"Corresponding angle, of a triangle",huina launa,exterior angle,rejected,corresponding triangle,exterior,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-117218,Beard hanging from the breast of mature turkey males,hulupuaʻa,beard,rejected,breast hanging males mature turkey,,0,,,no recipe,9704,moe ʻumiʻumi,,reference not built,0,,,rejected by rule
+w2w2-109369,"Feast on the first birthday of a child, or to celebrate any anniversary",ʻahaʻaina piha makahiki,to,rejected,anniversary any birthday celebrate child feast first or,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-28809,Erosion; to erode; eroded,ʻaʻaiawā,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-128580,"Proactive,   acting in advance to deal with a problem",ʻaʻako ʻē,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-129560,"Hack,   to gain unauthorized access to data in a computer system",ʻaʻe malū,,exact,,,696,kunu kānaka,,reference not built,696,kunu kānaka,,reference not built,696,kunu kānaka,,reference not built
+w2w2-18960,Hula step danced with bended knees; the chanting for this dance is usually bombastic and emphatic; to dance thus; Allegro,ʻai haʻa,for the time being,rejected,allegro and bended bombastic chanting dance danced emphatic hula is knees step this thus usually,being time,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-112229,"Big, yellowish onion",ʻakaʻakai kulapepeiao,,exact,,,2274,nui nui,,reference not built,2274,nui nui,,reference not built,2274,nui nui,,reference not built
+w2w2-185348,"Brown dwarf, in astronomy",ʻaluʻaluhōkū,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-33331,"Associative property, in math",ʻanopili hoʻolike,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-105787,"Base, as of a triangle, in math",ʻaoʻao kau,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-185335,Absorption spectrum,ʻauina kala omohia,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125736,"Signal baton, as used by a marching bandleader",ʻaukaʻi pāna,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-96979,"Hamburger, ground round steak",ʻiʻo pipi i wili ʻia,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-68916,"Introduction, as in a book",ʻōlelo hoʻākāka,,exact,,,696,iā kaʻikaʻi,,reference not built,696,iā kaʻikaʻi,,reference not built,696,iā kaʻikaʻi,,reference not built
+w2w2-130279,Metaphor,ʻōlelo hoʻohālike,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125904,"Endocrine system, in biology",ʻōnaehana hōmona,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-112018,Bald locust,ʻūhini wāwae hā,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-116118,Daphnia,ʻuku wai,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-109479,Moustache,ʻumiʻumi lehelehe,,exact,,,696,a me ʻumiʻumi,,reference not built,696,a me ʻumiʻumi,,reference not built,696,a me ʻumiʻumi,,reference not built
+w2w2-117258,Probably the introduced carp,iʻa ʻulaʻula uli,probably,rejected,carp introduced,,0,,,no recipe,2030,a me ʻoia,,reference not built,0,,,rejected by rule
+w2w2-129818,"Oceanodromous fish,   fish that live in salt water",iʻa kai,fish,rejected,fish live oceanodromous salt that water,,0,,,no recipe,90792,aʻe iʻa,,reference not built,0,,,rejected by rule
+w2w2-115168,"Charge, as electric",ikehu uila,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-129533,Fossil fuel or other nonrenewable energy,ikehuāpau,potential energy,rejected,fossil fuel nonrenewable or other,potential,0,,,no recipe,694,ikehu kūlana,,reference not built,0,,,rejected by rule
+w2w2-124341,"Caret  , a mark used to show where something is to be inserted, in proofreading",kaha hoʻokomo,to,rejected,be caret inserted is mark proofreading show something used where,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-124344,"A line drawn diagonally through a capital letter to indicate that the letter is not to be capitalized, in proofreading",kaha hoʻonaʻinaʻi,capital,rejected,be capitalized diagonally drawn indicate is letter line not proofreading that through,,0,,,no recipe,36810,kaona keha,,reference not built,0,,,rejected by rule
+w2w2-124350,"A curved line written over a word or letter and then under the adjoining word or letter to indicate that the order of the words or letters should be reversed, in proofreading",kaha kuapo,to,rejected,adjoining and be curved indicate letter letters line or order over proofreading reversed should that then under word words written,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-18054,Deputy or regent in the days of the monarchy,kahu aupuni,speed of light,rejected,days deputy monarchy or regent,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-185023,Pituitary gland,kahu lōkuʻu,thyroid gland,rejected,pituitary,thyroid,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-47870,"A priest who induced spirits to possess a patient so that he might then drive the spirits out, thus curing the patient",kahuna makani,patient,rejected,curing drive he induced might out patient possess priest so spirits that then thus who,,0,,,no recipe,3474,maʻi ʻoe,,reference not built,0,,,rejected by rule
+w2w2-130045,Golf cart,kaʻa kolepa,shopping cart,rejected,golf,shopping,0,,,no recipe,58,hale kūʻai ʻokomopila,,reference not built,0,,,rejected by rule
+w2w2-94329,Scarf,kāʻei ʻāʻī,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-66943,"Background, as in a photo, movie, or video scene, or on a computer screen",kāʻei kua,,exact,,,9326,hope ʻoe,,reference not built,9326,hope ʻoe,,reference not built,9326,hope ʻoe,,reference not built
+w2w2-121744,Corpus Christi procession,kaʻi malihini,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-115540,/  Stride; to stride,kaʻi wāwae,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-59138,Straits,kaikōwā,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-130129,Mouthwash,kaka waha,,exact,,,522,muliwai wai,,reference not built,522,muliwai wai,,reference not built,522,muliwai wai,,reference not built
+w2w2-129485,Assistant director,kākoʻo luna hoʻokele,director,rejected,assistant,,0,,,no recipe,928,aliʻi poʻo,,reference not built,0,,,rejected by rule
+w2w2-129979,In printing; Duo tone color,kala lua,printing,rejected,color duo tone,,0,,,no recipe,116,ana paʻi,,reference not built,0,,,rejected by rule
+w2w2-130032,Exercise science,kālai hoʻoikaika kino,science,rejected,exercise,,0,,,no recipe,811,hoʻopaʻa ʻike,,reference not built,0,,,rejected by rule
+w2w2-130033,"Kinesiology,   the study of human body movements, performance, and function",kālai ʻonina,,exact,,,1386,aʻe kaʻikaʻi,,reference not built,1386,aʻe kaʻikaʻi,,reference not built,1386,aʻe kaʻikaʻi,,reference not built
+w2w2-130124,Such as those used in hotels as room keys; Key card,kāleka kī,memory card,rejected,hotels key keys room such those used,memory,0,,,no recipe,174,haliʻa pepa,,reference not built,0,,,rejected by rule
+w2w2-91332,"Openwork shoes, sandals",kāmaʻa hakahaka,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-117521,Penal code,kānāwai hoʻopaʻi kalaima,code,rejected,penal,,0,,,no recipe,9004,aʻe mai,,reference not built,0,,,rejected by rule
+w2w2-66236,"nvs; Aged person; aged, so old that one walks with a cane",kanikoʻo,,exact,,,1044,kahiko ʻoe,,reference not built,1044,kahiko ʻoe,,reference not built,1044,kahiko ʻoe,,reference not built
+w2w2-64025,"Padded quilt, comforter",kapa pulu,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-55949,"Producer,   an organism that can make its own food, such as green plants",kāpuka ʻai,,exact,,,232,hoʻopuka uhi,,reference not built,232,hoʻopuka uhi,,reference not built,232,hoʻopuka uhi,,reference not built
+w2w2-129353,A variety of sweet potato; This is one of the most richly detailed of Hawaiian legends; Name of a species of fish,kawelo,sweet potato,rejected,detailed fish hawaiian is legends most name one richly species this variety,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-129565,Admissions office,keʻena ʻae komo,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-124745,/  Station-to-station call; to make such a call,kelepona kahua,to,rejected,call make station such,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-56331,"Zebrina, a kind of flower",kepela,speed of light,rejected,flower kind zebrina,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-48802,Governor; governorship,kiaʻāina,,exact,,,5742,aliʻi aupuni,,reference not built,5742,aliʻi aupuni,,reference not built,5742,aliʻi aupuni,,reference not built
+w2w2-110540,A sweet potato; A taro,kihi lau nui,,exact,,,1218,ʻoe ʻuala kahiki,,reference not built,1218,ʻoe ʻuala kahiki,,reference not built,1218,ʻoe ʻuala kahiki,,reference not built
+w2w2-114800,Scarecrow,kiʻi hoʻomakaʻu manu,,exact,,,493,kanaka kanaka,,reference not built,493,kanaka kanaka,,reference not built,493,kanaka kanaka,,reference not built
+w2w2-113591,"Reference point, in math; reference object, as in science",kiko kuhia,science,rejected,math object point reference,,0,,,no recipe,811,hoʻopaʻa ʻike,,reference not built,0,,,rejected by rule
+w2w2-91306,"Network server, as for a computer network",kikowaena pūnaewele,local area network,rejected,computer network server,area local,0,,,no recipe,230,ka pūnaewele,,reference not built,0,,,rejected by rule
+w2w2-130142,"Methodology,   the rationale or philosophy behind the methods, practices, procedures and rules used by those who work in the same field",kilo kiʻina noiʻi,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-37432,"Blind pass, no-look pass, in basketball; to throw such a pass",kīloi hoʻopalai,pass,rejected,basketball blind look no pass such throw,,0,,,no recipe,7571,hoʻohala zeta,,reference not built,0,,,rejected by rule
+w2w2-88064,A variety of koa,koa lau nui,speed of light,rejected,koa variety,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-104392,Primary election,koho wae moho,primary school,rejected,election,school,0,,,no recipe,3914,honua liʻi,,reference not built,0,,,rejected by rule
+w2w2-5906,"s; A duck; specifically, a muscovy duck; 2",koloa,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-122275,Kind of cloth with white on its edges; Whorish,kūakalikea,white,rejected,cloth edges its kind whorish,,0,,,no recipe,3120,aha haole,,reference not built,0,,,rejected by rule
+w2w2-130220,Positive polarity,kuana ʻāne,polarity,rejected,positive,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-54675,Verdant countryside,kuauli,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-129572,As in financial records; Adjusting journal entry,kuhia hoʻololi moʻokālā,journal,rejected,adjusting entry financial records,,0,,,no recipe,348,hola liwele,,reference not built,0,,,rejected by rule
+w2w2-129573,As in financial records; Journal entry,kuhia hoʻoneʻe kālā,journal,rejected,entry financial records,,0,,,no recipe,348,hola liwele,,reference not built,0,,,rejected by rule
+w2w2-24006,"nvs; Fact, a true statement; sincerity; true; Fleshy, fat",kūʻiʻo,,exact,,,50327,a me momona,,reference not built,50327,a me momona,,reference not built,50327,a me momona,,reference not built
+w2w2-10373,"Temporary, for the time being, ad hoc, transient, makeshift, occasional, provisional, special, acting; free and independent, not bound to a chief in opinion or course",kūikawā,,exact,,,1735,aha hahau,,reference not built,1735,aha hahau,,reference not built,1735,aha hahau,,reference not built
+w2w2-70476,Oilskin coat,kuka waniki,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-129695,Bagasse,kūkae kō,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-90436,"Toadstool, mushroom; A name for unidentified wild grasses growing where horses are pastured",kūkaelio,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-40033,Region just above the horizon where sea and sky meet,kūkuluokalani,sky,rejected,above and horizon just meet region sea where,,0,,,no recipe,2552,a me aouli,,reference not built,0,,,rejected by rule
+w2w2-14455,"Primary school, kindergarten",kula kamaliʻi,,exact,,,4581,kīhāpai pua,,reference not built,4581,kīhāpai pua,,reference not built,4581,kīhāpai pua,,reference not built
+w2w2-78425,"Insecure, destitute",kuleleiwi,,exact,,,259,mai palekana,,reference not built,259,mai palekana,,reference not built,259,mai palekana,,reference not built
+w2w2-122284,Icicle,kulu hau paʻa,,exact,,,522,hau kia,,reference not built,522,hau kia,,reference not built,522,hau kia,,reference not built
+w2w2-124891,"Base, in exponential notation, in math",kumu pāhoʻonui,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-118165,"Sandbank; sandstone, used for maika stones",kumuone,,exact,,,1160,hailuku one,,reference not built,1160,hailuku one,,reference not built,1160,hailuku one,,reference not built
+w2w2-57943,Bus stop,kūna kaʻa ʻōhua,,exact,,,1711,hale kū,,reference not built,1711,hale kū,,reference not built,1711,hale kū,,reference not built
+w2w2-64440,"Unicorn, rhinoceros",laehaokela,,exact,,,783,kahi wale,,reference not built,783,kahi wale,,reference not built,783,kahi wale,,reference not built
+w2w2-109355,"Drug, as opium",lāʻau hoʻonoenoe,,exact,,,2755,hale lāʻau,,reference not built,2755,hale lāʻau,,reference not built,2755,hale lāʻau,,reference not built
+w2w2-118282,Billiard cue,lāʻau pahupahu,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-43319,"End line, on a basketball court",laina hīnaʻi,probate court,rejected,basketball end line,probate,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-116249,"Hairline, as in a computer program",laina lahilahi,,exact,,,232,huluhulu maʻawe,,reference not built,232,huluhulu maʻawe,,reference not built,232,huluhulu maʻawe,,reference not built
+w2w2-88194,"Shin, shank",lapawāwae,,exact,,,5539,wae ʻau,,reference not built,5539,wae ʻau,,reference not built,5539,wae ʻau,,reference not built
+w2w2-11522,"Amplitude,   the greatest distance the particles in a wave rise or fall from their rest position, in science",laulā hawewe,science,rejected,amplitude distance fall greatest or particles position rest rise their wave,,0,,,no recipe,811,hoʻopaʻa ʻike,,reference not built,0,,,rejected by rule
+w2w2-85211,"Merry, jolly, humorous, laughprovoking, funny, playful, witty",laupaʻapaʻani,,exact,,,4690,leʻa ʻoe,,reference not built,4690,leʻa ʻoe,,reference not built,4690,leʻa ʻoe,,reference not built
+w2w2-90304,To study both sides of a question; to act impartially,lawelua,speed of light,rejected,act both impartially question sides study,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-118315,A species of cowry,leho kōlea,speed of light,rejected,cowry species,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-85306,Earth-clinging rainbow,lehopulu,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-114621,To leap or plunge into water feet first,lele ʻōʻō,leap year,rejected,feet first into or plunge water,year,0,,,no recipe,289,keiki makahiki,,reference not built,0,,,rejected by rule
+w2w2-119303,"Limpet, umbrella shell",lʻopihi kapuaʻi lio,,exact,,,174,inu hoʻomaikaʻi pūpū,,reference not built,174,inu hoʻomaikaʻi pūpū,,reference not built,174,inu hoʻomaikaʻi pūpū,,reference not built
+w2w2-58158,Hands of a clock,lima kuhikuhi,four o'clock,rejected,hands,four o,0,,,no recipe,812,ʻae ʻahā,,reference not built,0,,,rejected by rule
+w2w2-118504,Roller,lola hoʻopalaha,,exact,,,319,hapa ʻaui,,reference not built,319,hapa ʻaui,,reference not built,319,hapa ʻaui,,reference not built
+w2w2-118522,Pajamas,lole wāwae moe pō,,exact,,,348,hiamoe komo,,reference not built,348,hiamoe komo,,reference not built,348,hiamoe komo,,reference not built
+w2w2-129728,"Echolocation by animals, not pertaining to echolocation done by a machine; Biosonar",lonoa ana pīnaʻi,echolocation,rejected,animals biosonar done echolocation machine not pertaining,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-55064,Bathroom,lumi ʻauʻau,,exact,,,3016,keʻena maikaʻi,,reference not built,3016,keʻena maikaʻi,,reference not built,3016,keʻena maikaʻi,,reference not built
+w2w2-72856,Agroforestry,mahi ululāʻau,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-124381,Lymphoma,maʻi ʻaʻai ʻanapuʻu,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-82955,Chronic or recurring disease or sickness,maʻi kau,venereal disease,rejected,chronic or recurring sickness,venereal,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-130073,Herpes,maʻi mūkole,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-5420,"A Hawaiian variety of banana, growing in uplands and lowlands; It has a green trunk, large leaves; The fruit is long, waxy-yellow, and has yellow flesh, edible raw or cooked",maiʻa maoli,edible,rejected,and banana cooked flesh fruit green growing has hawaiian is it large leaves long lowlands or raw trunk uplands variety waxy yellow,,0,,,no recipe,579,me ʻai,,reference not built,0,,,rejected by rule
+w2w2-2344,"A senile pigmentation caused by sunburn of the eye, as found among Hawaiians; person with such an eye",maka ila,speed of light,rejected,among caused eye found hawaiians person pigmentation senile such sunburn,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-92799,"nvs; Bold, unafraid, fierce",maka koa,,exact,,,5720,kahi kila,,reference not built,5720,kahi kila,,reference not built,5720,kahi kila,,reference not built
+w2w2-92800,Landmark for a fishing ground,maka koʻa,for the time being,rejected,fishing ground landmark,being time,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-129547,As in class standing; Freshman,makahiki mua,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-2080,"Commoner, populace, people in general; citizen, subject",makaʻāinana,,exact,,,11411,aupuni hailuku,,reference not built,11411,aupuni hailuku,,reference not built,11411,aupuni hailuku,,reference not built
+w2w2-107681,Patrolling night police,mākaʻi hoʻomalu pō,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125141,"Masseter muscle,   the muscle that closes the jaw",mākala ʻūpā,for the time being,rejected,closes jaw masseter muscle that,being time,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-2387,Dotted swiss cloth,makalena puʻu,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-69676,"nvs; Person blind in one eye, one-eyed; blind in one eye; blind",makapaʻa,,exact,,,26774,maka ʻaʻole,,reference not built,26774,maka ʻaʻole,,reference not built,26774,maka ʻaʻole,,reference not built
+w2w2-130199,Raised-bed planter,māla hoʻopuʻepuʻe,planter,rejected,bed raised,,0,,,no recipe,116,mea kanu pahu,,reference not built,0,,,rejected by rule
+w2w2-115205,"Ricebird  , introduced from the Malay Peninsula in about 1865",manuʻailaiki,peninsula,rejected,1865 about introduced malay ricebird,,0,,,no recipe,1160,hapa mokupuni,,reference not built,0,,,rejected by rule
+w2w2-102331,Chant for admittance to an old-time hula school,mele kāhea,old,rejected,admittance chant hula school time,,0,,,no recipe,12672,kahiko ʻoe,,reference not built,0,,,rejected by rule
+w2w2-184931,"Puffball, a kind of mushroom",melehune pōpōehu,mushroom,rejected,kind puffball,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-112298,Recorder,mīkini ʻapo leo,,exact,,,2088,hihio hoʻopaʻa,,reference not built,2088,hihio hoʻopaʻa,,reference not built,2088,hihio hoʻopaʻa,,reference not built
+w2w2-43288,Cassette recorder/player,mīkini lola,recorder,rejected,cassette player,,0,,,no recipe,2088,hihio hoʻopaʻa,,reference not built,0,,,rejected by rule
+w2w2-118843,Congressional record,moʻolelo ʻahaʻōlelo lāhui,record,rejected,congressional,,0,,,no recipe,25636,hoʻopaʻa lawe,,reference not built,0,,,rejected by rule
+w2w2-14271,Steamship,mokuahi,,exact,,,232,hoʻomāhu ipu,,reference not built,232,hoʻomāhu ipu,,reference not built,232,hoʻomāhu ipu,,reference not built
+w2w2-129926,Cloud forest,nahele kēwai,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-116303,"A fly, perhaps the hover fly",nalo keleawe,,exact,,,45254,nalo ʻoe,,reference not built,45254,nalo ʻoe,,reference not built,45254,nalo ʻoe,,reference not built
+w2w2-53893,Honey bee,nalo meli,,exact,,,145,bē meli,9,reference in top ten,145,bē meli,9,reference in top ten,145,bē meli,9,reference in top ten
+w2w2-116307,Worker bee,nalo meli paʻahana,,exact,,,348,bē keiki,,reference not built,348,bē keiki,,reference not built,348,bē keiki,,reference not built
+w2w2-15744,"nvs; Lacking, destitute, deprived, needy, wanting, deficient, without; to need",nele,,exact,,,8436,iā ʻae,,reference not built,8436,iā ʻae,,reference not built,8436,iā ʻae,,reference not built
+w2w2-112359,"The long, narrow, hot chili pepper",nīoi loloa,,exact,,,51431,ia kō,,reference not built,51431,ia kō,,reference not built,51431,ia kō,,reference not built
+w2w2-42357,"idiom, Because, whereas  , thereby; in informal correspondence, introducer of paragraphs with little meaning",no ka mea,,exact,,,15166,ia ʻoe,,reference not built,15166,ia ʻoe,,reference not built,15166,ia ʻoe,,reference not built
+w2w2-115063,Stool without a back,noho kū,stool,rejected,back without,,0,,,no recipe,2310,ka noho,,reference not built,0,,,rejected by rule
+w2w2-115080,Mutualism,noho pōmaikaʻi,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-122296,High level land; Plateau,nuʻu laulaha,,exact,,,1363,aʻe kaʻokaʻo,,reference not built,1363,aʻe kaʻokaʻo,,reference not built,1363,aʻe kaʻokaʻo,,reference not built
+w2w2-109720,Illegal alien; to arrive as an illegal alien,pae malū,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-125239,Island arc,pae moku hoaka,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125240,Staircase landing,paepae alapiʻi,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-84454,Dagger,pahi ʻō,,exact,,,1450,aʻe haʻa,,reference not built,1450,aʻe haʻa,,reference not built,1450,aʻe haʻa,,reference not built
+w2w2-122007,"Dialog box, in a computer program",pahu aʻo,program,rejected,box computer dialog,,0,,,no recipe,638,haku ʻoihana,,reference not built,0,,,rejected by rule
+w2w2-115093,"Planter, as for growing plants",pahu hoʻoulu meakanu,,exact,,,116,mea kanu pahu,,reference not built,116,mea kanu pahu,,reference not built,116,mea kanu pahu,,reference not built
+w2w2-122016,"Camcorder, video camera",pahu paʻi wikiō,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-129723,Of a bed; Box spring,pahu pilina moe,speed of light,rejected,bed box spring,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-62121,"Action-reaction pair,   two forces having equal strength but opposite directions, in science",paʻa manehu kūʻēʻē,opposite,rejected,action but directions equal forces having pair reaction science strength two,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-24880,"Limestone, coral beds, as found on the leeward sides of the islands",paʻakea,,exact,,,1015,hailuku puna,,reference not built,1015,hailuku puna,,reference not built,1015,hailuku puna,,reference not built
+w2w2-119466,Snuff,paka hanuhanu,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-29291,"Marijuana, “pot”, “grass”",paka lōlō,,exact,,,14034,mauʻu ʻoe,,reference not built,14034,mauʻu ʻoe,,reference not built,14034,mauʻu ʻoe,,reference not built
+w2w2-105501,A form of gonorrhea,pala hao,form,rejected,gonorrhea,,0,,,no recipe,57142,aʻe kino,,reference not built,0,,,rejected by rule
+w2w2-66436,Toast,palaoa pāpaʻa,,exact,,,5220,aʻe inu hoʻomaikaʻi,,reference not built,5220,aʻe inu hoʻomaikaʻi,,reference not built,5220,aʻe inu hoʻomaikaʻi,,reference not built
+w2w2-70815,Indulgence,palapala kalahala,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-51361,"Deed, patent",palapala kila,,exact,,,3770,a me ʻoe,,reference not built,3770,a me ʻoe,,reference not built,3770,a me ʻoe,,reference not built
+w2w2-70866,"Constitutional initiative,   a process by which one can propose an amendment by gathering signatures on a petition",palapala noi hoʻololi kānāwai,initiative,rejected,amendment can constitutional gathering one petition process propose signatures which,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-111672,"Mat of light pandanus leaves, with meshes about; 6 to 1.1 cm wide",pālau kea,to,rejected,1 6 about cm leaves light mat meshes pandanus wide,,0,,,no recipe,7966,aʻe kahi,,reference not built,0,,,rejected by rule
+w2w2-110929,"Brace or bar, in punctuation",palehui,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-119579,Indefinite pronoun,paniinoa kuhi laulā,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-125420,Plywood,papa ʻililahi,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-129049,"Gazetteer,   a geographical index or dictionary listing place names and their location on a particular map",papa kuhikuhi ʻāina,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-125405,"Honor roll, as in elementary through high school",papa laehano,through,rejected,elementary high honor roll school,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-119642,"A species of crab, probably Simocarcinus simplex",pāpaʻi limu,probably,rejected,crab simocarcinus simplex species,,0,,,no recipe,2030,a me ʻoia,,reference not built,0,,,rejected by rule
+w2w2-54808,"Hat made by plaiting a long strip, as of coconut or bamboo, which was then sewn into a hat",pāpale ʻie,long,rejected,bamboo coconut hat into made or plaiting sewn strip then was which,,0,,,no recipe,20368,ia kō,,reference not built,0,,,rejected by rule
+w2w2-51842,"Accent unit or measure, in linguistics",paukū kālele,tape measure,rejected,accent linguistics or unit,tape,0,,,no recipe,116,ana nui,,reference not built,0,,,rejected by rule
+w2w2-3118,Bedsprings,pela uea,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-277,"Dependent clause, in grammar",pepeke ʻōhua,clause,rejected,dependent grammar,,0,,,no recipe,1563,aʻe hoʻonoho,,reference not built,0,,,rejected by rule
+w2w2-125475,As in Nintendo games; Turbo button,pihi pīnaʻi,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-112138,Camphor,pīlali mea ʻala,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-94414,Canned corned beef,pipi kini,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125544,"Long Duration Exposure Facility  , a kind of experimentation satellite placed in orbit by a space shuttle",poelele hoʻokolohua wā loa,duration,rejected,experimentation exposure facility kind long orbit placed satellite shuttle space,,0,,,no recipe,5220,a me hola,,reference not built,0,,,rejected by rule
+w2w2-111450,Firmament,pōʻailewa,,exact,,,290,aouli keʻena,,reference not built,290,aouli keʻena,,reference not built,290,aouli keʻena,,reference not built
+w2w2-120061,Gray-haired,poʻo kuakea,gray,rejected,haired,,0,,,no recipe,1737,pōhina ʻoe,,reference not built,0,,,rejected by rule
+w2w2-78597,"To carry on the virtues, arts, and skills of the family",poʻohala,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-42004,Both the flower and plant; Lavender,poniʻala,,exact,,,2023,ka polū,,reference not built,2023,ka polū,,reference not built,2023,ka polū,,reference not built
+w2w2-125572,School supplies,pono haʻawina,boarding school,rejected,supplies,boarding,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-120167,"Water gun, squirt gun",pū kī wai,water chestnut,rejected,gun squirt,chestnut,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-130213,Precision rifle,pū laipela kaulona maiau,air rifle,rejected,precision,air,0,,,no recipe,116,lewa pū,,reference not built,0,,,rejected by rule
+w2w2-53974,"A tropical American herb  , 30 to 60 cm high, with few or no branches, with long, narrow, lobed leaves, and starlike flowers with 7.5 cm long tube; The plant is related to the lobelias; It is poisonous, especially to stock",pua hōkū,,exact,,,32176,kahi ʻoe,,reference not built,32176,kahi ʻoe,,reference not built,32176,kahi ʻoe,,reference not built
+w2w2-54013,Single flowering,pua lahilahi,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-53935,Boar,puaʻa laho,,exact,,,696,hae kāne,,reference not built,696,hae kāne,,reference not built,696,hae kāne,,reference not built
+w2w2-105508,"Timbre, in music",pualeo,,exact,,,522,leo waihoʻoluʻu,,reference not built,522,leo waihoʻoluʻu,,reference not built,522,leo waihoʻoluʻu,,reference not built
+w2w2-120111,"Comb or crest of a bird, as of a chicken",puapoʻo,speed of light,rejected,bird chicken comb crest or,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-65147,"A variety of eel  , highly relished",puhi lau milo,speed of light,rejected,eel highly relished variety,light speed,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-46828,"Virgin, virginity; Kidneys; Figuratively, affections, emotions",puʻupaʻa,,exact,,,12399,ka kāna,,reference not built,12399,ka kāna,,reference not built,12399,ka kāna,,reference not built
+w2w2-115088,Socket,puka hoʻokomo iho,,exact,,,116,heihei lawe,,reference not built,116,heihei lawe,,reference not built,116,heihei lawe,,reference not built
+w2w2-125606,"Teacher's guide, manual",puke alakaʻi,,exact,,,867,haʻawina liwele,,reference not built,867,haʻawina liwele,,reference not built,867,haʻawina liwele,,reference not built
+w2w2-125610,"Humorous book, in literature",puke hoʻomakeʻaka,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-125615,Building thinking skills book,puke mākau noʻonoʻo,building,rejected,book skills thinking,,0,,,no recipe,9373,hale ʻoe,,reference not built,0,,,rejected by rule
+w2w2-125617,"Journal, diary",puke moʻomanaʻo,,exact,,,1363,liwele puke,,reference not built,1363,liwele puke,,reference not built,1363,liwele puke,,reference not built
+w2w2-3757,"Reference or resource book, as an encyclopedia",puke noiʻi,encyclopedia,rejected,book or reference resource,,0,,,no recipe,0,,,missing parts,0,,,rejected by rule
+w2w2-185013,"WAN,   wide area network, as in computer networking",pūnaewele kūākea,,exact,,,58,pūnaewele ʻupena,,reference not built,58,pūnaewele ʻupena,,reference not built,58,pūnaewele ʻupena,,reference not built
+w2w2-77301,"Mist, spray, steam",uahi wai,,exact,,,31615,ʻehu ʻoe,,reference not built,31615,ʻehu ʻoe,,reference not built,31615,ʻehu ʻoe,,reference not built
+w2w2-77995,"Screen, as for windows",uea makika,,exact,,,8863,alo pākū,,reference not built,8863,alo pākū,,reference not built,8863,alo pākū,,reference not built
+w2w2-115956,"Voice of authority, person in authority; One who digresses from subject to subject; to digress",waha mana,,exact,,,0,,,missing parts,0,,,missing parts,0,,,missing parts
+w2w2-120547,Widow,wahine kāne make,,exact,,,6921,a me ana,,reference not built,6921,a me ana,,reference not built,6921,a me ana,,reference not built
+w2w2-108819,"Cataract,   steep rapids in a large river",wai kōī,,exact,,,1218,kahawai lehu,,reference not built,1218,kahawai lehu,,reference not built,1218,kahawai lehu,,reference not built
+w2w2-125664,File cabinet,waihona pepa,,no match,,,0,,,no recipe,0,,,no recipe,0,,,no recipe
+w2w2-129648,"In real estate; Assessment of market value, assessed value",waiwai koho,real estate,rejected,assessed assessment market value,,0,,,no recipe,2291,maikaʻi pono,,reference not built,0,,,rejected by rule
+w2w2-46566,A fish,"weke ʻā, wekeʻaʻā",,exact,,,90792,aʻe iʻa,,reference not built,90792,aʻe iʻa,,reference not built,90792,aʻe iʻa,,reference not built
+w2w2-125690,Gauze,welu ʻeha,,exact,,,232,hūea lole,,reference not built,232,hūea lole,,reference not built,232,hūea lole,,reference not built
+w2w2-113579,"Rounded vowel, in linguistics",woela mōkio,vowel,rejected,linguistics rounded,,0,,,no recipe,16139,kaʻawale woela,,reference not built,0,,,rejected by rule

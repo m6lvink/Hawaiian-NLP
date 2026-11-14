@@ -1,0 +1,970 @@
+[
+ {
+  "entryId": "w2w2-124037",
+  "english": "Pulmonary vein",
+  "recipe": "jugular vein",
+  "label": "related but different",
+  "note": "different vein",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129904",
+  "english": "Social skills",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129881",
+  "english": "Employment opportunities",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-11673",
+  "english": "Light of early dawn, sunset glow",
+  "recipe": "speed of light",
+  "label": "related but different",
+  "note": "light of dawn, not how fast light travels",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129730",
+  "english": "To echolocate,   the process whereby the distance and direction of objects is determined by the reception of the reflection of some type of wavelength",
+  "recipe": "determined",
+  "label": "related but different",
+  "note": "word from the explanation, not echolocation",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185350",
+  "english": "Rarefied air, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "science is just the subject area",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185357",
+  "english": "Intergalactic medium",
+  "recipe": "medium rare",
+  "label": "unrelated",
+  "note": "cooking term, nothing to do with galaxies",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124111",
+  "english": "To give and go, in basketball",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-85890",
+  "english": "Review Lesson",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129837",
+  "english": "in geology; Dip-slip fault",
+  "recipe": "dip",
+  "label": "related but different",
+  "note": "dip alone is not a dip-slip fault",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-110305",
+  "english": "A work made for hire, such as a story or work of art to which the writer or artist relinquishes all personal rights",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124069",
+  "english": "Frozen yogurt",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-69532",
+  "english": "Zip code",
+  "recipe": "code",
+  "label": "related but different",
+  "note": "any code, not a zip code",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-79472",
+  "english": "Mental math",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-3818",
+  "english": "/  Interim or maintenance release, as of a computer program",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "the program itself, not a release of it",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185468",
+  "english": "Gaseous planet,   a planet primarily composed of gaseous matter",
+  "recipe": "dark matter",
+  "label": "related but different",
+  "note": "both astronomy but different things",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-31196",
+  "english": "Subsummary, as in a computer program",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "program is the context, not the subsummary",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-31197",
+  "english": "Subfield, as in a computer program",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "subfield is part of a program, not the program",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129408",
+  "english": "Podcast,   audio or audio visual programming primarily for dissemination over the internet",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "time phrase, unrelated",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-117010",
+  "english": "Water gourd shaped like an hourglass",
+  "recipe": "water chestnut",
+  "label": "unrelated",
+  "note": "water chestnut is not a gourd",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-108493",
+  "english": "Biofilter for a fish tank, in aquaculture",
+  "recipe": "aquaculture",
+  "label": "related but different",
+  "note": "aquaculture is where the filter is used",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129442",
+  "english": "In computing; Advanced search",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-117230",
+  "english": "A variety of humuhumu fish",
+  "recipe": "fish",
+  "label": "related but different",
+  "note": "any fish, not this variety",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185329",
+  "english": "High school credit",
+  "recipe": "credit",
+  "label": "related but different",
+  "note": "any credit, not school credit",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-125724",
+  "english": "Field goal, in football",
+  "recipe": "football",
+  "label": "related but different",
+  "note": "the sport, not the field goal",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-125793",
+  "english": "Quadrat,   a rectangular plot used for ecological or population studies",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "time phrase, unrelated",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-125733",
+  "english": "Tenth strip, in math",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-184887",
+  "english": "Kingdom Protista, in science",
+  "recipe": "science",
+  "label": "related but different",
+  "note": "science is just the subject area",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-90459",
+  "english": "Grade point average",
+  "recipe": "dew point",
+  "label": "unrelated",
+  "note": "dew point is a weather measurement",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-119055",
+  "english": "The currant tomato  , resembling the common table tomato but with small round red fruits only about 1.3 cm in diameter",
+  "recipe": "diameter",
+  "label": "related but different",
+  "note": "diameter is only mentioned in the description",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-119255",
+  "english": "Name for black bass, introduced in 1901",
+  "recipe": "supermassive black hole",
+  "label": "unrelated",
+  "note": "black hole, not black bass",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-109604",
+  "english": "To cut the hair leaving a strip down the middle",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "time phrase, unrelated",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-125893",
+  "english": "Broiler oven",
+  "recipe": "microwave oven",
+  "label": "related but different",
+  "note": "different kind of oven",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-130281",
+  "english": "Online application system",
+  "recipe": "endocrine system",
+  "label": "unrelated",
+  "note": "body system, not an online system",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185271",
+  "english": "Bulge, as in a spiral galaxy",
+  "recipe": "spiral galaxy",
+  "label": "related but different",
+  "note": "the whole galaxy, not its bulge",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-9135",
+  "english": "Wedge-tailed shearwater or moaning bird",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-112595",
+  "english": "A child whose sire was a chief and whose mother a commoner",
+  "recipe": "commoner",
+  "label": "related but different",
+  "note": "commoner is the mother, not the child",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129878",
+  "english": "Solar power battery, solar energy cell, photovoltaic cell",
+  "recipe": "cell phone",
+  "label": "related but different",
+  "note": "different sense of cell",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-27369",
+  "english": "A variety of cantaloupe",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185369",
+  "english": "Seed coat",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124339",
+  "english": "Two vertical lines written to the left of lines of print to indicate that the left margin should be justified, in proofreading",
+  "recipe": "print",
+  "label": "related but different",
+  "note": "print is the medium, not the marks",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124342",
+  "english": "Horizontal lines written above and below a word or words to indicate that they should be written or printed straight, in proofreading",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124345",
+  "english": "A circle around a word or words with an arrow going from the words to the place where they are to be moved, in proofreading",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-117129",
+  "english": "Bracket combining two items, as male and female voices in music; tenor clef; plus sign in arithmetic",
+  "recipe": "clef",
+  "label": "related but different",
+  "note": "clef is broader and misses the bracket",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-117085",
+  "english": "Horse-drawn trolley car",
+  "recipe": "horse",
+  "label": "related but different",
+  "note": "the horse, not the trolley",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124704",
+  "english": "Solar constant",
+  "recipe": "constant",
+  "label": "related but different",
+  "note": "any constant, not the solar constant",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129981",
+  "english": "in printing; Monochrome color",
+  "recipe": "printing",
+  "label": "related but different",
+  "note": "printing is the context, not the color",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-130043",
+  "english": "Grant funds",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-59577",
+  "english": "Caladium  , a tropical American herb, an aroid grown in gardens for the many color forms of its heart-shaped leaves",
+  "recipe": "for the time being",
+  "label": "unrelated",
+  "note": "time phrase, unrelated",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124322",
+  "english": "Towel rack",
+  "recipe": "dish towel",
+  "label": "related but different",
+  "note": "the towel, not the rack",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-64048",
+  "english": "Kerosene stove",
+  "recipe": "kerosene",
+  "label": "related but different",
+  "note": "the fuel, not the stove",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-129634",
+  "english": "As a degree at a community college; Associate degree",
+  "recipe": "college",
+  "label": "related but different",
+  "note": "the college, not the degree",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124744",
+  "english": "/  Person-to-person call; to make such a call",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-114231",
+  "english": "Crossbar or beam used to close a door or gate",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-114797",
+  "english": "Altitude of a triangle",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185047",
+  "english": "Optical astronomy",
+  "recipe": "radio astronomy",
+  "label": "related but different",
+  "note": "different branch of astronomy",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-112313",
+  "english": "Lead pass, in basketball; to throw such a pass",
+  "recipe": "pass",
+  "label": "related but different",
+  "note": "any pass, not a lead pass",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185092",
+  "english": "Stony-iron meteorite",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-102353",
+  "english": "Two loosestrifes  , small native shrubs with purplish flowers, the branches densely covered with narrow, pointed leaves; L",
+  "recipe": "leaves",
+  "label": "related but different",
+  "note": "leaves are a part, not the shrub",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-91057",
+  "english": "Exception to a rule",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124847",
+  "english": "Plea bargain, as in the negotiation of an agreement between a prosecutor and a defendant",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-112082",
+  "english": "A brownish substance, sometimes noticed under trees in the shape of paste squeezed from a tube; if the substance contains red, it is believed to be the excreta of the ghost of a dying person, and a sign that someone is dying",
+  "recipe": "red",
+  "label": "related but different",
+  "note": "red is a color in the description",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-8605",
+  "english": "Eggs deposited by flies, as in meat",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185120",
+  "english": "Silent auction",
+  "recipe": "auction",
+  "label": "related but different",
+  "note": "any auction, not a silent one",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-116197",
+  "english": "Legendary name for trembling leaves of the first taro, said to have been born of a woman",
+  "recipe": "to",
+  "label": "unrelated",
+  "note": "\"to\" is not a thing",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-73229",
+  "english": "Grass linen",
+  "recipe": "grass",
+  "label": "related but different",
+  "note": "the plant, not the cloth",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-99389",
+  "english": "Deluxe room, as in a hotel",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118578",
+  "english": "Executive officer",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118597",
+  "english": "Postmaster",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-129830",
+  "english": "Organic farming",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-72842",
+  "english": "Waning of the moon",
+  "recipe": "full moon",
+  "label": "related but different",
+  "note": "full moon is a phase, waning is the change",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-107488",
+  "english": "An ancient Hawaiian variety of banana",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-5394",
+  "english": "The fruit is yellow, edible only when cooked",
+  "recipe": "edible",
+  "label": "related but different",
+  "note": "edible is a property, not the fruit",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-5413",
+  "english": "An ancient Hawaiian variety of banana",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-5456",
+  "english": "A variety of maile   with small, rounded leaves",
+  "recipe": "leaves",
+  "label": "related but different",
+  "note": "leaves are a part, not the maile variety",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-87230",
+  "english": "A variety of maile",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-2358",
+  "english": "Brazen look; horse eye of a whitish color, but with good vision",
+  "recipe": "brazen",
+  "label": "related but different",
+  "note": "brazen describes the look, and misses the horse eye sense",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-2316",
+  "english": "Hailstone",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-107691",
+  "english": "Military police",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-107692",
+  "english": "Traffic policeman",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-2423",
+  "english": "Cold wind",
+  "recipe": "solar wind",
+  "label": "related but different",
+  "note": "solar wind is not a cold wind",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-115244",
+  "english": "Honeycreeper, general term",
+  "recipe": "general election",
+  "label": "unrelated",
+  "note": "election, not a bird",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-83929",
+  "english": "A kind of crab grass  , used medicinally",
+  "recipe": "grass",
+  "label": "related but different",
+  "note": "any grass, not this crab grass",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185150",
+  "english": "Planetesimals, in astronomy",
+  "recipe": "radio astronomy",
+  "label": "related but different",
+  "note": "a field of study, not the objects",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-124427",
+  "english": "Cum laude, with distinction, with honors, as in academics",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-124429",
+  "english": "Summa cum laude, with highest honors, as in academics",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118722",
+  "english": "Alphabet song, as one repeating the vowels",
+  "recipe": "love song",
+  "label": "related but different",
+  "note": "different kind of song",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-191276",
+  "english": "Dehumidifier",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-118830",
+  "english": "Fiery flying dragon, as in European fairy tales",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-105967",
+  "english": "A small native tree   with red leaf stems; when bruised its leaves have a lemony odor; found on several islands; P; h; var",
+  "recipe": "leaves",
+  "label": "related but different",
+  "note": "leaves are a part, not the tree",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-48176",
+  "english": "Graduate level, as of a student in a university who has already achieved an undergraduate degree",
+  "recipe": "student",
+  "label": "related but different",
+  "note": "any student, graduate level is lost",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-48173",
+  "english": "Contest in urinating by small boys",
+  "recipe": "small",
+  "label": "related but different",
+  "note": "small describes the boys",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-116302",
+  "english": "Hornet   and other Hymenoptera",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-3115",
+  "english": "Chicken-wire fence",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-185197",
+  "english": "Gravitational radiation",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-111225",
+  "english": "Flexed-arm hang",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125302",
+  "english": "Flatbed trailer",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-125322",
+  "english": "Popover",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-70778",
+  "english": "Bill of lading",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-70883",
+  "english": "Celestial map",
+  "recipe": "map",
+  "label": "related but different",
+  "note": "any map, not a celestial one",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-70812",
+  "english": "A native fern  , 10 to 30 cm high, with narrow, pinnate fronds",
+  "recipe": "narrow",
+  "label": "related but different",
+  "note": "narrow describes the fronds",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-105782",
+  "english": "Cat's-eye",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-119577",
+  "english": "Emphatic pronoun",
+  "recipe": "pronoun",
+  "label": "related but different",
+  "note": "any pronoun, not the emphatic kind",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-185214",
+  "english": "Outreach program",
+  "recipe": "program",
+  "label": "related but different",
+  "note": "any program, not an outreach one",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-119713",
+  "english": "Tapa colored with an infusion made of koa bark",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-119751",
+  "english": "Crepe paper, as used in lei making",
+  "recipe": "paper",
+  "label": "related but different",
+  "note": "any paper, not crepe paper",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-94314",
+  "english": "Solar prominences,   puffs of gas which gently drift above the surface of the sun",
+  "recipe": "gas",
+  "label": "related but different",
+  "note": "gas is what it is made of",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-65138",
+  "english": "A variety of eel",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-65154",
+  "english": "A variety of eel",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-26061",
+  "english": "Rupture, hernia",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-99285",
+  "english": "A caret sign of omission; A new mesh added in the enlargement of a net",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-56187",
+  "english": "Sore throat with swelling on sides of the neck; throat cancer",
+  "recipe": "speed of light",
+  "label": "unrelated",
+  "note": "unrelated, only shares \"of\"",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-74986",
+  "english": "Cardiac arrhythmia",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-120185",
+  "english": "Suit of armor, coat of mail, habergeon",
+  "recipe": "space suit",
+  "label": "related but different",
+  "note": "different kind of suit",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-70640",
+  "english": "A land shell",
+  "recipe": "shell",
+  "label": "related but different",
+  "note": "any shell, not a land shell",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-126042",
+  "english": "Used as an adhesive; Silicone",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-94959",
+  "english": "A period of constant rain",
+  "recipe": "constant",
+  "label": "related but different",
+  "note": "constant describes the rain",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-105440",
+  "english": "Adobe block",
+  "recipe": "adobe",
+  "label": "uncertain",
+  "note": "adobe could mean the material or a block, cannot tell",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-77530",
+  "english": "A gray crayfish",
+  "recipe": "gray",
+  "label": "related but different",
+  "note": "gray is the color, not the crayfish",
+  "checked": true
+ },
+ {
+  "entryId": "w2w2-78032",
+  "english": "Fast break, as in basketball",
+  "recipe": null,
+  "label": "no match",
+  "note": "",
+  "checked": false
+ },
+ {
+  "entryId": "w2w2-66551",
+  "english": "Endowment fund",
+  "recipe": "fund",
+  "label": "related but different",
+  "note": "any fund, endowment is lost",
+  "checked": true
+ }
+]

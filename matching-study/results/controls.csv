@@ -1,0 +1,13 @@
+english,recipe,label,note,rule
+a water bird,water bird,equivalent,article only,kept
+the honey bee,honey bee,equivalent,article only,kept
+fire-drill,fire drill,equivalent,hyphen or space,kept
+bird of prey,the bird of prey,equivalent,article only,kept
+automobile,car,equivalent,synonyms,rejected
+physician,doctor,equivalent,synonyms,rejected
+purchase,buy,equivalent,synonyms,rejected
+golf cart,shopping cart,related but different,different carts,rejected
+endowment fund,fund,related but different,endowment is lost,rejected
+without sugar,sugar,related but different,negation is lost,rejected
+dog bites man,man bites dog,related but different,"same words, order reversed",rejected
+room 2,room 3,related but different,different room,rejected

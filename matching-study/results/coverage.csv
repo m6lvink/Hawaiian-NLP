@@ -1,0 +1,4 @@
+lookup,entries,withCandidates,top1,top5,top10,referenceAnywhereInPool,noRecipe,missingHawaiianParts,rejectedByRule
+exact,226,76,0,0,1,1,126,24,0
+similar,226,136,0,0,1,1,39,51,0
+strict,226,76,0,0,1,1,39,24,87
