@@ -4,17 +4,13 @@ This folder runs the saved recipe and neural models and scores their outputs. It
 
 ## Run
 
-With Python 3.12, from this folder:
+Run `uv sync` once at the top of the repo (it installs torch), then from this folder:
 
 ```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python predict.py 'Honey bee'
-.venv/bin/python predict.py 'Chronic or recurring disease or sickness' --seed 43
-.venv/bin/python evaluate.py
+uv run python predict.py 'Honey bee'
+uv run python predict.py 'Chronic or recurring disease or sickness' --seed 43
+uv run python evaluate.py
 ```
-
-On Windows -->  `.venv\Scripts\python.exe` instead of `.venv/bin/python`. 
 Prediction and scoring run offline after setup. The default model seed is 17; seeds 29 and 43 are also included. `evaluate.py` scores saved predictions and writes `metrics.json`; it does not rerun all model predictions.
 
 ## Files
@@ -30,13 +26,12 @@ Prediction and scoring run offline after setup. The default model seed is 17; se
 - `predictions.json`: saved outputs from both recipe conditions and all three neural runs, including full recipe candidate pools.
 - `metrics.json`: measured results.
 - `neural_17.pt`, `neural_29.pt`, `neural_43.pt`: saved neural models.
-- `requirements.txt`: Python dependency.
 
 To collect the dictionary pages again:
 
 ```sh
-python3 pipeline.py download
-python3 pipeline.py parse
+uv run python pipeline.py download
+uv run python pipeline.py parse
 ```
 
 ## Results

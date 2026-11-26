@@ -30,10 +30,10 @@ Good matches do exist but are rare. In 150 randomly ordered training matches the
 ## Run
 
 ```sh
-python run.py
+uv run python run.py
 ```
 
-Python 3.12, no packages. Takes about 20 seconds and rewrites `results/`.
+From this folder, after `uv sync` at the top of the repo. Only the standard library is used. Takes about 20 seconds and rewrites `results/`.
 
 ## Limits
 

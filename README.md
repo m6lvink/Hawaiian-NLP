@@ -20,7 +20,8 @@ Committee (Kōmike Huaʻōlelo) as a SCIPE CI-REO research project at UH Hilo.
 
 ## Setup
 
-Python 3.12 and [uv](https://docs.astral.sh/uv/).
+Python 3.12 and [uv](https://docs.astral.sh/uv/). One `uv sync` sets up the toolkit, `Research/` and
+`matching-study/` (torch included).
 
 ```
 uv sync
@@ -53,6 +54,7 @@ src/reo/
   search/                  exists lookup, gloss matching
   generate/                one module per guideline, plus rank.py
   cli.py                   reo build | exists | gloss | generate
+Research/                  October recipe vs neural comparison (see its README)
 matching-study/            recipe matching experiment (see its README)
 ```
 
