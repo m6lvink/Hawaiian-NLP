@@ -2,14 +2,21 @@
 name = "reo"
 version = "0.1.0"
 description = "Hawaiian lexicon and neologism toolkit for the Hawaiian Lexicon Committee"
+readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "pydantic>=2.7",
     "typer>=0.12",
+    "torch==2.14.1",
 ]
 
 [project.scripts]
 reo = "reo.cli:app"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.6",
+]
 
 [build-system]
 requires = ["hatchling"]
@@ -23,5 +30,5 @@ line-length = 100
 target-version = "py312"
 
 [tool.ruff.lint]
-select = ["E", "F", "I", "B", "UP"]
+select = ["E", "F", "I", "B", "UP", "N"]
 ignore = ["B008"]
