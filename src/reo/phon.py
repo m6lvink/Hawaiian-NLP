@@ -24,7 +24,7 @@ def _tokens(text: str) -> list[str]:
     return [t for t in word.split(" ") if t]
 
 
-def _cleanSeparators(text: str) -> bool:
+def _clean_separators(text: str) -> bool:
     # Strict mode rejects leading, trailing, or doubled separators
     s = normalize(text, lower=True)
     if not s or s[0] in WORD_SEPARATORS or s[-1] in WORD_SEPARATORS:
@@ -34,15 +34,15 @@ def _cleanSeparators(text: str) -> bool:
     )
 
 
-def isValidHawaiian(text: str, allowNiihau: bool = False, strict: bool = False) -> bool:
+def is_valid_hawaiian(text: str, allow_niihau: bool = False, strict: bool = False) -> bool:
     tokens = _tokens(text)
-    if not tokens or (strict and not _cleanSeparators(text)):
+    if not tokens or (strict and not _clean_separators(text)):
         return False
-    consonants = EXTENDED_CONSONANTS if allowNiihau else CONSONANTS
-    return all(_isValidWord(t, consonants) for t in tokens)
+    consonants = EXTENDED_CONSONANTS if allow_niihau else CONSONANTS
+    return all(_is_valid_word(t, consonants) for t in tokens)
 
 
-def _isValidWord(word: str, consonants: frozenset[str] = CONSONANTS) -> bool:
+def _is_valid_word(word: str, consonants: frozenset[str] = CONSONANTS) -> bool:
     if any(ch not in consonants | VOWELS for ch in word):
         return False
     if word[-1] in consonants:
@@ -53,18 +53,18 @@ def _isValidWord(word: str, consonants: frozenset[str] = CONSONANTS) -> bool:
     return True
 
 
-def syllabify(text: str, allowNiihau: bool = False) -> list[str]:
+def syllabify(text: str, allow_niihau: bool = False) -> list[str]:
     # returns syllables across the whole string; hyphens/spaces reset onset
-    consonants = EXTENDED_CONSONANTS if allowNiihau else CONSONANTS
+    consonants = EXTENDED_CONSONANTS if allow_niihau else CONSONANTS
     out: list[str] = []
     for token in _tokens(text):
-        if not _isValidWord(token, consonants):
+        if not _is_valid_word(token, consonants):
             raise ValueError(f"not a valid Hawaiian word: {token}")
-        out.extend(_syllabifyWord(token, consonants))
+        out.extend(_syllabify_word(token, consonants))
     return out
 
 
-def _syllabifyWord(word: str, consonants: frozenset[str]) -> list[str]:
+def _syllabify_word(word: str, consonants: frozenset[str]) -> list[str]:
     # greedy on spelling: a listed diphthong is always merged, even across a morpheme seam
     # (ho-'ou-lu for ho'o+ulu); resolving that needs morphology or lexicon IPA
     syllables: list[str] = []
@@ -83,9 +83,9 @@ def _syllabifyWord(word: str, consonants: frozenset[str]) -> list[str]:
     return syllables
 
 
-def moraCount(text: str, allowNiihau: bool = False) -> int:
+def mora_count(text: str, allow_niihau: bool = False) -> int:
     total = 0
-    for syl in syllabify(text, allowNiihau):
+    for syl in syllabify(text, allow_niihau):
         nucleus = syl[1:] if syl[0] not in VOWELS else syl
         total += 2 if (len(nucleus) == 2 or nucleus in LONG_VOWELS) else 1
     return total

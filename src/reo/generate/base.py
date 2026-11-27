@@ -1,6 +1,6 @@
 from dataclasses import dataclass, field, replace
 
-from reo.phon import isValidHawaiian, moraCount, syllabify
+from reo.phon import is_valid_hawaiian, mora_count, syllabify
 
 GUIDELINE_NAMES = {
     1: "minor spelling change",
@@ -30,37 +30,37 @@ class Candidate:
     @property
     def valid(self) -> bool:
         # must be well-formed and at least two moras
-        if not isValidHawaiian(self.form, allowNiihau=self.niihau, strict=True):
+        if not is_valid_hawaiian(self.form, allow_niihau=self.niihau, strict=True):
             return False
-        return moraCount(self.form, allowNiihau=self.niihau) >= MIN_MORAS
+        return mora_count(self.form, allow_niihau=self.niihau) >= MIN_MORAS
 
     @property
-    def syllableCount(self) -> int:
-        return len(syllabify(self.form, allowNiihau=self.niihau)) if self.valid else 0
+    def syllable_count(self) -> int:
+        return len(syllabify(self.form, allow_niihau=self.niihau)) if self.valid else 0
 
     @property
-    def guidelineName(self) -> str:
+    def guideline_name(self) -> str:
         return GUIDELINE_NAMES.get(self.guideline, "unknown")
 
-    def withScores(self, scores: dict[str, float]) -> "Candidate":
+    def with_scores(self, scores: dict[str, float]) -> "Candidate":
         return replace(self, scores={**self.scores, **scores})
 
 
 def dedupe(candidates: list[Candidate]) -> list[Candidate]:
     # same form built more than once --> keep the first, note the others
-    byForm: dict[str, Candidate] = {}
+    by_form: dict[str, Candidate] = {}
     for c in candidates:
-        if c.form not in byForm:
-            byForm[c.form] = c
-        elif c.rationale and c.rationale not in byForm[c.form].rationale:
-            first = byForm[c.form]
+        if c.form not in by_form:
+            by_form[c.form] = c
+        elif c.rationale and c.rationale not in by_form[c.form].rationale:
+            first = by_form[c.form]
             extra = first.rationale.count("; also ")
             merged = (
                 first.rationale if extra >= MAX_MERGED else f"{first.rationale}; also {c.rationale}"
             )
-            byForm[c.form] = replace(
+            by_form[c.form] = replace(
                 first,
                 rationale=merged,
                 scores={**c.scores, **first.scores, "routes": float(extra + 2)},
             )
-    return list(byForm.values())
+    return list(by_form.values())

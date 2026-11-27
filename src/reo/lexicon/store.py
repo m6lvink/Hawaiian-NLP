@@ -42,35 +42,35 @@ CREATE INDEX IF NOT EXISTS idx_freq_wordTs ON freq(wordTs);
 """
 
 
-_ftsToken = re.compile(r"[^\w\sʻāēīōūĀĒĪŌŪ]", re.UNICODE)
+_fts_token = re.compile(r"[^\w\sʻāēīōūĀĒĪŌŪ]", re.UNICODE)
 
 
-def ftsQuery(text: str) -> str:
+def fts_query(text: str) -> str:
     # user text --> FTS5 query (each word quoted, punctuation dropped)
-    tokens = _ftsToken.sub(" ", text).split()
+    tokens = _fts_token.sub(" ", text).split()
     return " ".join('"' + t.replace('"', '""') + '"' for t in tokens)
 
 
-def connect(dbPath: Path | str, mustExist: bool = False) -> sqlite3.Connection:
+def connect(db_path: Path | str, must_exist: bool = False) -> sqlite3.Connection:
     # mustExist opens read-only and fails on a missing or empty lexicon
-    path = Path(dbPath)
-    if mustExist:
-        if not path.exists() or not _hasEntries(path):
+    path = Path(db_path)
+    if must_exist:
+        if not path.exists() or not _has_entries(path):
             raise FileNotFoundError(
                 f"lexicon database not found or empty: {path} (run `reo build` first)"
             )
         conn = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
         conn.row_factory = sqlite3.Row
         return conn
-    if str(dbPath) != ":memory:":
+    if str(db_path) != ":memory:":
         path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(dbPath)
+    conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
     return conn
 
 
-def insertEntries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
+def insert_entries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
     for e in entries:
         cur = conn.execute(
             "INSERT INTO entries (headword, headwordKey, headwordTs, syllables, pos, posClass,"
@@ -79,35 +79,35 @@ def insertEntries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
             (
                 e.headword,
                 e.headword.lower(),
-                e.headwordTs,
+                e.headword_ts,
                 json.dumps(e.syllables, ensure_ascii=False),
                 e.pos,
-                e.posClass,
+                e.pos_class,
                 e.source,
                 e.year,
                 e.etymology,
                 e.derivation,
                 json.dumps(e.tags, ensure_ascii=False),
                 e.stratum,
-                e.sourceId,
+                e.source_id,
             ),
         )
-        entryId = cur.lastrowid
+        entry_id = cur.lastrowid
         for s in e.senses:
             conn.execute(
                 "INSERT INTO senses (entryId, gloss, tags, examples) VALUES (?,?,?,?)",
                 (
-                    entryId,
+                    entry_id,
                     s.gloss,
                     json.dumps(s.tags, ensure_ascii=False),
                     json.dumps(s.examples, ensure_ascii=False),
                 ),
             )
-            conn.execute("INSERT INTO glossFts (gloss, entryId) VALUES (?,?)", (s.gloss, entryId))
+            conn.execute("INSERT INTO glossFts (gloss, entryId) VALUES (?,?)", (s.gloss, entry_id))
     conn.commit()
 
 
-def insertFreq(conn: sqlite3.Connection, rows: list[tuple[str, str, int]], source: str) -> None:
+def insert_freq(conn: sqlite3.Connection, rows: list[tuple[str, str, int]], source: str) -> None:
     conn.executemany(
         "INSERT INTO freq (word, wordTs, count, source) VALUES (?,?,?,?)",
         [(w, ts, c, source) for w, ts, c in rows],
@@ -115,7 +115,7 @@ def insertFreq(conn: sqlite3.Connection, rows: list[tuple[str, str, int]], sourc
     conn.commit()
 
 
-def _hasEntries(path: Path) -> bool:
+def _has_entries(path: Path) -> bool:
     try:
         probe = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
         row = probe.execute(
@@ -128,17 +128,17 @@ def _hasEntries(path: Path) -> bool:
         return False
 
 
-def _rowToEntry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
+def _row_to_entry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
     senses = [
         Sense(gloss=s["gloss"], tags=json.loads(s["tags"]), examples=json.loads(s["examples"]))
         for s in conn.execute("SELECT * FROM senses WHERE entryId = ?", (row["id"],))
     ]
     return Entry(
         headword=row["headword"],
-        headwordTs=row["headwordTs"],
+        headword_ts=row["headwordTs"],
         syllables=json.loads(row["syllables"]),
         pos=row["pos"],
-        posClass=row["posClass"],
+        pos_class=row["posClass"],
         senses=senses,
         source=row["source"],
         year=row["year"],
@@ -146,29 +146,29 @@ def _rowToEntry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
         derivation=row["derivation"],
         tags=json.loads(row["tags"]),
         stratum=row["stratum"],
-        sourceId=row["sourceId"],
+        source_id=row["sourceId"],
     )
 
 
-def findByHeadword(conn: sqlite3.Connection, headword: str) -> list[Entry]:
+def find_by_headword(conn: sqlite3.Connection, headword: str) -> list[Entry]:
     # case-insensitive so proper nouns (i'oa) match a lowercased query
     rows = conn.execute(
         "SELECT * FROM entries WHERE headwordKey = ?", (headword.lower(),)
     ).fetchall()
-    return [_rowToEntry(conn, r) for r in rows]
+    return [_row_to_entry(conn, r) for r in rows]
 
 
-def findByTs(conn: sqlite3.Connection, headwordTs: str) -> list[Entry]:
-    rows = conn.execute("SELECT * FROM entries WHERE headwordTs = ?", (headwordTs,)).fetchall()
-    return [_rowToEntry(conn, r) for r in rows]
+def find_by_ts(conn: sqlite3.Connection, headword_ts: str) -> list[Entry]:
+    rows = conn.execute("SELECT * FROM entries WHERE headwordTs = ?", (headword_ts,)).fetchall()
+    return [_row_to_entry(conn, r) for r in rows]
 
 
-def allHeadwordsTs(conn: sqlite3.Connection) -> list[str]:
+def all_headwords_ts(conn: sqlite3.Connection) -> list[str]:
     return [r[0] for r in conn.execute("SELECT DISTINCT headwordTs FROM entries")]
 
 
-def searchGloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[Entry]:
-    match = ftsQuery(query)
+def search_gloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[Entry]:
+    match = fts_query(query)
     if not match:
         return []
     # Limit counts distinct entries (ranked by their best-matching sense)
@@ -178,15 +178,15 @@ def searchGloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[E
         " JOIN entries e ON e.id = g.entryId ORDER BY g.best",
         (match, limit),
     ).fetchall()
-    return [_rowToEntry(conn, r) for r in rows]
+    return [_row_to_entry(conn, r) for r in rows]
 
 
-def frequency(conn: sqlite3.Connection, wordTs: str) -> int:
+def frequency(conn: sqlite3.Connection, word_ts: str) -> int:
     # Sums over every modern spelling that shares this traditional spelling
-    row = conn.execute("SELECT SUM(count) FROM freq WHERE wordTs = ?", (wordTs,)).fetchone()
+    row = conn.execute("SELECT SUM(count) FROM freq WHERE wordTs = ?", (word_ts,)).fetchone()
     return int(row[0] or 0)
 
 
-def frequencyExact(conn: sqlite3.Connection, word: str) -> int:
+def frequency_exact(conn: sqlite3.Connection, word: str) -> int:
     row = conn.execute("SELECT SUM(count) FROM freq WHERE word = ?", (word,)).fetchone()
     return int(row[0] or 0)

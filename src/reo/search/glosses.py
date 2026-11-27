@@ -8,13 +8,13 @@ _paren = re.compile(r"\s*\(.*?\)")
 MAX_HEADWORDS = 4
 
 
-def headwordsForGloss(conn: sqlite3.Connection, english: str) -> list[str]:
+def headwords_for_gloss(conn: sqlite3.Connection, english: str) -> list[str]:
     # Hawaiian headwords whose sense list contains the English word as a whole gloss
     word = english.lower().strip()
     if not word:
         return []
     hits: list[str] = []
-    for entry in store.searchGloss(conn, word, limit=40):
+    for entry in store.search_gloss(conn, word, limit=40):
         if any(_matches(word, s.gloss) for s in entry.senses) and entry.headword not in hits:
             hits.append(entry.headword)
     return hits[:MAX_HEADWORDS]

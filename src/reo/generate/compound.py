@@ -20,12 +20,12 @@ TOP_PAIRS = 12
 MAX_PER_SIDE = 6
 
 
-def buildRecipes(tsvPath: Path, outPath: Path, minLangs: int = MIN_LANGS) -> int:
+def build_recipes(tsv_path: Path, out_path: Path, min_langs: int = MIN_LANGS) -> int:
     # worcomal new-all.tsv: concept, lang, word, left, leftGlosses, right, rightGlosses, method
     # support = how many languages use the same (left, right) gloss pair
     pairs: dict[str, dict[tuple[str, str], set[str]]] = defaultdict(lambda: defaultdict(set))
     langs: dict[str, set[str]] = defaultdict(set)
-    with open(tsvPath, encoding="utf-8", newline="") as f:
+    with open(tsv_path, encoding="utf-8", newline="") as f:
         for row in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
             if len(row) < 8:
                 continue
@@ -36,22 +36,22 @@ def buildRecipes(tsvPath: Path, outPath: Path, minLangs: int = MIN_LANGS) -> int
                 for rg in rights:
                     if (
                         lg != rg
-                        and not _selfReference(lg, concept)
-                        and not _selfReference(rg, concept)
+                        and not _self_reference(lg, concept)
+                        and not _self_reference(rg, concept)
                     ):
                         pairs[concept][(lg, rg)].add(lang)
             langs[concept].add(lang)
     recipes = {}
     for concept, ls in langs.items():
-        if len(ls) < minLangs or not pairs[concept]:
+        if len(ls) < min_langs or not pairs[concept]:
             continue
         top = sorted(pairs[concept].items(), key=lambda kv: -len(kv[1]))[:TOP_PAIRS]
         recipes[concept] = {
             "langs": len(ls),
             "pairs": [[lg, rg, len(ls2)] for (lg, rg), ls2 in top],
         }
-    outPath.parent.mkdir(parents=True, exist_ok=True)
-    with open(outPath, "w", encoding="utf-8") as f:
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(recipes, f, ensure_ascii=False)
     return len(recipes)
 
@@ -65,21 +65,21 @@ def _glosses(field: str) -> list[str]:
     return out
 
 
-def _selfReference(gloss: str, concept: str) -> bool:
+def _self_reference(gloss: str, concept: str) -> bool:
     # A gloss identical to the whole concept restates it (drop-left artifacts); parts of a
     # multiword concept ("ice" in "ice cream") are legitimate components and are kept
     return gloss == concept
 
 
-def loadRecipes(path: Path) -> dict:
+def load_recipes(path: Path) -> dict:
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
 
-def compoundsForConcept(
+def compounds_for_concept(
     concept: str,
     recipes: dict,
-    hawaiianFor: Callable[[str], list[str]],
+    hawaiian_for: Callable[[str], list[str]],
     top: int = TOP_PAIRS,
 ) -> list[Candidate]:
     # G6: gloss pairs seen in other languages --> Hawaiian words --> both orders
@@ -88,17 +88,17 @@ def compoundsForConcept(
     if not recipe:
         return []
     out: list[Candidate] = []
-    for lGloss, rGloss, nLangs in recipe["pairs"][:top]:
-        support = float(nLangs)
-        for a in hawaiianFor(lGloss):
-            for b in hawaiianFor(rGloss):
-                why = f"{lGloss}+{rGloss} attested together in {nLangs} languages"
+    for l_gloss, r_gloss, n_langs in recipe["pairs"][:top]:
+        support = float(n_langs)
+        for a in hawaiian_for(l_gloss):
+            for b in hawaiian_for(r_gloss):
+                why = f"{l_gloss}+{r_gloss} attested together in {n_langs} languages"
                 out.append(
                     Candidate(
                         a + b,
                         6,
                         [a, b],
-                        f"{why}: {a} ({lGloss}) + {b} ({rGloss})",
+                        f"{why}: {a} ({l_gloss}) + {b} ({r_gloss})",
                         {"support": support},
                     )
                 )
@@ -107,13 +107,13 @@ def compoundsForConcept(
                         b + a,
                         6,
                         [b, a],
-                        f"{why}: {b} ({rGloss}) + {a} ({lGloss})",
+                        f"{why}: {b} ({r_gloss}) + {a} ({l_gloss})",
                         {"support": support},
                     )
                 )
     return dedupe([c for c in out if c.valid])
 
 
-def recipeSupport(recipes: dict, concept: str) -> float:
+def recipe_support(recipes: dict, concept: str) -> float:
     r = recipes.get(concept.strip().lower())
     return math.sqrt(sum(p[2] for p in r["pairs"])) if r else 0.0

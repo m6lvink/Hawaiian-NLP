@@ -14,17 +14,17 @@ def rank(candidates: list[Candidate], conn: sqlite3.Connection | None = None) ->
     for c in dedupe([c for c in candidates if c.valid]):
         s = {
             "guideline": (11 - c.guideline) / 10,
-            "length": 1 / (1 + max(0, c.syllableCount - IDEAL_SYLLABLES)),
+            "length": 1 / (1 + max(0, c.syllable_count - IDEAL_SYLLABLES)),
             "novel": 1.0,
             "supportScore": min(1.0, c.scores.get("support", 0.0) / SUPPORT_SCALE),
             "prior": c.scores.get("prior", 1.0),
         }
         if conn is not None:
-            report = lookup(conn, c.form, nearMiss=False)
+            report = lookup(conn, c.form, near_miss=False)
             s["exists"] = 1.0 if report.exact else 0.0
-            s["collides"] = 1.0 if report.sameSpellingTs else 0.0
-            s["novel"] = 0.0 if report.exact else (0.5 if report.sameSpellingTs else 1.0)
-            s["corpus"] = float(report.corpusCount)
+            s["collides"] = 1.0 if report.same_spelling_ts else 0.0
+            s["novel"] = 0.0 if report.exact else (0.5 if report.same_spelling_ts else 1.0)
+            s["corpus"] = float(report.corpus_count)
         s["total"] = (
             WEIGHTS["guideline"] * s["guideline"]
             + WEIGHTS["length"] * s["length"]
@@ -32,6 +32,6 @@ def rank(candidates: list[Candidate], conn: sqlite3.Connection | None = None) ->
             + WEIGHTS["support"] * s["supportScore"]
             + WEIGHTS["prior"] * s["prior"]
         )
-        scored.append(c.withScores(s))
+        scored.append(c.with_scores(s))
     # Tie-break (deterministic): score, then shorter, then alphabetical
     return sorted(scored, key=lambda c: (-c.scores["total"], len(c.form), c.form))

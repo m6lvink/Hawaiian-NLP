@@ -44,7 +44,7 @@ def uncausative(word: str) -> list[str]:
     return []
 
 
-def affix(word: str, posClass: str | None = None) -> list[Candidate]:
+def affix(word: str, pos_class: str | None = None) -> list[Candidate]:
     # G4: causative, prefixes, suffixes, and combinations; 'ia stays a separate particle
     base = normalize(word, lower=True)
     out: list[Candidate] = []
@@ -52,7 +52,7 @@ def affix(word: str, posClass: str | None = None) -> list[Candidate]:
         out.append(Candidate(form, 4, ["hoʻo-", base], f"causative of {base}"))
     for p, meaning in PREFIXES.items():
         out.append(Candidate(p + base, 4, [p + "-", base], f"{p}- ({meaning}) + {base}"))
-    if posClass != "kikino":
+    if pos_class != "kikino":
         out.append(
             Candidate(f"{base} {PASSIVE}", 4, [base, PASSIVE], f"{base} + ʻia (passive particle)")
         )

@@ -12,16 +12,16 @@ class Sense(BaseModel):
     gloss: str
     tags: list[str] = Field(default_factory=list)
     stratum: str = "native"  # native | extended (Ni'ihau t/s) | other (fails phonotactics)
-    sourceId: str | None = None
+    source_id: str | None = None
     examples: list[str] = Field(default_factory=list)
 
 
 class Entry(BaseModel):
     headword: str
-    headwordTs: str
+    headword_ts: str
     syllables: list[str] = Field(default_factory=list)
     pos: str
-    posClass: str | None = None
+    pos_class: str | None = None
     senses: list[Sense] = Field(default_factory=list)
     source: str
     year: int | None = None
@@ -29,4 +29,4 @@ class Entry(BaseModel):
     derivation: str | None = None
     tags: list[str] = Field(default_factory=list)
     stratum: str = "native"  # native | extended (Ni'ihau t/s) | other (fails phonotactics)
-    sourceId: str | None = None
+    source_id: str | None = None
