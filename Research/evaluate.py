@@ -2,72 +2,72 @@ import argparse
 from collections import Counter
 from statistics import mean, pstdev
 
-from utils import normalize, offline, readJson, root, writeJson
+from utils import normalize, offline, read_json, root, write_json
 
 
-def editDistance(first, second):
+def edit_distance(first, second):
     previous = list(range(len(second) + 1))
-    for rowIndex, firstChar in enumerate(first, 1):
-        current = [rowIndex]
-        for columnIndex, secondChar in enumerate(second, 1):
+    for row_index, first_char in enumerate(first, 1):
+        current = [row_index]
+        for column_index, second_char in enumerate(second, 1):
             current.append(
                 min(
                     current[-1] + 1,
-                    previous[columnIndex] + 1,
-                    previous[columnIndex - 1] + (firstChar != secondChar),
+                    previous[column_index] + 1,
+                    previous[column_index - 1] + (first_char != second_char),
                 )
             )
         previous = current
     return previous[-1]
 
 
-def scoreRows(labels, outputs, pools=None):
-    byId = {row["entryId"]: row for row in outputs}
-    if len(byId) != len(outputs):
+def score_rows(labels, outputs, pools=None):
+    by_id = {row["entryId"]: row for row in outputs}
+    if len(by_id) != len(outputs):
         raise ValueError("Duplicate predictions")
     hits = {str(rank): 0 for rank in (1, 5, 10)}
-    covered, errors, characters, coveredErrors, coveredCharacters, oracle = 0, 0, 0, 0, 0, 0
+    covered, errors, characters, covered_errors, covered_characters, oracle = 0, 0, 0, 0, 0, 0
     failures = Counter()
     details = []
     for row in labels:
-        predictions = byId[row["entryId"]]["predictions"]
+        predictions = by_id[row["entryId"]]["predictions"]
         target = normalize(row["hawaiian"])
         forms = [normalize(item["hawaiian"]) for item in predictions]
         rank = next((index + 1 for index, word in enumerate(forms) if word == target), None)
         for cutoff in hits:
             hits[cutoff] += bool(rank and rank <= int(cutoff))
         covered += bool(forms)
-        error = editDistance(forms[0] if forms else "", target)
+        error = edit_distance(forms[0] if forms else "", target)
         errors += error
         characters += len(target)
         if forms:
-            coveredErrors += error
-            coveredCharacters += len(target)
+            covered_errors += error
+            covered_characters += len(target)
         else:
-            failures[byId[row["entryId"]].get("failureReason") or "noCandidate"] += 1
-        inPool = (
+            failures[by_id[row["entryId"]].get("failureReason") or "noCandidate"] += 1
+        in_pool = (
             any(normalize(word) == target for word in pools[row["entryId"]])
             if pools is not None
             else None
         )
-        oracle += bool(inPool)
+        oracle += bool(in_pool)
         details.append(
             dict(
                 entryId=row["entryId"],
                 target=row["hawaiian"],
                 rank=rank,
                 topCandidate=predictions[0] if predictions else None,
-                failureReason=byId[row["entryId"]].get("failureReason"),
+                failureReason=by_id[row["entryId"]].get("failureReason"),
                 status=(
                     "correct"
                     if rank
                     else "incorrect"
                     if forms
                     else "predictionFailed"
-                    if byId[row["entryId"]].get("failureReason") == "noCompletedSequence"
+                    if by_id[row["entryId"]].get("failureReason") == "noCompletedSequence"
                     else "unsupported"
                 ),
-                inCandidatePool=inPool,
+                inCandidatePool=in_pool,
                 editDistance=error,
             )
         )
@@ -81,7 +81,9 @@ def scoreRows(labels, outputs, pools=None):
         },
         coveredAccuracy={key: value / covered if covered else None for key, value in hits.items()},
         characterErrorRate=errors / characters if characters else None,
-        coveredCharacterErrorRate=coveredErrors / coveredCharacters if coveredCharacters else None,
+        coveredCharacterErrorRate=(
+            covered_errors / covered_characters if covered_characters else None
+        ),
         missingPredictionPolicy="Empty string for overall character error rate",
         failureReasons=dict(failures),
         candidateRecall=oracle / len(labels) if pools is not None and labels else None,
@@ -91,24 +93,24 @@ def scoreRows(labels, outputs, pools=None):
 
 def evaluate():
     offline()
-    labels = readJson(root / "evaluation.json")["labels"]
-    saved = readJson(root / "predictions.json")
-    expectedIds = {row["entryId"] for row in labels}
+    labels = read_json(root / "evaluation.json")["labels"]
+    saved = read_json(root / "predictions.json")
+    expected_ids = {row["entryId"] for row in labels}
     summaries, details = {}, {}
     for name in ("recipe_original", "recipe_expanded", "neural_17", "neural_29", "neural_43"):
         outputs = saved["methods"][name]
-        if {row["entryId"] for row in outputs} != expectedIds:
+        if {row["entryId"] for row in outputs} != expected_ids:
             raise ValueError(f"Prediction records differ for {name}")
         pools = (
             {row["entryId"]: row["forms"] for row in saved["candidatePools"][name]}
             if name.startswith("recipe")
             else None
         )
-        summaries[name], details[name] = scoreRows(labels, outputs, pools)
+        summaries[name], details[name] = score_rows(labels, outputs, pools)
         summaries[name]["byWordCount"] = {}
         for group in ("single", "multiple"):
             subset = [row for row in labels if (" " in row["hawaiian"]) == (group == "multiple")]
-            summaries[name]["byWordCount"][group] = scoreRows(subset, outputs, pools)[0]
+            summaries[name]["byWordCount"][group] = score_rows(subset, outputs, pools)[0]
     summaries["neuralMean"] = dict(
         overallAccuracy={
             str(rank): mean(
@@ -124,7 +126,7 @@ def evaluate():
         ),
         seedSelection="All three reported; no test-based seed selection",
     )
-    writeJson(root / "metrics.json", summaries)
+    write_json(root / "metrics.json", summaries)
     print(
         {
             key: {"covered": value.get("covered"), "hits": value.get("hits")}

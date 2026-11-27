@@ -5,8 +5,8 @@ import re
 import unicodedata
 
 import torch
-from neural import beamSearch, loadModel
-from utils import offline, readJson, root
+from neural import beam_search, load_model
+from utils import offline, read_json, root
 
 
 def norm(text):
@@ -14,7 +14,7 @@ def norm(text):
 
 
 
-def englishOptions(text):
+def english_options(text):
     text = re.sub(r"\([^)]*\)", "", text)
     text = re.sub(r"\b(?:i\.e\.|e\.g\.|cf\.)", "", text, flags=re.I)
     text = re.sub(
@@ -31,7 +31,7 @@ def englishOptions(text):
 
 
 
-def candidateForm(left, right, mechanism):
+def candidate_form(left, right, mechanism):
     method = mechanism["method"]
     if method == "concat":
         return left + right
@@ -43,29 +43,29 @@ def candidateForm(left, right, mechanism):
 
 
 
-def predictEnglish(english, recipes, mechanisms, lexicon):
-    matched = [concept for concept in englishOptions(english) if concept in recipes]
+def predict_english(english, recipes, mechanisms, lexicon):
+    matched = [concept for concept in english_options(english) if concept in recipes]
     candidates = {}
     for concept in matched:
         recipe = recipes[concept]
-        for leftMeaning, rightMeaning in itertools.product(recipe["left"], recipe["right"]):
-            support = math.sqrt(recipe["counts"][leftMeaning] * recipe["counts"][rightMeaning])
+        for left_meaning, right_meaning in itertools.product(recipe["left"], recipe["right"]):
+            support = math.sqrt(recipe["counts"][left_meaning] * recipe["counts"][right_meaning])
             for left, right in itertools.product(
-                lexicon.get(leftMeaning, []), lexicon.get(rightMeaning, [])
+                lexicon.get(left_meaning, []), lexicon.get(right_meaning, [])
             ):
-                for first, second, firstMeaning, secondMeaning in (
-                    (left, right, leftMeaning, rightMeaning),
-                    (right, left, rightMeaning, leftMeaning),
+                for first, second, first_meaning, second_meaning in (
+                    (left, right, left_meaning, right_meaning),
+                    (right, left, right_meaning, left_meaning),
                 ):
                     for mechanism in mechanisms:
-                        form = candidateForm(first, second, mechanism)
+                        form = candidate_form(first, second, mechanism)
                         if not form:
                             continue
                         score = support * mechanism["frequency"]
                         candidate = dict(
                             hawaiian=form,
                             components=[first, second],
-                            componentMeanings=[firstMeaning, secondMeaning],
+                            componentMeanings=[first_meaning, second_meaning],
                             concept=concept,
                             method=mechanism["method"],
                             middle=mechanism["middle"],
@@ -99,19 +99,21 @@ def main():
     torch.set_num_threads(4)
     print("English:", args.english)
     print("\nRecipe candidates:")
-    data = readJson(root / "model_data.json")
+    data = read_json(root / "model_data.json")
     recipes = data["recipes"]
     mechanisms = data["mechanisms"]
     lexicon = data["expandedLexicon"]
-    output, _ = predictEnglish(args.english, recipes, mechanisms, lexicon)
+    output, _ = predict_english(args.english, recipes, mechanisms, lexicon)
     for index, item in enumerate(output["predictions"], 1):
         print(f"{index}. {item['hawaiian']} ({' + '.join(item['componentMeanings'])})")
     if not output["predictions"]:
         print(output["failureReason"])
-    model, checkpoint = loadModel(root / f"neural_{args.seed}.pt", "cpu")
+    model, checkpoint = load_model(root / f"neural_{args.seed}.pt", "cpu")
     print(f"\nNeural candidates (seed {args.seed}):")
     for index, item in enumerate(
-        beamSearch(model, args.english, checkpoint["inputVocab"], checkpoint["outputVocab"], "cpu"),
+        beam_search(
+            model, args.english, checkpoint["inputVocab"], checkpoint["outputVocab"], "cpu"
+        ),
         1,
     ):
         print(f"{index}. {item['hawaiian']}")

@@ -6,11 +6,11 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 
 
-def readJson(path):
+def read_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def writeJson(path, value):
+def write_json(path, value):
     Path(path).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
@@ -18,10 +18,10 @@ def normalize(text):
     return " ".join(unicodedata.normalize("NFC", text).casefold().split())
 
 
-def rejectNetwork(*args, **kwargs):
+def reject_network(*args, **kwargs):
     raise RuntimeError("This command runs offline")
 
 
 def offline():
-    socket.create_connection = rejectNetwork
-    socket.socket.connect = rejectNetwork
+    socket.create_connection = reject_network
+    socket.socket.connect = reject_network

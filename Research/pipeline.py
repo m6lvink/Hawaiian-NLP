@@ -10,11 +10,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-experimentRoot = Path(__file__).resolve().parent
-baseUrl = "https://wehe.hilo.hawaii.edu/"
+experiment_root = Path(__file__).resolve().parent
+base_url = "https://wehe.hilo.hawaii.edu/"
 
 
-def writeJson(path, obj):
+def write_json(path, obj):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix(path.suffix + ".tmp")
@@ -109,7 +109,7 @@ def pagination(html):
     return max(pages)
 
 
-def validatePage(html, page, expected=None):
+def validate_page(html, page, expected=None):
     total = pagination(html)
     current = {
         int(n.attrs["value"])
@@ -120,12 +120,12 @@ def validatePage(html, page, expected=None):
         raise ValueError(f"Expected page {page}, received {sorted(current)}")
     if expected is not None and total != expected:
         raise ValueError("Pagination changed during collection")
-    if not parsePage(html, page):
+    if not parse_page(html, page):
         raise ValueError("Page has no dictionary entries")
     return total
 
 
-def sectionClasses(node):
+def section_classes(node):
     classes = set()
     while node is not None:
         classes.update(node.attrs.get("class", "").split())
@@ -133,7 +133,7 @@ def sectionClasses(node):
     return classes
 
 
-def englishText(node):
+def english_text(node):
     if isinstance(node, str):
         return node
     classes = node.attrs.get("class", "").split()
@@ -141,13 +141,13 @@ def englishText(node):
         return ""
     if node.tag in {"em", "i"} and re.fullmatch(r"\s*literally\s*[,.:]?\s*", node.text(), re.I):
         return " LITERAL_BOUNDARY "
-    text = "".join(englishText(c) for c in node.children)
+    text = "".join(english_text(c) for c in node.children)
     if node.tag in {"p", "li", "div"}:
         text = re.split(r"LITERAL_BOUNDARY|\bliterally\b", text, flags=re.I)[0]
     return text
 
 
-def parsePage(html, page):
+def parse_page(html, page):
     root = DOM(html).root
     rows = []
     for article in root.find("article", "w2w2"):
@@ -159,14 +159,14 @@ def parsePage(html, page):
         definition = definitions[0] if definitions else Node()
         original = definition.text().strip()
         
-        literalNodes = [
+        literal_nodes = [
             n
             for tag in ("em", "i")
             for n in definition.find(tag)
             if re.fullmatch(r"\s*literally\s*[,.:]?\s*", n.text(), re.I)
         ]
-        literals, headwordLiterals, literalContexts = [], [], []
-        for node in literalNodes:
+        literals, headword_literals, literal_contexts = [], [], []
+        for node in literal_nodes:
             parent = node.parent
             while parent.parent and parent.tag not in {"p", "li", "div"}:
                 parent = parent.parent
@@ -177,15 +177,15 @@ def parsePage(html, page):
                 literals.append(value)
                 context = (
                     "example_or_related"
-                    if any(c.startswith("defs-") for c in sectionClasses(node))
+                    if any(c.startswith("defs-") for c in section_classes(node))
                     else "headword"
                 )
-                literalContexts.append(dict(text=value, context=context))
+                literal_contexts.append(dict(text=value, context=context))
                 if context == "headword":
-                    headwordLiterals.append(value)
+                    headword_literals.append(value)
         literals = list(dict.fromkeys(literals))
-        english = clean(englishText(definition))
-        if literals and not headwordLiterals:
+        english = clean(english_text(definition))
+        if literals and not headword_literals:
             flags.append("literal_only_in_example_or_related")
         if not literals:
             flags.append(
@@ -222,13 +222,13 @@ def parsePage(html, page):
                 direction=direction,
                 hawaiian=hawaiian,
                 english=english,
-                headword_literals=list(dict.fromkeys(headwordLiterals)),
-                literal_contexts=literalContexts,
+                headword_literals=list(dict.fromkeys(headword_literals)),
+                literal_contexts=literal_contexts,
                 literally=literals,
                 dictionary=dictionary,
                 source_url=links[0].attrs.get("href")
                 if links
-                else f"{baseUrl}?q=literally&ds=1&page={page}",
+                else f"{base_url}?q=literally&ds=1&page={page}",
                 pages=[page],
                 original_definition=original,
                 flags=flags,
@@ -237,39 +237,39 @@ def parsePage(html, page):
     return rows
 
 
-def download(root=experimentRoot, interval=2, attempts=3, fetch=None, sleep=time.sleep):
+def download(root=experiment_root, interval=2, attempts=3, fetch=None, sleep=time.sleep):
     root = Path(root)
     cache = root / "cache"
     cache.mkdir(parents=True, exist_ok=True)
-    manifestPath = root / "manifest.json"
-    manifest = json.loads(manifestPath.read_text()) if manifestPath.exists() else {"pages": {}}
-    manifest.update(query="literally", source=baseUrl, complete=False)
-    writeJson(manifestPath, manifest)
-    lastRequest = None
+    manifest_path = root / "manifest.json"
+    manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {"pages": {}}
+    manifest.update(query="literally", source=base_url, complete=False)
+    write_json(manifest_path, manifest)
+    last_request = None
 
     def get(page):
-        nonlocal lastRequest
+        nonlocal last_request
         path = cache / f"{page:03d}.html"
         if path.exists():
             html = path.read_bytes().decode("utf-8")
-            validatePage(html, page, manifest.get("expected_pages"))
+            validate_page(html, page, manifest.get("expected_pages"))
             recorded = manifest["pages"].get(str(page), {}).get("sha256")
             if recorded and hashlib.sha256(html.encode()).hexdigest() != recorded:
                 raise ValueError("Cache checksum mismatch")
             return html
-        url = f"{baseUrl}?q=literally&ds=1&page={page}"
+        url = f"{base_url}?q=literally&ds=1&page={page}"
         for attempt in range(attempts):
             try:
-                if lastRequest is not None:
-                    sleep(max(0, interval - (time.monotonic() - lastRequest)))
-                lastRequest = time.monotonic()
+                if last_request is not None:
+                    sleep(max(0, interval - (time.monotonic() - last_request)))
+                last_request = time.monotonic()
                 if fetch:
                     html = fetch(url)
                 else:
                     request = Request(url, headers={"User-Agent": "LocalAcademicCompoundStudy/1.0"})
                     with urlopen(request, timeout=45) as response:
                         html = response.read().decode("utf-8")
-                validatePage(html, page, manifest.get("expected_pages"))
+                validate_page(html, page, manifest.get("expected_pages"))
                 temp = path.with_suffix(".tmp")
                 temp.write_text(html, encoding="utf-8")
                 temp.replace(path)
@@ -278,12 +278,12 @@ def download(root=experimentRoot, interval=2, attempts=3, fetch=None, sleep=time
                     "sha256": hashlib.sha256(html.encode()).hexdigest(),
                     "fetched_at": datetime.now(UTC).isoformat(),
                 }
-                writeJson(manifestPath, manifest)
+                write_json(manifest_path, manifest)
                 return html
             except Exception as exc:
                 if attempt == attempts - 1:
                     manifest["pages"][str(page)] = {"url": url, "error": str(exc)}
-                    writeJson(manifestPath, manifest)
+                    write_json(manifest_path, manifest)
                     raise
                 sleep(2 ** (attempt + 1))
 
@@ -299,27 +299,27 @@ def download(root=experimentRoot, interval=2, attempts=3, fetch=None, sleep=time
             print(f"FAILED page {page}: {exc}", flush=True)
     manifest["missing_pages"] = failures
     manifest["complete"] = not failures
-    writeJson(manifestPath, manifest)
+    write_json(manifest_path, manifest)
     return manifest
 
 
-def parseCache(root=experimentRoot):
+def parse_cache(root=experiment_root):
     root = Path(root)
     manifest = json.loads((root / "manifest.json").read_text())
     records, missing, duplicates, conflicts = {}, [], 0, []
-    pageCounts = {}
+    page_counts = {}
     for page in range(1, manifest["expected_pages"] + 1):
         path = root / "cache" / f"{page:03d}.html"
         if not path.exists():
             missing.append(page)
             continue
         html = path.read_bytes().decode("utf-8")
-        validatePage(html, page, manifest["expected_pages"])
+        validate_page(html, page, manifest["expected_pages"])
         recorded = manifest["pages"].get(str(page), {}).get("sha256")
         if recorded and hashlib.sha256(html.encode()).hexdigest() != recorded:
             raise ValueError(f"Cache checksum mismatch on page {page}")
-        rows = parsePage(html, page)
-        pageCounts[str(page)] = len(rows)
+        rows = parse_page(html, page)
+        page_counts[str(page)] = len(rows)
         for row in rows:
             key = row["entry_id"] or f"missing-id-{page}-{len(records)}"
             if key in records:
@@ -333,19 +333,19 @@ def parseCache(root=experimentRoot):
             else:
                 records[key] = row
     data = list(records.values())
-    writeJson(root / "dataset.json", data)
+    write_json(root / "dataset.json", data)
     audit = dict(
         expected_pages=manifest["expected_pages"],
-        parsed_pages=len(pageCounts),
+        parsed_pages=len(page_counts),
         missing_pages=missing,
-        page_counts=pageCounts,
+        page_counts=page_counts,
         unique_entries=len(data),
         duplicate_occurrences=duplicates,
         conflicting_ids=conflicts,
         flags=dict(Counter(f for r in data for f in r["flags"])),
         complete=manifest.get("complete", False) and not missing and not conflicts,
     )
-    writeJson(root / "parse_audit.json", audit)
+    write_json(root / "parse_audit.json", audit)
     print(
         json.dumps(
             {k: v for k, v in audit.items() if k != "page_counts"}, ensure_ascii=False, indent=2
@@ -362,4 +362,4 @@ if __name__ == "__main__":
         if not download()["complete"]:
             raise SystemExit(1)
     else:
-        parseCache()
+        parse_cache()
