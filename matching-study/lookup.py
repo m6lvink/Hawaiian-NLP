@@ -3,13 +3,13 @@ import re
 import unicodedata
 from collections import Counter
 
-from recipes import buildCandidates, englishOptions
+from recipes import build_candidates, english_options
 
 
 # single words and neighbouring word pairs
 def features(text):
     words = re.findall(r'[^\W\d_]+', unicodedata.normalize('NFC', text).casefold())
-    pairs = {'b:' + a + ' ' + b for a, b in zip(words, words[1:])}
+    pairs = {'b:' + a + ' ' + b for a, b in zip(words, words[1:], strict=False)}
     return {'w:' + word for word in words} | pairs
 
 
@@ -28,7 +28,7 @@ class RecipeIndex:
 
     # recipe names ranked by cosine similarity to the definition
     def search(self, english):
-        queries = [self.vector(option) for option in englishOptions(english)]
+        queries = [self.vector(option) for option in english_options(english)]
         ranked = []
         for name, vector in self.vectors.items():
             scores = (
@@ -49,7 +49,7 @@ class Matcher:
         self.index = RecipeIndex(recipes)
 
     def exact(self, english):
-        result, pool = buildCandidates(english, self.recipes, self.mechanisms, self.lexicon)
+        result, pool = build_candidates(english, self.recipes, self.mechanisms, self.lexicon)
         result.update(recipe=None, similarity=0.0)
         if not result['matched']:
             found = self.index.search(english)
@@ -63,7 +63,7 @@ class Matcher:
         if result['matched'] or not result['recipe']:
             return result, pool
         name = result['recipe']
-        made, pool = buildCandidates(
+        made, pool = build_candidates(
             name, {name: self.recipes[name]}, self.mechanisms, self.lexicon
         )
         for candidate in made['top']:

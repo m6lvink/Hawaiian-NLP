@@ -5,7 +5,7 @@ import math
 from collections import Counter
 
 from lookup import Matcher
-from recipes import rankOf, readJson, root
+from recipes import rank_of, read_json, root
 from rule import check
 
 data = root / 'data'
@@ -14,7 +14,7 @@ results = root / 'results'
 lookups = ('exact', 'similar', 'strict')
 
 
-def writeCsv(name, header, rows):
+def write_csv(name, header, rows):
     with (results / name).open('w', encoding='utf-8', newline='') as handle:
         writer = csv.writer(handle, lineterminator='\n')
         writer.writerow(header)
@@ -23,10 +23,10 @@ def writeCsv(name, header, rows):
 
 
 # exact, similar, and similar with the strict rule
-def threeWays(matcher, english):
-    exact, exactPool = matcher.exact(english)
-    similar, similarPool = matcher.similar(english)
-    strict, strictPool = similar, similarPool
+def three_ways(matcher, english):
+    exact, exact_pool = matcher.exact(english)
+    similar, similar_pool = matcher.similar(english)
+    strict, strict_pool = similar, similar_pool
     rule, missing, added = 'exact', [], []
     if not exact['matched']:
         rule = 'no match'
@@ -34,9 +34,9 @@ def threeWays(matcher, english):
         kept, missing, added = check(english, similar['recipe'])
         rule = 'kept' if kept else 'rejected'
         if not kept:
-            strict, strictPool = dict(top=[], count=0, problem='rejected by rule'), []
+            strict, strict_pool = dict(top=[], count=0, problem='rejected by rule'), []
     made = dict(
-        exact=(exact, exactPool), similar=(similar, similarPool), strict=(strict, strictPool)
+        exact=(exact, exact_pool), similar=(similar, similar_pool), strict=(strict, strict_pool)
     )
     return made, rule, missing, added
 
@@ -44,22 +44,22 @@ def threeWays(matcher, english):
 def outcome(result, pool, reference):
     if result['problem']:
         return result['problem'], None
-    rank = rankOf(reference, [item['hawaiian'] for item in result['top']])
+    rank = rank_of(reference, [item['hawaiian'] for item in result['top']])
     if rank:
         return 'reference in top ten', rank
-    if rankOf(reference, pool):
+    if rank_of(reference, pool):
         return 'reference below top ten', None
     return 'reference not built', None
 
 
 def evaluation(matcher):
-    inputs = readJson(data / 'test_inputs.json')
-    references = {row['entryId']: row['hawaiian'] for row in readJson(data / 'test_labels.json')}
+    inputs = read_json(data / 'test_inputs.json')
+    references = {row['entryId']: row['hawaiian'] for row in read_json(data / 'test_labels.json')}
     counts = {name: Counter() for name in lookups}
     rows, saved = [], []
     for entry in inputs:
         reference = references[entry['entryId']]
-        made, rule, missing, added = threeWays(matcher, entry['english'])
+        made, rule, missing, added = three_ways(matcher, entry['english'])
         recipe = made['similar'][0]['recipe'] or ''
         row = [entry['entryId'], entry['english'], reference, recipe, rule]
         row += [' '.join(missing), ' '.join(added)]
@@ -75,7 +75,7 @@ def evaluation(matcher):
             tally['top1'] += bool(rank and rank <= 1)
             tally['top5'] += bool(rank and rank <= 5)
             tally['top10'] += bool(rank)
-            tally['inPool'] += bool(rankOf(reference, pool))
+            tally['inPool'] += bool(rank_of(reference, pool))
             tally[result['problem']] += 1
         rows.append(row)
         saved.append(keep)
@@ -83,7 +83,7 @@ def evaluation(matcher):
     header += ['wordsAdded']
     for name in lookups:
         header += [f'{name}Candidates', f'{name}Top', f'{name}ReferenceRank', f'{name}Outcome']
-    writeCsv('evaluation_entries.csv', header, rows)
+    write_csv('evaluation_entries.csv', header, rows)
     summary = []
     for name in lookups:
         tally = counts[name]
@@ -94,16 +94,16 @@ def evaluation(matcher):
         )
     header = ['lookup', 'entries', 'withCandidates', 'top1', 'top5', 'top10']
     header += ['referenceAnywhereInPool', 'noRecipe', 'missingHawaiianParts', 'rejectedByRule']
-    writeCsv('coverage.csv', header, summary)
+    write_csv('coverage.csv', header, summary)
     text = json.dumps(saved, ensure_ascii=False, indent=1) + '\n'
     (results / 'predictions.json').write_text(text, encoding='utf-8')
 
 
 def development(matcher):
-    labels = {row['entryId']: row for row in readJson(reviews / 'development.json')}
+    labels = {row['entryId']: row for row in read_json(reviews / 'development.json')}
     rows = []
-    for entry in readJson(data / 'development_inputs.json'):
-        made, rule, missing, added = threeWays(matcher, entry['english'])
+    for entry in read_json(data / 'development_inputs.json'):
+        made, rule, missing, added = three_ways(matcher, entry['english'])
         if rule == 'exact':
             continue
         label = labels[entry['entryId']]
@@ -114,11 +114,11 @@ def development(matcher):
         rows.append(row)
     header = ['entryId', 'english', 'similarRecipe', 'label', 'note', 'rule', 'wordsMissing']
     header += ['wordsAdded', 'candidatesFromSimilarRecipe']
-    writeCsv('development_review.csv', header, rows)
+    write_csv('development_review.csv', header, rows)
     print('development labels:', dict(Counter(row[3] for row in rows)))
 
 
-def hashOrder(row):
+def hash_order(row):
     return hashlib.sha256(row['entryId'].encode()).hexdigest()
 
 
@@ -135,7 +135,7 @@ def samples(matcher):
     population, proposals = [], {}
     for split in ('train', 'development'):  # never the 226 evaluation entries
         counts, found = Counter(), []
-        inputs = readJson(data / f'{split}_inputs.json')
+        inputs = read_json(data / f'{split}_inputs.json')
         for entry in inputs:
             result, _ = matcher.exact(entry['english'])
             if result['matched']:
@@ -150,48 +150,49 @@ def samples(matcher):
         row = [split, len(inputs), counts['exact'], counts['none'], len(found), counts['rejected']]
         population.append(row)
     header = ['split', 'inputs', 'exactRecipe', 'noRecipeFound', 'similarRecipeOnly']
-    writeCsv('population.csv', header + ['rejectedByRule'], population)
+    write_csv('population.csv', header + ['rejectedByRule'], population)
 
     # hash order gives a fixed sample that does not depend on file order
-    ordered = sorted(proposals['train'], key=hashOrder)
-    sampleA = ordered[:150]
-    sampleB = [row for row in ordered if row['similarity'] >= 0.9][:150]
-    inA = {row['entryId'] for row in sampleA}
-    inB = {row['entryId'] for row in sampleB}
-    labels = {row['entryId']: row for row in readJson(reviews / 'sample.json')}
-    assert set(labels) == inA | inB
+    ordered = sorted(proposals['train'], key=hash_order)
+    sample_a = ordered[:150]
+    sample_b = [row for row in ordered if row['similarity'] >= 0.9][:150]
+    in_a = {row['entryId'] for row in sample_a}
+    in_b = {row['entryId'] for row in sample_b}
+    labels = {row['entryId']: row for row in read_json(reviews / 'sample.json')}
+    assert set(labels) == in_a | in_b
     rows = []
-    for pair in sampleA + [row for row in sampleB if row['entryId'] not in inA]:
+    for pair in sample_a + [row for row in sample_b if row['entryId'] not in in_a]:
         label = labels[pair['entryId']]
         kept, missing, added = check(pair['english'], pair['recipe'])
-        name = 'A and B' if pair['entryId'] in inA & inB else 'A' if pair['entryId'] in inA else 'B'
+        entry_id = pair['entryId']
+        name = 'A and B' if entry_id in in_a & in_b else 'A' if entry_id in in_a else 'B'
         row = [name, pair['entryId'], pair['english'], pair['recipe'], round(pair['similarity'], 4)]
         row += [label['label'], label['note'], 'kept' if kept else 'rejected']
         rows.append(row + [' '.join(missing), ' '.join(added)])
     header = ['sample', 'entryId', 'english', 'similarRecipe', 'similarity', 'label', 'note']
     header += ['rule', 'wordsMissing', 'wordsAdded']
-    writeCsv('retention_sample.csv', header, rows)
+    write_csv('retention_sample.csv', header, rows)
     good = [row for row in rows if row[5] == 'equivalent']
-    writeCsv('good_matches.csv', header, good)
-    goodA = sum(labels[entryId]['label'] == 'equivalent' for entryId in inA)
-    low, high = interval(goodA, len(inA))
-    print(f'good matches in sample A: {goodA} of {len(inA)} ({low:.2%} to {high:.2%})')
+    write_csv('good_matches.csv', header, good)
+    good_a = sum(labels[entry_id]['label'] == 'equivalent' for entry_id in in_a)
+    low, high = interval(good_a, len(in_a))
+    print(f'good matches in sample A: {good_a} of {len(in_a)} ({low:.2%} to {high:.2%})')
     print('good matches kept by the rule:', sum(row[7] == 'kept' for row in good), 'of', len(good))
 
 
 def controls():
     rows = []
-    for pair in readJson(reviews / 'controls.json'):
+    for pair in read_json(reviews / 'controls.json'):
         kept, _, _ = check(pair['english'], pair['recipe'])
         rule = 'kept' if kept else 'rejected'
         rows.append([pair['english'], pair['recipe'], pair['label'], pair['note'], rule])
-    writeCsv('controls.csv', ['english', 'recipe', 'label', 'note', 'rule'], rows)
+    write_csv('controls.csv', ['english', 'recipe', 'label', 'note', 'rule'], rows)
 
 
 def main():
     results.mkdir(exist_ok=True)
     names = ('recipes.json', 'mechanisms.json', 'lexicon.json')
-    matcher = Matcher(*(readJson(data / name) for name in names))
+    matcher = Matcher(*(read_json(data / name) for name in names))
     evaluation(matcher)
     development(matcher)
     samples(matcher)

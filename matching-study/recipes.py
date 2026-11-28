@@ -8,7 +8,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 
 
-def readJson(path):
+def read_json(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
@@ -21,7 +21,7 @@ def normalize(text):
 
 
 # split a dictionary definition into the separate things it could mean
-def englishOptions(text):
+def english_options(text):
     text = re.sub(r'\([^)]*\)', '', text)
     text = re.sub(r'\b(?:i\.e\.|e\.g\.|cf\.)', '', text, flags=re.I)
     text = re.sub(
@@ -37,7 +37,7 @@ def englishOptions(text):
     return options
 
 
-def joinParts(left, right, mechanism):
+def join_parts(left, right, mechanism):
     method = mechanism['method']
     if method == 'concat':
         return left + right
@@ -49,22 +49,22 @@ def joinParts(left, right, mechanism):
 
 
 # returns the top ten candidates plus every form that was built
-def buildCandidates(english, recipes, mechanisms, lexicon):
-    matched = [concept for concept in englishOptions(english) if concept in recipes]
+def build_candidates(english, recipes, mechanisms, lexicon):
+    matched = [concept for concept in english_options(english) if concept in recipes]
     candidates = {}
     for concept in matched:
         recipe = recipes[concept]
-        for leftMeaning, rightMeaning in itertools.product(recipe['left'], recipe['right']):
-            support = math.sqrt(recipe['counts'][leftMeaning] * recipe['counts'][rightMeaning])
-            pairs = itertools.product(lexicon.get(leftMeaning, []), lexicon.get(rightMeaning, []))
+        for left_meaning, right_meaning in itertools.product(recipe['left'], recipe['right']):
+            support = math.sqrt(recipe['counts'][left_meaning] * recipe['counts'][right_meaning])
+            pairs = itertools.product(lexicon.get(left_meaning, []), lexicon.get(right_meaning, []))
             for left, right in pairs:
                 # both orders, since some languages put the head last
-                for first, second, firstMeaning, secondMeaning in (
-                    (left, right, leftMeaning, rightMeaning),
-                    (right, left, rightMeaning, leftMeaning),
+                for first, second, first_meaning, second_meaning in (
+                    (left, right, left_meaning, right_meaning),
+                    (right, left, right_meaning, left_meaning),
                 ):
                     for mechanism in mechanisms:
-                        form = joinParts(first, second, mechanism)
+                        form = join_parts(first, second, mechanism)
                         if not form:
                             continue
                         score = support * mechanism['frequency']
@@ -72,7 +72,7 @@ def buildCandidates(english, recipes, mechanisms, lexicon):
                             candidates[form] = dict(
                                 hawaiian=form,
                                 components=[first, second],
-                                componentMeanings=[firstMeaning, secondMeaning],
+                                componentMeanings=[first_meaning, second_meaning],
                                 concept=concept,
                                 method=mechanism['method'],
                                 middle=mechanism['middle'],
@@ -92,7 +92,7 @@ def buildCandidates(english, recipes, mechanisms, lexicon):
     return result, sorted(candidates)
 
 
-def rankOf(reference, forms):
+def rank_of(reference, forms):
     target = normalize(reference)
     for position, form in enumerate(forms, 1):
         if normalize(form) == target:
