@@ -110,6 +110,7 @@ def pagination(html):
 
 
 def validate_page(html, page, expected=None):
+    """Check a page is the one asked for and has entries. Returns the total page count."""
     total = pagination(html)
     current = {
         int(n.attrs["value"])
@@ -134,6 +135,7 @@ def section_classes(node):
 
 
 def english_text(node):
+    """English text of a definition, cut off before any "literally" explanation."""
     if isinstance(node, str):
         return node
     classes = node.attrs.get("class", "").split()
@@ -148,6 +150,7 @@ def english_text(node):
 
 
 def parse_page(html, page):
+    """Pull every dictionary entry on one results page into a record with its flags."""
     root = DOM(html).root
     rows = []
     for article in root.find("article", "w2w2"):
@@ -238,6 +241,11 @@ def parse_page(html, page):
 
 
 def download(root=experiment_root, interval=2, attempts=3, fetch=None, sleep=time.sleep):
+    """Download every Wehewehe results page for "literally" into cache/.
+
+    Each page is checked and its checksum saved in manifest.json, and cached pages are
+    reused. Returns the manifest.
+    """
     root = Path(root)
     cache = root / "cache"
     cache.mkdir(parents=True, exist_ok=True)
@@ -304,6 +312,10 @@ def download(root=experiment_root, interval=2, attempts=3, fetch=None, sleep=tim
 
 
 def parse_cache(root=experiment_root):
+    """Parse all cached pages into dataset.json and write a parse_audit.json summary.
+
+    Duplicate entries are merged; conflicting ones are listed in the audit.
+    """
     root = Path(root)
     manifest = json.loads((root / "manifest.json").read_text())
     records, missing, duplicates, conflicts = {}, [], 0, []

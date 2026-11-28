@@ -23,5 +23,6 @@ def reject_network(*args, **kwargs):
 
 
 def offline():
+    """Block network access so the scripts only use the local files."""
     socket.create_connection = reject_network
     socket.socket.connect = reject_network

@@ -7,12 +7,15 @@ from utils import normalize
 
 
 def encode(text, vocab, end=True):
+    """Turn text into vocabulary indexes, with the end token added unless end is False."""
     mapping = {char: index for index, char in enumerate(vocab)}
     return [mapping.get(char, 3) for char in normalize(text)] + ([2] if end else [])
 
 
 
 class Translator(nn.Module):
+    """Character-level encoder-decoder with attention, English definition to Hawaiian word."""
+
     def __init__(self, input_size, output_size):
         super().__init__()
         self.input_embedding = nn.Embedding(input_size, 64, padding_idx=0)
@@ -47,6 +50,7 @@ class Translator(nn.Module):
 
 
 def load_model(path, device):
+    """Load a saved model and its checkpoint (vocabularies included) from a .pt file."""
     checkpoint = torch.load(path, map_location="cpu", weights_only=True)
     model = Translator(len(checkpoint["inputVocab"]), len(checkpoint["outputVocab"]))
     # saved models still use the old camelCase layer names
@@ -64,6 +68,7 @@ def load_model(path, device):
 
 @torch.no_grad()
 def beam_search(model, english, input_vocab, output_vocab, device, width=10, max_length=81):
+    """Return the top Hawaiian candidates for an English definition using beam search."""
     inputs = torch.tensor([encode(english, input_vocab)], dtype=torch.long, device=device)
     lengths = torch.tensor([inputs.shape[1]], dtype=torch.long)
     encoded, state, mask = model.encode_source(inputs, lengths)

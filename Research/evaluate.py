@@ -6,6 +6,7 @@ from utils import normalize, offline, read_json, root, write_json
 
 
 def edit_distance(first, second):
+    """Levenshtein distance between two strings."""
     previous = list(range(len(second) + 1))
     for row_index, first_char in enumerate(first, 1):
         current = [row_index]
@@ -22,6 +23,11 @@ def edit_distance(first, second):
 
 
 def score_rows(labels, outputs, pools=None):
+    """Score one method's predictions against the reference words.
+
+    Returns a summary (coverage, top 1/5/10 hits, character error rate, candidate recall)
+    and the per-entry details.
+    """
     by_id = {row["entryId"]: row for row in outputs}
     if len(by_id) != len(outputs):
         raise ValueError("Duplicate predictions")
@@ -92,6 +98,7 @@ def score_rows(labels, outputs, pools=None):
 
 
 def evaluate():
+    """Score every saved method and write metrics.json."""
     offline()
     labels = read_json(root / "evaluation.json")["labels"]
     saved = read_json(root / "predictions.json")

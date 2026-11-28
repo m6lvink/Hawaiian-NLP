@@ -15,6 +15,7 @@ def norm(text):
 
 
 def english_options(text):
+    """Split a dictionary definition into the separate English meanings it lists."""
     text = re.sub(r"\([^)]*\)", "", text)
     text = re.sub(r"\b(?:i\.e\.|e\.g\.|cf\.)", "", text, flags=re.I)
     text = re.sub(
@@ -23,7 +24,7 @@ def english_options(text):
     text = re.sub(r"\b(?:kikino|hamani|hehele|ʻaʻano|aʻano|iʻoa)\s*,?", "", text, flags=re.I)
     options = []
     for part in re.split(r"[;,.\n•]+", text):
-        part = norm(part).strip(' :—–-"“”')
+        part = norm(part).strip(' :\u2014\u2013-"\u201c\u201d')
         part = re.sub(r"^(?:\d+[) ]+|(?:a|an|the|to)\s+)", "", part)
         if part and part not in options:
             options.append(part)
@@ -32,6 +33,7 @@ def english_options(text):
 
 
 def candidate_form(left, right, mechanism):
+    """Join two Hawaiian parts with one joining rule, or None if the rule can't apply."""
     method = mechanism["method"]
     if method == "concat":
         return left + right
@@ -44,6 +46,7 @@ def candidate_form(left, right, mechanism):
 
 
 def predict_english(english, recipes, mechanisms, lexicon):
+    """Recipe candidates for an English definition, best first."""
     matched = [concept for concept in english_options(english) if concept in recipes]
     candidates = {}
     for concept in matched:
