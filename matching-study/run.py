@@ -22,8 +22,8 @@ def write_csv(name, header, rows):
     print(f'{name}: {len(rows)} rows')
 
 
-# exact, similar, and similar with the strict rule
 def three_ways(matcher, english):
+    """Run the exact lookup, the similar lookup, and the similar lookup with the strict rule."""
     exact, exact_pool = matcher.exact(english)
     similar, similar_pool = matcher.similar(english)
     strict, strict_pool = similar, similar_pool
@@ -42,6 +42,7 @@ def three_ways(matcher, english):
 
 
 def outcome(result, pool, reference):
+    """Where the reference ended up for one lookup, plus its rank if in the top ten."""
     if result['problem']:
         return result['problem'], None
     rank = rank_of(reference, [item['hawaiian'] for item in result['top']])
@@ -53,6 +54,10 @@ def outcome(result, pool, reference):
 
 
 def evaluation(matcher):
+    """Score the 226 evaluation entries.
+
+    Writes evaluation_entries.csv, coverage.csv and predictions.json.
+    """
     inputs = read_json(data / 'test_inputs.json')
     references = {row['entryId']: row['hawaiian'] for row in read_json(data / 'test_labels.json')}
     counts = {name: Counter() for name in lookups}
@@ -100,6 +105,7 @@ def evaluation(matcher):
 
 
 def development(matcher):
+    """Write the development definitions with no exact recipe, with my labels."""
     labels = {row['entryId']: row for row in read_json(reviews / 'development.json')}
     rows = []
     for entry in read_json(data / 'development_inputs.json'):
@@ -122,8 +128,8 @@ def hash_order(row):
     return hashlib.sha256(row['entryId'].encode()).hexdigest()
 
 
-# 95% interval for a proportion (Wilson)
 def interval(count, total, z=1.96):
+    """95% Wilson interval for a proportion."""
     p = count / total
     d = 1 + z * z / total
     centre = (p + z * z / (2 * total)) / d
@@ -132,6 +138,9 @@ def interval(count, total, z=1.96):
 
 
 def samples(matcher):
+    """Count similar-only matches in train and development, then write the training sample
+    and the good matches.
+    """
     population, proposals = [], {}
     for split in ('train', 'development'):  # never the 226 evaluation entries
         counts, found = Counter(), []
@@ -181,6 +190,7 @@ def samples(matcher):
 
 
 def controls():
+    """Run the rule on the made-up control pairs."""
     rows = []
     for pair in read_json(reviews / 'controls.json'):
         kept, _, _ = check(pair['english'], pair['recipe'])

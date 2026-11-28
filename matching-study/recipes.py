@@ -20,8 +20,8 @@ def normalize(text):
     return ' '.join(unicodedata.normalize('NFC', text).casefold().split())
 
 
-# split a dictionary definition into the separate things it could mean
 def english_options(text):
+    """Split a dictionary definition into the separate things it could mean."""
     text = re.sub(r'\([^)]*\)', '', text)
     text = re.sub(r'\b(?:i\.e\.|e\.g\.|cf\.)', '', text, flags=re.I)
     text = re.sub(
@@ -38,6 +38,7 @@ def english_options(text):
 
 
 def join_parts(left, right, mechanism):
+    """Join two Hawaiian parts with one joining rule, or None if the rule can't apply."""
     method = mechanism['method']
     if method == 'concat':
         return left + right
@@ -48,8 +49,12 @@ def join_parts(left, right, mechanism):
     return None
 
 
-# returns the top ten candidates plus every form that was built
 def build_candidates(english, recipes, mechanisms, lexicon):
+    """Build Hawaiian candidates from every recipe that matches the definition exactly.
+
+    Returns the top ten (with a problem note when nothing was built) plus every form that
+    was built.
+    """
     matched = [concept for concept in english_options(english) if concept in recipes]
     candidates = {}
     for concept in matched:
@@ -93,6 +98,7 @@ def build_candidates(english, recipes, mechanisms, lexicon):
 
 
 def rank_of(reference, forms):
+    """Rank of the reference among the forms, or None if it is not there."""
     target = normalize(reference)
     for position, form in enumerate(forms, 1):
         if normalize(form) == target:
