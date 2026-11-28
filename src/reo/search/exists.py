@@ -14,6 +14,8 @@ MIN_STEM_MORAS = 2
 
 @dataclass
 class ExistsReport:
+    """Everything lookup() found for one query word."""
+
     query: str
     query_ts: str
     exact: list[Entry] = field(default_factory=list)
@@ -29,6 +31,11 @@ class ExistsReport:
 
 
 def lookup(conn: sqlite3.Connection, word: str, near_miss: bool = True) -> ExistsReport:
+    """Look a word up in the lexicon.
+
+    Checks the exact spelling, the traditional spelling, possible base words and, if
+    near_miss is on, words one edit away. Also adds corpus counts.
+    """
     query = normalize(word, lower=True)
     query_ts = strip_diacritics(query)
     report = ExistsReport(query=query, query_ts=query_ts)
@@ -53,7 +60,7 @@ def lookup(conn: sqlite3.Connection, word: str, near_miss: bool = True) -> Exist
 
 
 def candidate_stems(word: str) -> list[str]:
-    # Strip productive affixes and collapse full reduplication --> possible base forms
+    """Possible base words, after stripping productive affixes and undoing reduplication."""
     stems: list[str] = uncausative(word)
     for p in PREFIXES:
         if word.startswith(p) and len(word) > len(p) + 1:
@@ -89,6 +96,7 @@ def _near_misses(conn: sqlite3.Connection, query_ts: str, max_distance: int = 1)
 
 
 def edit_distance(a: str, b: str) -> int:
+    """Levenshtein distance between two strings."""
     prev = list(range(len(b) + 1))
     for i, ca in enumerate(a, 1):
         cur = [i]
@@ -99,6 +107,7 @@ def edit_distance(a: str, b: str) -> int:
 
 
 def reduplication_stems(word: str) -> list[str]:
+    """Base words left after undoing full or partial reduplication."""
     # full (ma'e -> ma'ema'e) and partial (ulia -> ulialia) reduplication collapse
     try:
         syl = syllabify(word)

@@ -21,6 +21,10 @@ MAX_PER_SIDE = 6
 
 
 def build_recipes(tsv_path: Path, out_path: Path, min_langs: int = MIN_LANGS) -> int:
+    """Save, for each English concept, the gloss pairs other languages combine to name it.
+
+    Reads the worcomal compound table and returns the number of recipes written.
+    """
     # worcomal new-all.tsv: concept, lang, word, left, leftGlosses, right, rightGlosses, method
     # support = how many languages use the same (left, right) gloss pair
     pairs: dict[str, dict[tuple[str, str], set[str]]] = defaultdict(lambda: defaultdict(set))
@@ -72,6 +76,7 @@ def _self_reference(gloss: str, concept: str) -> bool:
 
 
 def load_recipes(path: Path) -> dict:
+    """Load the recipes file written by build_recipes()."""
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
@@ -82,7 +87,11 @@ def compounds_for_concept(
     hawaiian_for: Callable[[str], list[str]],
     top: int = TOP_PAIRS,
 ) -> list[Candidate]:
-    # G6: gloss pairs seen in other languages --> Hawaiian words --> both orders
+    """Build G6 compound candidates for an English concept.
+
+    Each gloss pair in the recipe is looked up in Hawaiian with hawaiian_for, and both word
+    orders are kept.
+    """
     concept = concept.strip().lower()
     recipe = recipes.get(concept)
     if not recipe:
@@ -115,5 +124,6 @@ def compounds_for_concept(
 
 
 def recipe_support(recipes: dict, concept: str) -> float:
+    """How strongly other languages back a concept's recipe (0.0 when there is none)."""
     r = recipes.get(concept.strip().lower())
     return math.sqrt(sum(p[2] for p in r["pairs"])) if r else 0.0

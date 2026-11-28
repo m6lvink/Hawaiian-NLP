@@ -40,6 +40,7 @@ def _recipes_for(db: Path) -> Path:
 
 @app.command()
 def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIST) -> None:
+    """Build the lexicon database and compounding recipes from the raw downloads."""
     for path in (kaikki, freqlist, WORCOMAL):
         if not path.is_file():
             raise typer.BadParameter(f"missing input {path}; see README setup")
@@ -59,6 +60,10 @@ def build(db: Path = DEFAULT_DB, kaikki: Path = KAIKKI, freqlist: Path = FREQLIS
 
 @app.command()
 def exists(word: str, db: Path = DEFAULT_DB) -> None:
+    """Check whether a Hawaiian word is already in the lexicon.
+
+    Shows exact matches, other spellings, near misses, possible base words and corpus counts.
+    """
     conn = _open(db)
     report = lookup(conn, word)
     typer.echo(f"query: {report.query}  (traditional: {report.query_ts})")
@@ -77,6 +82,7 @@ def exists(word: str, db: Path = DEFAULT_DB) -> None:
 
 @app.command()
 def gloss(query: str, db: Path = DEFAULT_DB, limit: int = typer.Option(20, min=1)) -> None:
+    """Search existing entries by English meaning."""
     conn = _open(db)
     hits = store.search_gloss(conn, query, limit)
     _section(f"gloss search: {query}", hits)
@@ -91,6 +97,7 @@ def generate(
     db: Path = DEFAULT_DB,
     limit: int = typer.Option(30, min=1),
 ) -> None:
+    """Suggest new words for an English concept (G6 compounds) or a Hawaiian seed (G4 affixes)."""
     if not (concept or seed):
         typer.echo("give a concept and/or --seed; see --help")
         raise typer.Exit(code=2)

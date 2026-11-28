@@ -9,6 +9,11 @@ SUPPORT_SCALE = 10.0
 
 
 def rank(candidates: list[Candidate], conn: sqlite3.Connection | None = None) -> list[Candidate]:
+    """Score the valid candidates and return them best first.
+
+    The score mixes guideline, length, novelty, recipe support and prior. With a database
+    connection, forms that already exist score lower.
+    """
     # Returns new scored candidates; raw features (e.g. support) aren't overwritten
     scored: list[Candidate] = []
     for c in dedupe([c for c in candidates if c.valid]):

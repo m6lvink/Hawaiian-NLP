@@ -35,6 +35,11 @@ def _clean_separators(text: str) -> bool:
 
 
 def is_valid_hawaiian(text: str, allow_niihau: bool = False, strict: bool = False) -> bool:
+    """True if every word uses Hawaiian letters, ends in a vowel and has no consonant clusters.
+
+    allow_niihau adds t and s. strict also rejects leading, trailing or doubled spaces and
+    hyphens.
+    """
     tokens = _tokens(text)
     if not tokens or (strict and not _clean_separators(text)):
         return False
@@ -54,7 +59,7 @@ def _is_valid_word(word: str, consonants: frozenset[str] = CONSONANTS) -> bool:
 
 
 def syllabify(text: str, allow_niihau: bool = False) -> list[str]:
-    # returns syllables across the whole string; hyphens/spaces reset onset
+    """Split text into syllables. Spaces and hyphens start a new word."""
     consonants = EXTENDED_CONSONANTS if allow_niihau else CONSONANTS
     out: list[str] = []
     for token in _tokens(text):
@@ -84,6 +89,7 @@ def _syllabify_word(word: str, consonants: frozenset[str]) -> list[str]:
 
 
 def mora_count(text: str, allow_niihau: bool = False) -> int:
+    """Count moras: long vowels and diphthongs are two, short vowels one."""
     total = 0
     for syl in syllabify(text, allow_niihau):
         nucleus = syl[1:] if syl[0] not in VOWELS else syl

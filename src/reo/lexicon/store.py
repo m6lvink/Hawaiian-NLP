@@ -46,13 +46,17 @@ _fts_token = re.compile(r"[^\w\sʻāēīōūĀĒĪŌŪ]", re.UNICODE)
 
 
 def fts_query(text: str) -> str:
-    # user text --> FTS5 query (each word quoted, punctuation dropped)
+    """Turn user text into an FTS5 query (each word quoted, punctuation dropped)."""
     tokens = _fts_token.sub(" ", text).split()
     return " ".join('"' + t.replace('"', '""') + '"' for t in tokens)
 
 
 def connect(db_path: Path | str, must_exist: bool = False) -> sqlite3.Connection:
-    # mustExist opens read-only and fails on a missing or empty lexicon
+    """Open the lexicon database.
+
+    With must_exist it opens read-only and fails if the lexicon is missing or empty;
+    otherwise the tables are created if needed.
+    """
     path = Path(db_path)
     if must_exist:
         if not path.exists() or not _has_entries(path):
@@ -71,6 +75,7 @@ def connect(db_path: Path | str, must_exist: bool = False) -> sqlite3.Connection
 
 
 def insert_entries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
+    """Save entries and their senses, and index the glosses for search."""
     for e in entries:
         cur = conn.execute(
             "INSERT INTO entries (headword, headwordKey, headwordTs, syllables, pos, posClass,"
@@ -108,6 +113,7 @@ def insert_entries(conn: sqlite3.Connection, entries: list[Entry]) -> None:
 
 
 def insert_freq(conn: sqlite3.Connection, rows: list[tuple[str, str, int]], source: str) -> None:
+    """Save corpus frequency rows from one source."""
     conn.executemany(
         "INSERT INTO freq (word, wordTs, count, source) VALUES (?,?,?,?)",
         [(w, ts, c, source) for w, ts, c in rows],
@@ -151,6 +157,7 @@ def _row_to_entry(conn: sqlite3.Connection, row: sqlite3.Row) -> Entry:
 
 
 def find_by_headword(conn: sqlite3.Connection, headword: str) -> list[Entry]:
+    """Entries whose headword matches exactly, ignoring case."""
     # case-insensitive so proper nouns (i'oa) match a lowercased query
     rows = conn.execute(
         "SELECT * FROM entries WHERE headwordKey = ?", (headword.lower(),)
@@ -159,6 +166,7 @@ def find_by_headword(conn: sqlite3.Connection, headword: str) -> list[Entry]:
 
 
 def find_by_ts(conn: sqlite3.Connection, headword_ts: str) -> list[Entry]:
+    """Entries that share a traditional spelling (no ʻokina or kahakō)."""
     rows = conn.execute("SELECT * FROM entries WHERE headwordTs = ?", (headword_ts,)).fetchall()
     return [_row_to_entry(conn, r) for r in rows]
 
@@ -168,6 +176,7 @@ def all_headwords_ts(conn: sqlite3.Connection) -> list[str]:
 
 
 def search_gloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[Entry]:
+    """Entries whose English glosses match the query, best match first."""
     match = fts_query(query)
     if not match:
         return []
@@ -182,11 +191,12 @@ def search_gloss(conn: sqlite3.Connection, query: str, limit: int = 20) -> list[
 
 
 def frequency(conn: sqlite3.Connection, word_ts: str) -> int:
-    # Sums over every modern spelling that shares this traditional spelling
+    """Corpus count summed over every modern spelling of this traditional spelling."""
     row = conn.execute("SELECT SUM(count) FROM freq WHERE wordTs = ?", (word_ts,)).fetchone()
     return int(row[0] or 0)
 
 
 def frequency_exact(conn: sqlite3.Connection, word: str) -> int:
+    """Corpus count for this exact spelling."""
     row = conn.execute("SELECT SUM(count) FROM freq WHERE word = ?", (word,)).fetchone()
     return int(row[0] or 0)

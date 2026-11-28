@@ -14,6 +14,7 @@ _verb_tag_class = {"transitive": HAMANI, "intransitive": HEHELE, "stative": AANO
 
 
 def read_kaikki(path: Path) -> Iterable[dict]:
+    """Yield one record per line of the kaikki Wiktionary dump."""
     with open(path, encoding="utf-8") as f:
         for line in f:
             if line.strip():
@@ -21,6 +22,7 @@ def read_kaikki(path: Path) -> Iterable[dict]:
 
 
 def to_entry(record: dict) -> Entry | None:
+    """Turn one kaikki record into an Entry, or None if it is not a usable Hawaiian word."""
     pos = record.get("pos", "")
     if pos in SKIP_POS or record.get("lang_code") != "haw":
         return None
@@ -73,5 +75,6 @@ def _safe_syllables(headword: str) -> list[str]:
 
 
 def load_kaikki(path: Path) -> list[Entry]:
+    """Load every usable Hawaiian entry from the kaikki dump."""
     entries = (to_entry(r) for r in read_kaikki(path))
     return [e for e in entries if e is not None]

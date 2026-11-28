@@ -9,7 +9,7 @@ MAX_HEADWORDS = 4
 
 
 def headwords_for_gloss(conn: sqlite3.Connection, english: str) -> list[str]:
-    # Hawaiian headwords whose sense list contains the English word as a whole gloss
+    """Hawaiian headwords that have the English word as a whole gloss (at most four)."""
     word = english.lower().strip()
     if not word:
         return []

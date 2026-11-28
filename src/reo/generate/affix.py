@@ -13,6 +13,7 @@ PASSIVE = "ʻia"
 
 
 def causative(base: str) -> list[str]:
+    """Return the hoʻo- causative form(s) of a base word."""
     # hoʻo- allomorphy: hoʻo+C (hoʻomaʻemaʻe), hoʻ+V̄ (ala > hoʻāla, emi > hoʻēmi),
     # ʻ-initial base: hō+ʻ (ʻike > hōʻike) or hoʻ+V̄ when the vowel is already long (ʻā > hoʻā)
     first = base[0]
@@ -31,7 +32,10 @@ def causative(base: str) -> list[str]:
 
 
 def uncausative(word: str) -> list[str]:
-    # undo causative(): possible bases, most likely first ([] if not causative)
+    """Undo causative() and return the possible base words, most likely first.
+
+    Returns an empty list if the word is not a causative.
+    """
     # hō- counts only before an ʻokina (hōʻike), never bare (hōkū); hoʻ+V̄ hides ala, ʻala, āla, ʻāla
     if word.startswith("hoʻo") and len(word) > 5:
         return [word[4:]]
@@ -45,7 +49,10 @@ def uncausative(word: str) -> list[str]:
 
 
 def affix(word: str, pos_class: str | None = None) -> list[Candidate]:
-    # G4: causative, prefixes, suffixes, and combinations; 'ia stays a separate particle
+    """Build G4 candidates for a Hawaiian word: causative, prefixes, suffixes and combinations.
+
+    The passive ʻia stays a separate word and is skipped for nouns.
+    """
     base = normalize(word, lower=True)
     out: list[Candidate] = []
     for form in causative(base):

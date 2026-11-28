@@ -9,6 +9,8 @@ IOA = "iʻoa"  # proper noun
 
 
 class Sense(BaseModel):
+    """One meaning of an entry, with its English gloss."""
+
     gloss: str
     tags: list[str] = Field(default_factory=list)
     stratum: str = "native"  # native | extended (Ni'ihau t/s) | other (fails phonotactics)
@@ -17,6 +19,8 @@ class Sense(BaseModel):
 
 
 class Entry(BaseModel):
+    """One dictionary headword with its spellings, word class and senses."""
+
     headword: str
     headword_ts: str
     syllables: list[str] = Field(default_factory=list)

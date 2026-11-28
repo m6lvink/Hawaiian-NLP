@@ -20,6 +20,8 @@ MAX_MERGED = 2  # other ways the same form was reached ('routes' counts them)
 
 @dataclass
 class Candidate:
+    """One suggested word, the guideline that made it, its parts and the reason it was suggested."""
+
     form: str
     guideline: int
     components: list[str]
@@ -29,7 +31,7 @@ class Candidate:
 
     @property
     def valid(self) -> bool:
-        # must be well-formed and at least two moras
+        """True if the form is well-formed Hawaiian with at least two moras."""
         if not is_valid_hawaiian(self.form, allow_niihau=self.niihau, strict=True):
             return False
         return mora_count(self.form, allow_niihau=self.niihau) >= MIN_MORAS
@@ -47,7 +49,10 @@ class Candidate:
 
 
 def dedupe(candidates: list[Candidate]) -> list[Candidate]:
-    # same form built more than once --> keep the first, note the others
+    """Merge candidates that reached the same form.
+
+    The first one is kept and the other routes are added to its rationale.
+    """
     by_form: dict[str, Candidate] = {}
     for c in candidates:
         if c.form not in by_form:

@@ -11,12 +11,13 @@ _okina_table = str.maketrans({c: OKINA for c in OKINA_VARIANTS})
 
 
 def normalize(text: str, lower: bool = False) -> str:
+    """Put text in NFC form and turn any apostrophe typed for the ʻokina into U+02BB."""
     out = unicodedata.normalize("NFC", text.translate(_okina_table))
     return out.lower() if lower else out
 
 
 def strip_diacritics(text: str) -> str:
-    # modern spelling --> traditional spelling (no okina, no kahako)
+    """Convert modern spelling to traditional spelling (no ʻokina, no kahakō)."""
     return normalize(text).replace(OKINA, "").translate(LONG_TO_SHORT)
 
 

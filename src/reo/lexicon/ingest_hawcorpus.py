@@ -6,7 +6,7 @@ SOURCE = "hawcorpus"
 
 
 def load_freq_list(path: Path) -> list[tuple[str, str, int]]:
-    # freqlist_haw.txt lines: "<count>\t<word>" --> (word, wordTs, count)
+    """Read the HawCorpus frequency list into (word, traditional spelling, count) rows."""
     rows: list[tuple[str, str, int]] = []
     with open(path, encoding="utf-8") as f:
         for line in f:
