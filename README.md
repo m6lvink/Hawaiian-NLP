@@ -55,7 +55,7 @@ src/reo/
   generate/                one module per guideline, plus rank.py
   cli.py                   reo build | exists | gloss | generate
 Research/                  October recipe vs neural comparison (see its README)
-matching-study/            recipe matching experiment (see its README)
+matching-study/            recipe matching study, overlap and oracle checks (see its README)
 ```
 
 ## References
