@@ -70,3 +70,6 @@ matching-study/            recipe matching study, overlap and oracle checks (see
 - Kapali, Williamson, Wu. Statistical and Neural Methods for Hawaiian Orthography
   Modernization. EMNLP 2025.
 - Parker Jones. Loanwords in Hawaiian.
+
+## Author
+Built by [Melvin Kaneshiro](https://melvinkaneshiro.com).
